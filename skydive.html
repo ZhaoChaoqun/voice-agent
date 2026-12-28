@@ -559,110 +559,166 @@
               <span class="arch-fit-badge">听众：CTO / 语音与 AI 架构师</span>
             </div>
           </div>
-          <p class="arch-cand-desc">清晰拆解四条并行泳道如何在同一时间轴上重叠运转：用户还在说后半句时前半句已进入执行，中途改口时本地声学层直接触发提交闸门刹停，零等待、零重头再来。</p>
+          <p class="arch-cand-desc">结合完整真实对话语境，清晰拆解 Voice Agent（Skydive 模式）听、感、想、做四轨实时协同：听到前半句即提前启动应用，中途随时插话立刻拦截发送并原地改口，零等待、零误发、零重头再来。</p>
           <div class="arch-svg-wrap">
-            <svg viewBox="0 0 1160 470" role="img" aria-labelledby="svg-arch-b-title" xmlns="http://www.w3.org/2000/svg">
-              <title id="svg-arch-b-title">方案 B：四泳道全双工并发与改口刹停架构图</title>
+            <svg viewBox="0 0 1200 586" role="img" aria-labelledby="svg-arch-b-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="svg-arch-b-title">Voice Agent（Skydive 模式）· 全双工四轨并行体验</title>
               <defs>
                 <linearGradient id="arch-b-bg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#131824"/>
-                  <stop offset="100%" stop-color="#1b2336"/>
+                  <stop offset="0%" stop-color="#0f1523"/>
+                  <stop offset="55%" stop-color="#151d30"/>
+                  <stop offset="100%" stop-color="#1b2439"/>
                 </linearGradient>
-                <marker id="arch-b-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-linecap="round"/>
+                <linearGradient id="arch-b-input" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="rgba(56,189,248,0.12)"/>
+                  <stop offset="55%" stop-color="rgba(16,185,129,0.10)"/>
+                  <stop offset="100%" stop-color="rgba(245,158,11,0.14)"/>
+                </linearGradient>
+                <linearGradient id="arch-b-blue" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2563eb"/>
+                  <stop offset="100%" stop-color="#1d4ed8"/>
+                </linearGradient>
+                <linearGradient id="arch-b-indigo" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#4338ca"/>
+                  <stop offset="100%" stop-color="#3730a3"/>
+                </linearGradient>
+                <linearGradient id="arch-b-green" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#10b981"/>
+                  <stop offset="100%" stop-color="#059669"/>
+                </linearGradient>
+                <linearGradient id="arch-b-teal" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0d9488"/>
+                  <stop offset="100%" stop-color="#0f766e"/>
+                </linearGradient>
+                <linearGradient id="arch-b-amber" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#d97706"/>
+                  <stop offset="100%" stop-color="#b45309"/>
+                </linearGradient>
+                <marker id="arch-b-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#5eead4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
                 </marker>
-                <marker id="arch-b-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round"/>
+                <marker id="arch-b-amber-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#fbbf24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </marker>
+                <marker id="arch-b-blue-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#60a5fa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
                 </marker>
               </defs>
 
-              <rect x="0" y="0" width="1160" height="470" rx="22" fill="url(#arch-b-bg)"/>
+              <rect x="0" y="0" width="1200" height="586" rx="24" fill="url(#arch-b-bg)"/>
+              <rect x="0.75" y="0.75" width="1198.5" height="584.5" rx="23.25" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
 
-              <text x="36" y="42" font-family="Outfit, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Full-Duplex 4-Lane Architecture · 听、看、想、做四轨并行</text>
-              <text x="36" y="64" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">实测时间锚点来自 2026-12-28 最新版 Copilot Skydive：判停 418 ms · TTFT 1.93 s · TTFA +34 ms · 提前 −1.25 s 开动</text>
+              <text x="36" y="42" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="22" font-weight="700" fill="#ffffff">Voice Agent（Skydive 模式）· 全双工四轨并行体验</text>
+              <text x="36" y="65" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#94a3b8">不用等说完才动手，也不用等做完才纠正 —— 听、感、想、做四轨实时协同</text>
 
-              <!-- Swimlane backgrounds -->
-              <rect x="28" y="84" width="1104" height="76" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
-              <rect x="28" y="172" width="1104" height="76" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
-              <rect x="28" y="260" width="1104" height="82" rx="12" fill="rgba(39,84,245,0.12)" stroke="rgba(129,140,248,0.28)"/>
-              <rect x="28" y="354" width="1104" height="84" rx="12" fill="rgba(16,185,129,0.10)" stroke="rgba(52,211,153,0.28)"/>
+              <rect x="850" y="24" width="154" height="28" rx="14" fill="rgba(16,185,129,0.16)" stroke="rgba(52,211,153,0.45)"/>
+              <text x="927" y="42.5" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#6ee7b7">① 听到半句即抢跑</text>
+              <rect x="1014" y="24" width="150" height="28" rx="14" fill="rgba(245,158,11,0.16)" stroke="rgba(251,191,36,0.45)"/>
+              <text x="1089" y="42.5" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#fde68a">② 中途插话秒改口</text>
+
+              <!-- Full Original User Input Context Bar -->
+              <rect x="32" y="82" width="1136" height="56" rx="14" fill="url(#arch-b-input)" stroke="rgba(148,163,184,0.22)"/>
+              <rect x="46" y="96" width="108" height="28" rx="8" fill="rgba(15,23,42,0.72)" stroke="rgba(148,163,184,0.28)"/>
+              <text x="100" y="114.5" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#e2e8f0">真实用户语音</text>
+              <text x="172" y="106" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#f8fafc"><tspan fill="#5eead4" font-weight="700">第一幕 · 初始指令：</tspan>“打开 Teams，给玉玲发条消息说，我迟到 5 分钟。”</text>
+              <text x="172" y="126.5" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#fef3c7"><tspan fill="#fbbf24" font-weight="700">第二幕 · 中途插话：</tspan>“等等，别发！把时间改成迟到 10 分钟。”<tspan fill="#94a3b8" font-size="12" font-weight="400">　（全程自然口语，无需停顿等待、无需重头再来）</tspan></text>
+
+              <!-- Swimlanes -->
+              <rect x="32" y="162" width="1136" height="82" rx="13" fill="rgba(255,255,255,0.038)" stroke="rgba(255,255,255,0.08)"/>
+              <rect x="32" y="256" width="1136" height="82" rx="13" fill="rgba(20,184,166,0.06)" stroke="rgba(94,234,212,0.18)"/>
+              <rect x="32" y="350" width="1136" height="86" rx="13" fill="rgba(37,99,235,0.11)" stroke="rgba(96,165,250,0.28)"/>
+              <rect x="32" y="448" width="1136" height="88" rx="13" fill="rgba(16,185,129,0.09)" stroke="rgba(52,211,153,0.26)"/>
 
               <!-- Lane labels -->
-              <text x="48" y="118" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Track 1 · 用户语音</text>
-              <text x="48" y="138" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">自然说话 &amp; 随时改口</text>
+              <text x="52" y="198" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Track 1 · 用户语音输入</text>
+              <text x="52" y="218" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94a3b8">自然说话 · 随时改口</text>
 
-              <text x="48" y="206" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#5eead4">Track 2 · 端侧感知</text>
-              <text x="48" y="226" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">418ms 判停 &amp; 按需截屏</text>
+              <text x="52" y="292" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#5eead4">Track 2 · 实时感知与调度</text>
+              <text x="52" y="312" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94a3b8">意图早切 · 瞬时插话响应</text>
 
-              <text x="48" y="296" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd">Track 3 · Voice Agent</text>
-              <text x="48" y="316" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">多模态推理 &amp; 行级流式</text>
+              <text x="52" y="388" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#93c5fd">Track 3 · 多模态决策规划</text>
+              <text x="52" y="408" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94a3b8">看屏理解 · 持续增量推理</text>
 
-              <text x="48" y="392" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#6ee7b7">Track 4 · 桌面执行</text>
-              <text x="48" y="412" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">键鼠动作 &amp; 提交闸门</text>
+              <text x="52" y="487" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#6ee7b7">Track 4 · 桌面安全执行</text>
+              <text x="52" y="507" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#94a3b8">即时落地 · 发送前安全保护</text>
 
-              <!-- Vertical Overlap Highlight Band -->
-              <rect x="434" y="84" width="274" height="354" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-dasharray="4 4"/>
-              <rect x="485" y="72" width="172" height="22" rx="11" fill="#059669"/>
-              <text x="571" y="87" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#ffffff">全双工重叠区：提前 1.25 s</text>
+              <!-- Vertical Highlight Zones -->
+              <rect x="444" y="162" width="302" height="374" rx="10" fill="rgba(16,185,129,0.075)" stroke="#34d399" stroke-width="1.4" stroke-dasharray="5 4"/>
+              <rect x="493" y="149" width="204" height="24" rx="12" fill="#059669"/>
+              <text x="595" y="165" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">亮点 ① 边说边做 · 半句即抢跑</text>
+
+              <rect x="760" y="162" width="394" height="374" rx="10" fill="rgba(245,158,11,0.055)" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5 4"/>
+              <rect x="850" y="149" width="214" height="24" rx="12" fill="#d97706"/>
+              <text x="957" y="165" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">亮点 ② 随时插话 · 瞬时刹停改口</text>
 
               <!-- Track 1 blocks -->
-              <rect x="210" y="100" width="150" height="44" rx="10" fill="#334155"/>
-              <text x="285" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">前半句：“打开 Teams…”</text>
-              <text x="285" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">自然语流</text>
+              <rect x="236" y="180" width="194" height="46" rx="10" fill="#334155" stroke="rgba(148,163,184,0.28)"/>
+              <text x="333" y="200" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">前半句：“打开 Teams…”</text>
+              <text x="333" y="217" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#cbd5e1">刚说出第一个动作意图</text>
 
-              <rect x="442" y="100" width="258" height="44" rx="10" fill="#334155"/>
-              <text x="571" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#ffffff">后半句：“…给玉玲发消息说迟到 5 分钟”</text>
-              <text x="571" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#5eead4">用户仍在说话</text>
+              <rect x="456" y="180" width="278" height="46" rx="10" fill="#334155" stroke="rgba(94,234,212,0.4)"/>
+              <text x="595" y="200" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">后半句：“…给玉玲发消息说迟到 5 分钟”</text>
+              <text x="595" y="217" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#5eead4">用户话音尚未落下，仍在进行中</text>
 
-              <rect x="748" y="100" width="220" height="44" rx="10" fill="#92400e" stroke="#fbbf24"/>
-              <text x="858" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#fef3c7">中途急喊：“别发！改成 10 分钟”</text>
-              <text x="858" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#fde68a">全双工插话纠偏</text>
+              <rect x="774" y="180" width="236" height="46" rx="10" fill="#92400e" stroke="#fbbf24" stroke-width="1.4"/>
+              <text x="892" y="200" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#fef3c7">急喊：“别发！改成迟到 10 分钟”</text>
+              <text x="892" y="217" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#fde68a">无需等待任务结束，随时打断纠偏</text>
 
               <!-- Track 2 blocks -->
-              <rect x="362" y="188" width="94" height="44" rx="10" fill="#0f766e"/>
-              <text x="409" y="207" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">418 ms 早切</text>
-              <text x="409" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#ccfbf1">68.8% 命中</text>
+              <rect x="316" y="274" width="116" height="46" rx="10" fill="url(#arch-b-teal)"/>
+              <text x="374" y="294" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">半句意图早切</text>
+              <text x="374" y="311" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="10.8" fill="#ccfbf1">不等说完即放行</text>
 
-              <rect x="474" y="188" width="212" height="44" rx="10" fill="#1e293b" stroke="#334155"/>
-              <text x="580" y="207" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">流式 ASR 持续追踪</text>
-              <text x="580" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#94a3b8">Partial 提前 658 ms</text>
+              <rect x="470" y="274" width="250" height="46" rx="10" fill="#1e293b" stroke="rgba(94,234,212,0.32)"/>
+              <text x="595" y="294" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">持续监听后续语流</text>
+              <text x="595" y="311" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="10.8" fill="#94a3b8">实时捕获联系人与消息内容</text>
 
-              <rect x="758" y="188" width="150" height="44" rx="10" fill="#b45309"/>
-              <text x="833" y="207" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">实时插话刹停信号</text>
-              <text x="833" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#fef3c7">立即锁定不可逆提交</text>
+              <rect x="774" y="274" width="164" height="46" rx="10" fill="url(#arch-b-amber)"/>
+              <text x="856" y="294" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">瞬间捕获插话指令</text>
+              <text x="856" y="311" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="10.8" fill="#fef3c7">立刻下发刹停与新意图</text>
 
               <!-- Track 3 blocks -->
-              <rect x="442" y="276" width="176" height="50" rx="10" fill="#2754f5"/>
-              <text x="530" y="297" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13" font-weight="700" fill="#ffffff">TTFT 1.93 s · 缓存 93.7%</text>
-              <text x="530" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#dbeafe">流式吐出第 1 行：打开 Teams</text>
+              <rect x="456" y="368" width="142" height="50" rx="10" fill="url(#arch-b-blue)"/>
+              <text x="527" y="389" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">抢跑规划第 1 步</text>
+              <text x="527" y="407" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#dbeafe">即时下发：打开 Teams</text>
 
-              <rect x="650" y="276" width="146" height="50" rx="10" fill="#3730a3"/>
-              <text x="723" y="297" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">续步推理 2.01 s</text>
-              <text x="723" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.8" fill="#e0e7ff">准备输入聊天内容</text>
+              <rect x="608" y="368" width="126" height="50" rx="10" fill="url(#arch-b-indigo)"/>
+              <text x="671" y="389" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">承接后半句</text>
+              <text x="671" y="407" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="10.8" fill="#e0e7ff">找到玉玲 · 拟稿 5 分钟</text>
 
-              <rect x="920" y="276" width="194" height="50" rx="10" fill="#1d4ed8" stroke="#60a5fa"/>
-              <text x="1017" y="297" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">原地续接：改写为 10 分钟</text>
-              <text x="1017" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.8" fill="#dbeafe">保留已执行状态，不从头重来</text>
+              <rect x="950" y="368" width="192" height="50" rx="10" fill="url(#arch-b-blue)" stroke="#93c5fd"/>
+              <text x="1046" y="389" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">原地续接：改为 10 分钟</text>
+              <text x="1046" y="407" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#dbeafe">保留已打开会话，不从头重来</text>
 
               <!-- Track 4 blocks -->
-              <rect x="576" y="370" width="150" height="52" rx="10" fill="#059669"/>
-              <text x="651" y="391" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13" font-weight="700" fill="#ffffff">+34 ms 首动作落地</text>
-              <text x="651" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d1fae5">Teams 已在前台就绪！</text>
+              <rect x="500" y="466" width="184" height="52" rx="10" fill="url(#arch-b-green)"/>
+              <text x="592" y="488" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">⚡ Teams 抢先就绪</text>
+              <text x="592" y="506" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#d1fae5">话还没说完，App 已在前台</text>
 
-              <rect x="758" y="370" width="150" height="52" rx="10" fill="#7c2d12" stroke="#f97316"/>
-              <text x="833" y="391" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffedd5">🔒 拦截发送键</text>
-              <text x="833" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.8" fill="#fed7aa">错误 5 分钟未发出</text>
+              <rect x="774" y="466" width="164" height="52" rx="10" fill="#7c2d12" stroke="#fb923c" stroke-width="1.4"/>
+              <text x="856" y="488" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffedd5">🔒 实时拦截发送键</text>
+              <text x="856" y="506" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#fed7aa">错误“5 分钟”零误发</text>
 
-              <rect x="930" y="370" width="184" height="52" rx="10" fill="#10b981"/>
-              <text x="1022" y="391" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13" font-weight="700" fill="#ffffff">✓ 仅发送 10 分钟消息</text>
-              <text x="1022" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#ecfdf5">零误发 · 零重新打开应用</text>
+              <rect x="950" y="466" width="192" height="52" rx="10" fill="url(#arch-b-green)" stroke="#6ee7b7"/>
+              <text x="1046" y="488" text-anchor="middle" font-family="Outfit, -apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">✓ 精准发送 10 分钟</text>
+              <text x="1046" y="506" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#ecfdf5">无缝改写 · 一次直达</text>
 
               <!-- Connectors -->
-              <path d="M 409 232 L 409 301 L 436 301" fill="none" stroke="#5eead4" stroke-width="1.8" marker-end="url(#arch-b-mint)"/>
-              <path d="M 600 326 L 600 364" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#arch-b-mint)"/>
-              <path d="M 833 144 L 833 182" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arch-b-amber)"/>
-              <path d="M 833 232 L 833 364" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arch-b-amber)"/>
-              <path d="M 1017 326 L 1017 364" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#arch-b-mint)"/>
+              <path d="M 374 226 L 374 268" fill="none" stroke="#5eead4" stroke-width="1.9" marker-end="url(#arch-b-mint)"/>
+              <path d="M 374 320 L 374 393 L 450 393" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#arch-b-mint)"/>
+              <path d="M 548 418 L 548 460" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#arch-b-mint)"/>
+              <path d="M 671 320 L 671 362" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-dasharray="3 3" marker-end="url(#arch-b-blue-arr)"/>
+              <path d="M 856 226 L 856 268" fill="none" stroke="#fbbf24" stroke-width="2.1" marker-end="url(#arch-b-amber-arr)"/>
+              <path d="M 856 320 L 856 460" fill="none" stroke="#fbbf24" stroke-width="2.1" stroke-dasharray="4 3" marker-end="url(#arch-b-amber-arr)"/>
+              <path d="M 938 297 L 1046 297 L 1046 362" fill="none" stroke="#fbbf24" stroke-width="1.9" marker-end="url(#arch-b-amber-arr)"/>
+              <path d="M 1046 418 L 1046 460" fill="none" stroke="#5eead4" stroke-width="2.1" marker-end="url(#arch-b-mint)"/>
+
+              <!-- Bottom Timeline Direction Footer -->
+              <line x1="236" y1="566" x2="1142" y2="566" stroke="rgba(148,163,184,0.28)" stroke-width="1.2"/>
+              <polygon points="1148,566 1140,562 1140,570" fill="rgba(148,163,184,0.55)"/>
+              <text x="236" y="559" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#64748b">时间轴（自然对话进程）</text>
+              <text x="595" y="559" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6ee7b7">说话与执行高度重叠，显著缩短体感等待</text>
+              <text x="957" y="559" text-anchor="middle" font-family="Inter, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#fde68a">全双工随时接管，杜绝错误提交与重复操作</text>
             </svg>
           </div>
           <!-- Paired Real-Machine Demos mapped 1:1 to Left & Right halves of Diagram B -->
