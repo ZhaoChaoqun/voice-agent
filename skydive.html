@@ -415,11 +415,12 @@
   <title id="how-it-works-title">How it works — Voice Agent（Skydive 模式）工作原理架构图</title>
   <defs>
     <linearGradient id="hiw-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#faf8f5"/>
-      <stop offset="100%" stop-color="#f3efe9"/>
+      <stop offset="0%" stop-color="#fdf7f2"/>
+      <stop offset="52%" stop-color="#f7f5f2"/>
+      <stop offset="100%" stop-color="#edf3fa"/>
     </linearGradient>
     <filter id="hiw-shadow" x="-8%" y="-10%" width="116%" height="128%">
-      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#17171a" flood-opacity="0.065"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="13" flood-color="#1d2433" flood-opacity="0.07"/>
     </filter>
     <marker id="hiw-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#e85d2a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
@@ -430,147 +431,131 @@
   </defs>
 
   <style>
-    .f-sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Outfit", "Inter", sans-serif; }
+    .f-sans { font-family: "Outfit", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Inter", sans-serif; }
     .f-mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
   </style>
 
   <!-- Canvas Background -->
   <rect x="0" y="0" width="1200" height="620" rx="24" fill="url(#hiw-bg)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="23.25" fill="none" stroke="#e6e0d7" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="23.25" fill="none" stroke="#e8e2da" stroke-width="1.5"/>
 
   <!-- Title Block -->
-  <text x="54" y="68" class="f-sans" font-size="38" font-weight="800" letter-spacing="-0.03em" fill="#17171a">How it works</text>
-  <rect x="306" y="42" width="194" height="28" rx="14" fill="#fff1eb" stroke="#f7cbb9"/>
-  <text x="403" y="60.5" text-anchor="middle" class="f-sans" font-size="12" font-weight="700" fill="#d94e1f">Voice Agent · Skydive 模式</text>
-  <text x="54" y="102" class="f-sans" font-size="15.5" fill="#505662">屏幕感知与全双工语音协同进入 —— 实时意图调度、流式规划、安全把关，原生直达桌面。</text>
+  <text x="56" y="70" class="f-sans" font-size="38" font-weight="800" letter-spacing="-0.03em" fill="#17171a">How it works</text>
+  <rect x="306" y="43" width="194" height="28" rx="14" fill="#fff1eb" stroke="#f7cbb9"/>
+  <text x="403" y="61.5" text-anchor="middle" class="f-sans" font-size="12" font-weight="700" fill="#d94e1f">Voice Agent · Skydive 模式</text>
+  <text x="56" y="104" class="f-sans" font-size="15.5" fill="#505662">按需看屏与全双工语音协同进入 —— 每一行原生指令写完即刻过闸落地，全程由你掌控。</text>
 
   <!-- Dotted Feedback Loop Around Bottom -->
-  <path d="M 1140 286 L 1168 286 L 1168 564 L 26 564 L 26 244 L 48 244" fill="none" stroke="#e85d2a" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round" marker-end="url(#hiw-coral)"/>
-  <rect x="402" y="549" width="396" height="30" rx="15" fill="#f5f1eb" stroke="#e8dfd4"/>
-  <text x="600" y="568.5" text-anchor="middle" class="f-sans" font-size="12.5" font-weight="600" fill="#5a606c">每步动作完成后自动感知最新屏幕画面，形成闭环校验</text>
+  <path d="M 1138 286 L 1168 286 L 1168 564 L 26 564 L 26 244 L 48 244" fill="none" stroke="#e85d2a" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round" marker-end="url(#hiw-coral)"/>
+  <rect x="402" y="549" width="396" height="30" rx="15" fill="#f7f4f0" stroke="#e8dfd4"/>
+  <text x="600" y="568.5" text-anchor="middle" class="f-sans" font-size="12.5" font-weight="600" fill="#5a606c">每批动作完成后自动感知最新屏幕画面，形成闭环校验</text>
 
-  <!-- ==================== 1. TOP-LEFT: 屏幕感知 ==================== -->
+  <!-- 1. TOP-LEFT: Screen perception -->
   <g filter="url(#hiw-shadow)">
-    <rect x="54" y="168" width="224" height="148" rx="18" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="54" y="168" width="224" height="148" rx="18" fill="#ffffff" stroke="#ece7e0"/>
   </g>
   <rect x="76" y="188" width="32" height="32" rx="9" fill="#fff1eb"/>
   <path d="M85 200 v-3 h3 M99 197 h3 v3 M102 208 v3 h-3 M88 211 h-3 v-3" fill="none" stroke="#e85d2a" stroke-width="1.9" stroke-linecap="round"/>
   <circle cx="92" cy="204" r="2.3" fill="#e85d2a"/>
-  <text x="118" y="203" class="f-sans" font-size="16.5" font-weight="700" fill="#17171a">屏幕感知</text>
-  <text x="118" y="219" class="f-sans" font-size="11" font-weight="600" fill="#9ca3af">Screen Perception</text>
-  <text x="76" y="250" class="f-sans" font-size="12.8" fill="#525866">按需捕获桌面变化与窗口状态，</text>
-  <text x="76" y="270" class="f-sans" font-size="12.8" fill="#525866">自动画面稳定校验与静态去重，</text>
-  <text x="76" y="290" class="f-sans" font-size="12.8" fill="#525866">无需持续录屏，更轻量省带宽。</text>
+  <text x="76" y="246" class="f-sans" font-size="17" font-weight="700" fill="#17171a">Screen perception</text>
+  <text x="76" y="269" class="f-sans" font-size="12.6" fill="#5a6170">按需捕获桌面变化与窗口状态，</text>
+  <text x="76" y="289" class="f-sans" font-size="12.6" fill="#5a6170">自动画面稳定校验与静态去重。</text>
 
-  <!-- ==================== 2. BOTTOM-LEFT: 全双工语音 ==================== -->
+  <!-- 2. BOTTOM-LEFT: Full-duplex voice -->
   <g filter="url(#hiw-shadow)">
-    <rect x="54" y="344" width="224" height="164" rx="18" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="54" y="344" width="224" height="164" rx="18" fill="#ffffff" stroke="#ece7e0"/>
   </g>
   <rect x="76" y="366" width="32" height="32" rx="9" fill="#fff1eb"/>
   <path d="M84 382 v0 M88 377 v10 M92 374 v16 M96 378 v8 M100 382 v0" stroke="#e85d2a" stroke-width="2" stroke-linecap="round"/>
-  <text x="118" y="381" class="f-sans" font-size="16.5" font-weight="700" fill="#17171a">全双工语音</text>
-  <text x="118" y="397" class="f-sans" font-size="11" font-weight="600" fill="#9ca3af">Full-Duplex Voice</text>
-  <text x="76" y="428" class="f-sans" font-size="12.8" fill="#525866">持续聆听自然口语表达，</text>
-  <text x="76" y="448" class="f-sans" font-size="12.8" fill="#525866">支持边说边做、随时插话打断</text>
-  <text x="76" y="468" class="f-sans" font-size="12.8" fill="#525866">与执行中途无缝改口。</text>
+  <text x="76" y="424" class="f-sans" font-size="17" font-weight="700" fill="#17171a">Full-duplex voice</text>
+  <text x="76" y="447" class="f-sans" font-size="12.6" fill="#5a6170">全双工实时聆听自然口语，</text>
+  <text x="76" y="467" class="f-sans" font-size="12.6" fill="#5a6170">支持边说边做、随时插话与改口。</text>
 
-  <!-- ==================== 3. CENTER-TOP: 多模态规划引擎 ==================== -->
+  <!-- 3. CENTER-TOP: Multimodal planner -->
   <g filter="url(#hiw-shadow)">
-    <rect x="330" y="138" width="322" height="238" rx="20" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="330" y="138" width="324" height="240" rx="20" fill="#ffffff" stroke="#ece7e0"/>
   </g>
-  <text x="354" y="168" class="f-sans" font-size="17.5" font-weight="700" fill="#17171a">多模态规划引擎</text>
-  <text x="488" y="168" class="f-sans" font-size="11.5" font-weight="600" fill="#9ca3af">Multimodal Planner</text>
-  <text x="354" y="190" class="f-sans" font-size="12.3" fill="#646b78">结合当前画面与语境，流式逐行生成桌面动作</text>
+  <text x="354" y="170" class="f-sans" font-size="18" font-weight="700" fill="#17171a">Multimodal planner</text>
+  <text x="354" y="192" class="f-sans" font-size="12.5" fill="#646b78">结合屏幕与语境 · 一行一个原生操作，边吐边执行</text>
 
-  <!-- Dark Live Streaming Action Preview -->
-  <rect x="352" y="206" width="278" height="148" rx="14" fill="#11141c"/>
-  <text x="370" y="234" class="f-mono" font-size="12.5" fill="#6ee7b7">✓</text>
-  <text x="388" y="234" class="f-mono" font-size="12.2" fill="#e5e7eb">open Microsoft Teams</text>
+  <!-- Dark Live Streaming Terminal -->
+  <rect x="352" y="208" width="280" height="148" rx="14" fill="#111318"/>
+  <text x="370" y="236" class="f-mono" font-size="12.5" fill="#6ee7b7">✓</text>
+  <text x="388" y="236" class="f-mono" font-size="12.5" fill="#d1d5db">hotkey cmd space</text>
 
-  <text x="370" y="260" class="f-mono" font-size="12.5" fill="#6ee7b7">✓</text>
-  <text x="388" y="260" class="f-mono" font-size="12.2" fill="#e5e7eb">focus chat · Yulin</text>
+  <text x="370" y="263" class="f-mono" font-size="12.5" fill="#6ee7b7">✓</text>
+  <text x="388" y="263" class="f-mono" font-size="12.5" fill="#d1d5db">text Teams  ·  press return</text>
 
-  <text x="370" y="286" class="f-mono" font-size="12.5" fill="#fb923c">▸</text>
-  <text x="388" y="286" class="f-sans" font-size="12.2" font-weight="600" fill="#ffffff">type "我迟到 10 分钟"</text>
-  <rect x="556" y="272" width="58" height="19" rx="9.5" fill="rgba(251,146,60,0.18)"/>
-  <text x="585" y="285" text-anchor="middle" class="f-mono" font-size="10.2" font-weight="600" fill="#fb923c">running</text>
+  <text x="370" y="290" class="f-mono" font-size="12.5" fill="#fb923c">▸</text>
+  <text x="388" y="290" class="f-mono" font-size="12.5" font-weight="600" fill="#ffffff">click 412 288</text>
+  <rect x="556" y="276" width="60" height="19" rx="9.5" fill="rgba(251,146,60,0.16)"/>
+  <text x="586" y="289" text-anchor="middle" class="f-mono" font-size="10.4" font-weight="600" fill="#fb923c">running</text>
 
-  <text x="370" y="312" class="f-mono" font-size="12.5" fill="#6b7280">·</text>
-  <text x="388" y="312" class="f-mono" font-size="12" fill="#9ca3af">confirm before send</text>
-  <rect x="536" y="301" width="2.2" height="13" fill="#fb923c"/>
+  <text x="370" y="317" class="f-mono" font-size="12.5" fill="#6b7280">·</text>
+  <text x="388" y="317" class="f-mono" font-size="12.5" fill="#9ca3af">text I'll be 10 min late</text>
+  <rect x="571" y="305" width="2.2" height="14" fill="#fb923c"/>
 
-  <line x1="368" y1="327" x2="614" y2="327" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-  <text x="370" y="344" class="f-sans" font-size="11" font-weight="600" fill="#6ee7b7">● 边规划边落地 · 指令逐行实时流式输出</text>
+  <line x1="368" y1="331" x2="616" y2="331" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="370" y="347" class="f-sans" font-size="11" font-weight="600" fill="#6ee7b7">● Line-by-line streaming · 每行写完即刻派发</text>
 
-  <!-- ==================== 4. CENTER-BOTTOM: 实时意图与插话调度 ==================== -->
+  <!-- 4. CENTER-BOTTOM: Turn & steering -->
   <g filter="url(#hiw-shadow)">
-    <rect x="330" y="396" width="322" height="112" rx="20" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="330" y="396" width="324" height="112" rx="20" fill="#ffffff" stroke="#ece7e0"/>
   </g>
-  <text x="354" y="425" class="f-sans" font-size="16.5" font-weight="700" fill="#17171a">实时意图与插话调度</text>
-  <text x="514" y="425" class="f-sans" font-size="11" font-weight="600" fill="#9ca3af">Turn &amp; Steering</text>
-  <text x="354" y="447" class="f-sans" font-size="12.2" fill="#525866">实时识别半句可执行意图与改口信号，边听边调度。</text>
+  <text x="354" y="426" class="f-sans" font-size="17" font-weight="700" fill="#17171a">Turn &amp; steering</text>
+  <text x="354" y="448" class="f-sans" font-size="12.4" fill="#5a6170">实时识别半句可启动意图与中途插话，边听边调度。</text>
 
-  <rect x="354" y="463" width="130" height="29" rx="14.5" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="419" y="481.5" text-anchor="middle" class="f-sans" font-size="11.8" font-weight="700" fill="#047857">⚡ 半句抢跑启动</text>
+  <rect x="354" y="464" width="132" height="29" rx="14.5" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="420" y="482.5" text-anchor="middle" class="f-sans" font-size="11.8" font-weight="700" fill="#047857">⚡ 半句抢跑启动</text>
 
-  <rect x="494" y="463" width="134" height="29" rx="14.5" fill="#fffbeb" stroke="#fde68a"/>
-  <text x="561" y="481.5" text-anchor="middle" class="f-sans" font-size="11.8" font-weight="700" fill="#b45309">🛑 随时插话纠偏</text>
+  <rect x="496" y="464" width="134" height="29" rx="14.5" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="563" y="482.5" text-anchor="middle" class="f-sans" font-size="11.8" font-weight="700" fill="#b45309">🛑 随时插话纠偏</text>
 
-  <!-- ==================== 5. RIGHT-TOP-MID: 安全闸门与确认 ==================== -->
+  <!-- 5. RIGHT-TOP-MID: Safety gate -->
   <g filter="url(#hiw-shadow)">
-    <rect x="716" y="182" width="214" height="194" rx="20" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="716" y="182" width="212" height="196" rx="20" fill="#ffffff" stroke="#ece7e0"/>
   </g>
-  <text x="738" y="213" class="f-sans" font-size="17" font-weight="700" fill="#17171a">安全闸门与确认</text>
-  <text x="738" y="230" class="f-sans" font-size="11" font-weight="600" fill="#9ca3af">Safety &amp; Confirm Gate</text>
-  <text x="738" y="256" class="f-sans" font-size="12.5" fill="#525866">开口改口瞬间撤回待执行</text>
-  <text x="738" y="275" class="f-sans" font-size="12.5" fill="#525866">动作；发送、删除等高风险</text>
-  <text x="738" y="294" class="f-sans" font-size="12.5" fill="#525866">步骤支持先确认再放行。</text>
+  <text x="738" y="218" class="f-sans" font-size="17.5" font-weight="700" fill="#17171a">Safety gate</text>
+  <text x="738" y="244" class="f-sans" font-size="12.6" fill="#5a6170">开口改口即撤回后续许可，</text>
+  <text x="738" y="264" class="f-sans" font-size="12.6" fill="#5a6170">发送、删除等高风险步骤</text>
+  <text x="738" y="284" class="f-sans" font-size="12.6" fill="#5a6170">支持先确认再放行。</text>
 
-  <!-- Spacious Badge Inside Safety Gate -->
-  <rect x="736" y="316" width="174" height="38" rx="19" fill="#fffaf0" stroke="#f0c987" stroke-width="1.4"/>
-  <circle cx="757" cy="335" r="7.5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="34 14"/>
-  <text x="773" y="339.5" class="f-sans" font-size="12.2" font-weight="700" fill="#92400e">风险拦截 · 显式确认</text>
+  <rect x="736" y="314" width="172" height="38" rx="19" fill="#fefbf5" stroke="#e9cfa3" stroke-width="1.5"/>
+  <circle cx="757" cy="333" r="7.5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="34 14"/>
+  <text x="773" y="337.5" class="f-sans" font-size="12.2" font-weight="700" fill="#1f2937">Brake &amp; Confirm</text>
 
-  <!-- ==================== 6. RIGHT-FAR: 原生桌面执行器 ==================== -->
+  <!-- 6. RIGHT-FAR: Executor -->
   <g filter="url(#hiw-shadow)">
-    <rect x="976" y="182" width="164" height="194" rx="20" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="974" y="182" width="164" height="196" rx="20" fill="#ffffff" stroke="#ece7e0"/>
   </g>
-  <circle cx="1014" cy="222" r="16" fill="#e85d2a" opacity="0.14"/>
-  <path d="M1009 213 L1024 222 L1015 224.5 L1012 233 Z" fill="#e85d2a"/>
-  <text x="996" y="264" class="f-sans" font-size="16.5" font-weight="700" fill="#17171a">原生桌面执行器</text>
-  <text x="996" y="281" class="f-sans" font-size="11" font-weight="600" fill="#9ca3af">Desktop Executor</text>
-  <text x="996" y="308" class="f-sans" font-size="12.4" fill="#525866">原生键鼠操作与</text>
-  <text x="996" y="327" class="f-sans" font-size="12.4" fill="#525866">透明画布视觉标注，</text>
-  <text x="996" y="346" class="f-sans" font-size="12.4" fill="#525866">所见即所得免插件。</text>
+  <circle cx="1012" cy="222" r="16" fill="#e85d2a" opacity="0.14"/>
+  <path d="M1007 213 L1022 222 L1013 224.5 L1010 233 Z" fill="#e85d2a"/>
+  <text x="996" y="266" class="f-sans" font-size="17.5" font-weight="700" fill="#17171a">Executor</text>
+  <text x="996" y="292" class="f-sans" font-size="12.6" fill="#5a6170">原生键鼠操控</text>
+  <text x="996" y="312" class="f-sans" font-size="12.6" fill="#5a6170">&amp; 透明画布标注，</text>
+  <text x="996" y="332" class="f-sans" font-size="12.6" fill="#5a6170">所见即所得免插件。</text>
 
-  <!-- ==================== 7. RIGHT-BOTTOM: 始终由你掌控 ==================== -->
+  <!-- 7. RIGHT-BOTTOM: You stay in charge -->
   <g filter="url(#hiw-shadow)">
-    <rect x="716" y="408" width="424" height="100" rx="20" fill="#ffffff" stroke="#ebe5dd"/>
+    <rect x="716" y="408" width="422" height="100" rx="20" fill="#ffffff" stroke="#ece7e0"/>
   </g>
-  <text x="740" y="438" class="f-sans" font-size="16.5" font-weight="700" fill="#17171a">始终由你掌控</text>
-  <text x="850" y="438" class="f-sans" font-size="11.5" font-weight="600" fill="#9ca3af">Human in Control</text>
-  <text x="740" y="463" class="f-sans" font-size="12.8" fill="#525866">动一下鼠标或键盘即<tspan font-weight="700" fill="#17171a">自动让位</tspan>，绝不与你抢焦点；</text>
-  <text x="740" y="485" class="f-sans" font-size="12.8" fill="#525866">随时开口改口原地续接，双击 <tspan font-weight="700" fill="#17171a">Esc</tspan> 立即暂停任务或清屏。</text>
+  <text x="740" y="440" class="f-sans" font-size="17" font-weight="700" fill="#17171a">You stay in charge</text>
+  <text x="740" y="465" class="f-sans" font-size="12.8" fill="#525866">动一下鼠标或键盘即<tspan font-weight="700" fill="#17171a">自动让位</tspan>，绝不与你抢焦点；</text>
+  <text x="740" y="487" class="f-sans" font-size="12.8" fill="#525866">随时开口改口原地续接，双击 <tspan font-weight="700" fill="#17171a">Esc</tspan> 立即暂停或清屏。</text>
 
-  <!-- ==================== CORAL FLOW CONNECTORS ==================== -->
-  <!-- Screen Perception -> Multimodal Planner -->
+  <!-- CORAL FLOW CONNECTORS -->
   <path d="M 278 242 L 323 242" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
-  <!-- Full-Duplex Voice -> Turn & Steering -->
   <path d="M 278 430 C 304 430, 304 452, 323 452" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
-  <!-- Turn & Steering -> Multimodal Planner -->
-  <path d="M 491 396 L 491 382" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
-  <!-- Multimodal Planner -> Safety Gate -->
-  <path d="M 652 266 C 680 266, 684 274, 709 274" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
-  <text x="684" y="242" text-anchor="middle" class="f-sans" font-size="11.2" font-weight="600" fill="#505662">逐行输出</text>
-  <text x="684" y="257" text-anchor="middle" class="f-sans" font-size="11.2" font-weight="600" fill="#e85d2a">即时送审</text>
-  <!-- Turn & Steering -> Safety Gate (mid-flight brake) -->
-  <path d="M 652 452 C 684 452, 680 334, 709 334" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
-  <!-- Safety Gate -> Desktop Executor -->
-  <path d="M 930 284 L 969 284" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
-  <!-- Human in Control -> Desktop Executor dashed yield/pause -->
-  <path d="M 1058 408 L 1058 383" fill="none" stroke="#7c8594" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#hiw-slate)"/>
-  <text x="1069" y="399" class="f-sans" font-size="11.2" font-weight="600" fill="#6b7280">自动让位 / 暂停</text>
+  <path d="M 492 396 L 492 384" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
+  <path d="M 654 268 C 682 268, 686 276, 709 276" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
+  <text x="684" y="244" text-anchor="middle" class="f-sans" font-size="11.2" font-weight="600" fill="#505662">每行写完</text>
+  <text x="684" y="259" text-anchor="middle" class="f-sans" font-size="11.2" font-weight="600" fill="#e85d2a">即刻派发</text>
+  <path d="M 654 452 C 686 452, 682 334, 709 334" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
+  <path d="M 928 286 L 967 286" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#hiw-coral)"/>
+  <path d="M 1056 408 L 1056 385" fill="none" stroke="#7c8594" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#hiw-slate)"/>
+  <text x="1068" y="400" class="f-sans" font-size="11.5" font-weight="600" fill="#6b7280">yield / stop</text>
 </svg>
+
 
           </div>
         </article>
