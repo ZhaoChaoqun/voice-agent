@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN" class="page-detail">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Commerzbank 知识数据 · Voice Agent Demos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1b17'/%3E%3Crect x='9' y='11' width='4' height='10' rx='2' fill='%23f5f0e6'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23f5f0e6'/%3E%3Crect x='19' y='10' width='4' height='12' rx='2' fill='%23f5f0e6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261211-expressive2" />
+</head>
+<body>
+  <header class="site-header detail-header">
+    <a class="back-link" href="./commerzbank.html#knowledge" aria-label="返回 Commerzbank">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a class="keep" href="./index.html">Works</a>
+      <a class="is-active keep" href="./commerzbank.html" aria-current="page">Commerzbank</a>
+      <a href="./haier.html">Haier</a>
+      <a href="./skydive.html">Skydive</a>
+      <a href="./index.html#architecture">Architecture</a>
+      <a href="./index.html#insights">Insights</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="detail-hero">
+      <span class="customer-badge" style="--c:#ffd400"><i></i>Commerzbank · Knowledge MCP data</span>
+      <h1>整理后的官网知识</h1>
+      <p class="lead">Knowledge MCP 背后的全部结构化数据，来自 8 个 commerzbank.de 公开页面（抓取日期见下）。事实保留官网德语原文，每条产品和主题记录都附原文引用。</p>
+      <div class="meta-grid" id="kb-meta"></div>
+      <div class="actions">
+        <a class="btn ghost" href="./assets/data/commerzbank/knowledge.json">knowledge.json</a>
+        <a class="btn ghost" href="./assets/data/commerzbank/faq.json">faq.json</a>
+      </div>
+      <nav class="toc" aria-label="本页目录"><a href="#products">产品 · 15</a><a href="#topics">主题 · 20</a><a href="#faq">FAQ · 54</a><a href="#phones">电话 · 3</a><a href="#quotes">原文引用 · 96</a><a href="#sources">来源页面</a></nav>
+    </section>
+
+    <section class="section band-light deep" id="products">
+      <div class="section-head"><div><span class="chapter-no">Type 1 · keyed by product id</span><h2>产品记录</h2></div><p>每行一个产品，属性是固定字段，<code>get_product</code> 和 <code>compare_products</code> 直接读取。</p></div>
+      <div id="kb-products" class="kb-list"></div>
+    </section>
+
+    <section class="section deep" id="topics">
+      <div class="section-head"><div><span class="chapter-no">Type 2 · Q&amp;A records</span><h2>主题记录</h2></div><p>流程和条件类知识，由 <code>search_knowledge</code> 检索，排序优先于 FAQ。</p></div>
+      <div id="kb-topics" class="kb-list"></div>
+    </section>
+
+    <section class="section band-light deep" id="faq">
+      <div class="section-head"><div><span class="chapter-no">Type 2 · Q&amp;A records</span><h2>FAQ</h2></div><p>由脚本从页面问答区块解析；含未标明产品的金额或互相矛盾的问题已剔除。</p></div>
+      <div id="kb-faq" class="kb-list"></div>
+    </section>
+
+    <section class="section deep" id="phones">
+      <div class="section-head"><div><span class="chapter-no">Voice-specific</span><h2>服务电话</h2></div><p>除了号码本身，每个电话还存了一份"怎么念"的文字版（德语 / 英语），Agent 直接照着念，避免语音合成把长号码读成一个大数或念错分组。</p></div>
+      <div id="kb-phones"></div>
+    </section>
+
+    <section class="section band-light deep" id="quotes">
+      <div class="section-head"><div><span class="chapter-no">Verification</span><h2>原文引用</h2></div><p>每条引用都必须原样出现在来源页面上；<code>verify</code> 脚本逐条检查，价格一变引用就会失败。按来源页面分组。</p></div>
+      <div id="kb-quotes" class="kb-list"></div>
+    </section>
+
+    <section class="section deep" id="sources">
+      <div class="section-head"><div><h2>来源页面</h2></div></div>
+      <div id="kb-sources"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-rule">
+    <a href="./commerzbank.html#knowledge">← 返回 Commerzbank</a>
+    <span>数据整理自 commerzbank.de 公开页面，仅用于演示；以官网和价目表为准。</span>
+  </footer>
+  <script src="./assets/site.js?v=20261211-expressive2" defer></script>
+  <script src="./assets/knowledge-viewer.js?v=20261210-quotes2" defer></script>
+</body>
+</html>

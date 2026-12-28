@@ -1,0 +1,1196 @@
+{
+  "version": 1,
+  "retrieved_at": "2026-11-19",
+  "language": "de",
+  "disclaimer": "Öffentliche Produktinformationen von commerzbank.de, Stand 19.11.2026. Verbindlich sind die Entgeltinformationen und das Preis- und Leistungsverzeichnis der Commerzbank.",
+  "sources": {
+    "girokonten": "https://www.commerzbank.de/privatkunden/girokonten/",
+    "girokonto_eroeffnen": "https://www.commerzbank.de/privatkunden/girokonten/girokonto-eroeffnen/",
+    "kreditkarten": "https://www.commerzbank.de/privatkunden/kreditkarten/",
+    "prepaid": "https://www.commerzbank.de/privatkunden/kreditkarten/prepaid-karte/",
+    "classic": "https://www.commerzbank.de/privatkunden/kreditkarten/classic-kreditkarte/",
+    "premium": "https://www.commerzbank.de/privatkunden/kreditkarten/premium-kreditkarte/",
+    "gold": "https://www.commerzbank.de/privatkunden/kreditkarten/gold-kreditkarte/",
+    "money_mate": "https://www.commerzbank.de/privatkunden/investieren/money-mate/"
+  },
+  "categories": {
+    "girokonto": "Girokonten (Privatkonten)",
+    "kreditkarte": "Kredit-, Prepaid- und Debitkarten",
+    "geldanlage": "Geldanlage"
+  },
+  "products": [
+    {
+      "id": "girokonto",
+      "name": "GiroKonto",
+      "category": "girokonto",
+      "aliases": [
+        "giro konto",
+        "digitales konto",
+        "digital account",
+        "giro account",
+        "basic account",
+        "online konto",
+        "günstigstes konto",
+        "cheapest account"
+      ],
+      "summary": "Das digitale Kontomodell mit den wichtigsten Bankdienstleistungen des Alltags.",
+      "price": "4,90 € pro Monat",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "monatspreis": "4,90 € pro Monat; 0 € in Monaten mit Vermögenswerten ab 50.000 € unter einer Kundennummer (Tagesgeld, Festgeld, Sparen, Girokonten, Depot).",
+        "einstieg": "Bei Online-Eröffnung 3 Monate ohne Kontogebühr; Kontoführungsgebühren fallen erst ab dem 4. Monat an.",
+        "praemie": "Bis zu 200 € bei Online-Eröffnung: 100 € Startguthaben plus 100 € je erfolgreicher Weiterempfehlung (maximal 3 Kunden in 3 Monaten).",
+        "karten": "Girocard (Debitkarte mit Visa-Funktion) und Virtual Debit Card; mobiles Bezahlen mit Apple Pay und Google Pay.",
+        "bargeld": "Kostenlos an Geldautomaten der Commerzbank und der Cash Group in Deutschland (rund 5.000 Automaten).",
+        "schalter_und_beleg": "3,90 € je beleghafter Überweisung, je Scheck sowie je Bargeldein- oder -auszahlung am Schalter.",
+        "service": "Digitale Nutzung (beleglos); Kundensupport an 7 Tagen in der Woche; exklusive Live-Konzerte im Presale.",
+        "gehaltseingang": "Kein Mindestgeldeingang und kein Gehaltseingang erforderlich."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "GiroKonto 4,90€ pro Monat"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "3 Monate ohne Kontogebühr"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Kontoführungsgebühren fallen erst ab dem 4. Monat an"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Bei Vermögenswerten ab 50.000€ im Kalendermonat 0,00€ mtl."
+        ],
+        [
+          "girokonto_eroeffnen",
+          "100€ Startguthaben und 100€ pro erfolgreicher Weiterempfehlung"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Ihr Commerzbank GiroKonto online weiterempfehlen"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "3,90€ je Vorgang/Scheck"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Keine erforderlichen Gehaltseingänge"
+        ]
+      ]
+    },
+    {
+      "id": "klassikkonto",
+      "name": "KlassikKonto",
+      "category": "girokonto",
+      "aliases": [
+        "klassik konto",
+        "klassisches konto",
+        "classic account",
+        "klassik account",
+        "standard account"
+      ],
+      "summary": "Mehr Flexibilität: digitaler Zahlungsverkehr plus Services vor Ort in der Filiale und am Telefon.",
+      "price": "9,90 € pro Monat",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "monatspreis": "9,90 € pro Monat.",
+        "praemie": "Bis zu 150 € bei Online-Eröffnung: 50 € Startguthaben plus 100 € je erfolgreicher Weiterempfehlung (maximal 3 Kunden in 3 Monaten).",
+        "karten": "Bis zu 2 Girocards (Debitkarten mit Visa-Funktion), Visa Debitkarte inklusive, Virtual Debit Card; Apple Pay und Google Pay.",
+        "bargeld": "Kostenlos an Geldautomaten der Commerzbank und der Cash Group in Deutschland.",
+        "schalter_und_beleg": "Beleghafte Aufträge und Bargeldservices am Schalter inklusive, zum Beispiel Überweisungen, Schecks, Bargeldein- und -auszahlungen.",
+        "service": "Umfangreiche Service-Leistungen in der Filiale und am Telefon, Priorität bei Anrufen im Kundenservice; Kundensupport an 7 Tagen in der Woche; exklusive Live-Konzerte im Presale."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "KlassikKonto 9,90€ pro Monat"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "50€ Startguthaben und 100€ pro erfolgreicher Weiterempfehlung"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Ihr Commerzbank KlassikKonto online weiterempfehlen"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Visa Debitkarte inklusive"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Priorität bei Anrufen im Kundenservice"
+        ]
+      ]
+    },
+    {
+      "id": "premiumkonto",
+      "name": "PremiumKonto",
+      "category": "girokonto",
+      "aliases": [
+        "premium konto",
+        "premium account",
+        "premium girokonto",
+        "familienkonto",
+        "family account"
+      ],
+      "summary": "Konto mit vielen Inklusivleistungen, ideal für Familien und Vielreisende: Premiumkarten, Reiseversicherungen und weltweit kostenlose Bargeldauszahlungen.",
+      "price": "12,90 € pro Monat",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "monatspreis": "12,90 € pro Monat.",
+        "praemie": "Bis zu 200 € bei Online-Eröffnung: 50 € Startguthaben plus 150 € je erfolgreicher Weiterempfehlung (maximal 3 Kunden in 3 Monaten).",
+        "karten": "Bis zu 2 Girocards (Debitkarten mit Visa-Funktion), PremiumDebitkarte automatisch inklusive; PremiumKreditkarte nach Kontoeröffnung kostenfrei beantragbar (Bonität vorausgesetzt). Bis zu zwei Premiumkarten für bis zu zwei Verfügungsberechtigte im Preis enthalten.",
+        "bargeld": "Mit den Premiumkarten weltweit auch an Fremdautomaten: pro Jahr und Karte 12 kostenlose Abhebungen im Inland und 25 im Ausland; danach 1,95 %, mindestens 5,98 €. Gebühren des Automatenbetreibers werden nicht erstattet.",
+        "versicherung": "Premium-Versicherungspaket mit Reiseschutz für die ganze Familie: Reise-Rücktrittskosten, Reiseabbruch, Auslandsreise-Unfall, Reise-Service und Notruf, Auslandsreise-Kranken, Reisegepäck, Flugverspätung; für Karteninhaber zusätzlich Handymissbrauchschutz und Bargeldschutz. Gilt auch, wenn die Reise nicht mit der Karte bezahlt wurde.",
+        "extras": "Kostenfreier 3-Raten-Service für Zahlungen ab 200 € mit der Visa PremiumKreditkarte; kostenfreie Priority-Pass-Mitgliedschaft (die einzelnen Lounge-Besuche sind kostenpflichtig).",
+        "schalter_und_beleg": "Umfangreiche Service-Leistungen in der Filiale und am Telefon inklusive, Priorität bei Anrufen im Kundenservice.",
+        "service": "Kundensupport an 7 Tagen in der Woche; exklusive Live-Konzerte im Presale."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "PremiumKonto 12,90€ pro Monat"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "50€ Startguthaben und 150€ pro erfolgreicher Weiterempfehlung"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Ihr Commerzbank PremiumKonto online weiterempfehlen"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "12-mal im Inland und 25-mal im Ausland pro Jahr und Karte"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Flugverspätungs-Versicherung"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Die einzelnen Lounge-Besuche sind kostenpflichtig"
+        ],
+        [
+          "premium",
+          "jede weitere Abhebung 1,95 %1, mind. 5,98 €"
+        ]
+      ]
+    },
+    {
+      "id": "startkonto",
+      "name": "StartKonto",
+      "category": "girokonto",
+      "aliases": [
+        "start konto",
+        "studentenkonto",
+        "student account",
+        "azubikonto",
+        "jugendkonto",
+        "youth account",
+        "schülerkonto",
+        "konto für junge leute",
+        "konto für kinder ab 7"
+      ],
+      "summary": "Kostenloses Konto für junge Leute: Jugendkonto ab 7 Jahren auf Guthabenbasis und Konto für Studenten und Azubis ab 18.",
+      "price": "kostenlos bis 27 Jahre",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "monatspreis": "Kostenlos zwischen 7 und 27 Jahren; mit dem 28. Geburtstag automatische Umstellung auf 9,90 € pro Monat.",
+        "bedingungen": "Private Nutzung, gültiger Ausbildungsnachweis, digitale (beleglose) Kontoführung, Geldautomaten der Commerzbank oder der Cash Group.",
+        "schalter_und_beleg": "2,50 € je beleghafter Überweisung, je Scheck sowie je Bargeldein- oder -auszahlung am Schalter.",
+        "praemie": "Ab 18 Jahren bis zu 55 €: 25 € Startguthaben bei Online-Eröffnung plus 30 € je erfolgreicher Weiterempfehlung (maximal 3 Kunden in 3 Monaten). Für Minderjährige: 25 € Startprämie bei Eröffnung vom 1. September bis 31. Dezember, ausgezahlt drei Monate nach Eröffnung.",
+        "karten": "Girocard (Debitkarte mit Visa-Funktion). Für Studenten, Auszubildende, Praktikanten und Volontäre ab 18 Jahren eine kostenlose Young Visa Kreditkarte dazu (Bonität vorausgesetzt).",
+        "minderjaehrige": "Ab 7 Jahren mit Zustimmung der Eltern; Online Banking, Banking App und Online-Bezahlfunktion nur mit Zustimmung der gesetzlichen Vertreter."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Sie sind zwischen 7 und 27 Jahren"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "(9,90 Euro pro Monat)"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Es liegt ein gültiger Ausbildungsnachweis vor"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "2,50 Euro je Vorgang/Scheck"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "25€ Startguthaben bei Online-Eröffnung und 30€ pro erfolgreicher Weiterempfehlung"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Eröffnen Sie vom 1. September bis 31. Dezember online oder in einer Filiale ein StartKonto"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "kostenlose Young Visa Kreditkarte dazu"
+        ]
+      ]
+    },
+    {
+      "id": "kinderkonto",
+      "name": "Kinderkonto (BambiniKonto)",
+      "category": "girokonto",
+      "aliases": [
+        "bambini konto",
+        "bambinikonto",
+        "kinder konto",
+        "child account",
+        "kids account",
+        "baby konto"
+      ],
+      "summary": "Kostenloses Konto für Kinder von Geburt an bis 7 Jahre, für Kindergeld, Geldgeschenke und Sparbeträge.",
+      "price": "kostenlos",
+      "source": "girokonten",
+      "attributes": {
+        "monatspreis": "Kostenlos.",
+        "zielgruppe": "Kinder von Geburt an bis 7 Jahre; ab 7 Jahren folgt das StartKonto.",
+        "praemie": "25 € Startprämie bei Eröffnung vom 1. September bis 31. Dezember, wenn das Kind noch kein BambiniKonto hat; ausgezahlt drei Monate nach Eröffnung."
+      },
+      "evidence": [
+        [
+          "girokonten",
+          "Kinderkonto: Das kostenlose Konto bis 7 Jahre"
+        ],
+        [
+          "girokonten",
+          "ein BambiniKonto und sichern Sie Ihrem Kind 25 Euro Startprämie"
+        ]
+      ]
+    },
+    {
+      "id": "gemeinschaftskonto",
+      "name": "Gemeinschaftskonto",
+      "category": "girokonto",
+      "aliases": [
+        "gemeinschafts konto",
+        "joint account",
+        "partnerkonto",
+        "konto für paare",
+        "wg konto"
+      ],
+      "summary": "Gemeinsames Girokonto für Paare und WGs; die Kontomodelle sind auch als Gemeinschaftskonto abschließbar.",
+      "price": "je nach Kontomodell",
+      "source": "girokonten",
+      "attributes": {
+        "monatspreis": "Richtet sich nach dem gewählten Kontomodell (GiroKonto, KlassikKonto oder PremiumKonto).",
+        "zielgruppe": "Paare und Wohngemeinschaften, digital und persönlich nutzbar."
+      },
+      "evidence": [
+        [
+          "girokonten",
+          "Gemeinschaftskonto eröffnen – ideal für Paare & WGs"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Unsere Kontomodelle sind auch als Gemeinschaftskonto abschließbar"
+        ]
+      ]
+    },
+    {
+      "id": "prepaidkreditkarte",
+      "name": "Prepaid Kreditkarte",
+      "category": "kreditkarte",
+      "aliases": [
+        "prepaid karte",
+        "prepaid card",
+        "prepaid credit card",
+        "guthabenkarte",
+        "kreditkarte zum aufladen",
+        "prepaid"
+      ],
+      "summary": "Kreditkarte auf Guthabenbasis zum Aufladen: volle Ausgabenkontrolle, keine Bonitätsabfrage, nicht überziehbar.",
+      "price": "39,90 € pro Jahr ab 18; 0 € für 14 bis 18 Jahre",
+      "source": "prepaid",
+      "attributes": {
+        "jahresentgelt": "39,90 € pro Jahr für Karteninhaber ab 18; 0 € für 14 bis 18 Jahre; monatlich kündbar.",
+        "bonitaet": "Keine Bonitätsabfrage, keine Einkommensgrenze, kein Einkommensnachweis; die Schufa spielt keine Rolle.",
+        "abrechnung": "Guthabenbasis: Aufladen per Überweisung oder Dauerauftrag; nicht überziehbar. Maximaler Ladebetrag 5.000 €; Aufladung kommt in der Regel innerhalb von 48 Stunden an.",
+        "bargeld": "Am Geldautomaten im In- und Ausland 1,95 %, mindestens 5,98 €; am Schalter fremder Banken 3 %, mindestens 5,98 € (nicht an Commerzbank-Schaltern).",
+        "auslandseinsatz": "1,75 % außerhalb des Euro-Landes.",
+        "automatenlimit": "Maximal aktuelles Guthaben, höchstens 600 € pro Tag, 2.000 € pro Woche, 4.000 € pro Monat; nicht änderbar.",
+        "versicherung": "Auf der Produktseite sind keine Versicherungen genannt.",
+        "mobil": "Apple Pay und Google Pay.",
+        "lieferzeit": "In der Regel drei Werktage nach Bestellung und Legitimation.",
+        "voraussetzung": "Volljährige Privatpersonen mit Wohnsitz und unbeschränkter Steuerpflicht in Deutschland; nur private Nutzung."
+      },
+      "evidence": [
+        [
+          "prepaid",
+          "39,90€ Für Karteninhaber ab 18 Jahren - monatlich kündbar"
+        ],
+        [
+          "prepaid",
+          "Keine Einkommensgrenze, keine Abfrage der Bonität"
+        ],
+        [
+          "prepaid",
+          "mit maximal 5.000 Euro aufladen"
+        ],
+        [
+          "prepaid",
+          "600€/Kalendertag"
+        ],
+        [
+          "prepaid",
+          "innerhalb von 48 Stunden"
+        ],
+        [
+          "prepaid",
+          "in der Regel drei Werktage"
+        ]
+      ]
+    },
+    {
+      "id": "classickreditkarte",
+      "name": "ClassicKreditkarte",
+      "category": "kreditkarte",
+      "aliases": [
+        "classic kreditkarte",
+        "classic karte",
+        "classic card",
+        "classic credit card",
+        "visa classic",
+        "klassik kreditkarte",
+        "klassische kreditkarte",
+        "standard kreditkarte"
+      ],
+      "summary": "Die klassische Visa-Kreditkarte: weltweit bezahlen, Ausgaben einmal im Monat gebündelt abrechnen.",
+      "price": "39,90 € pro Jahr",
+      "source": "classic",
+      "attributes": {
+        "jahresentgelt": "39,90 € pro Jahr; monatlich kündbar, im Voraus gezahlte Gebühren werden anteilig erstattet.",
+        "bonitaet": "Bonität vorausgesetzt (Schufa-Prüfung); Zahlungslimit bonitätsabhängig.",
+        "abrechnung": "Kartenumsätze werden gesammelt und monatlich vom Girokonto abgebucht.",
+        "bargeld": "Am Geldautomaten im In- und Ausland 1,95 %, mindestens 5,98 €; am Schalter fremder Banken 3 %, mindestens 5,98 €.",
+        "auslandseinsatz": "Bezahlen in Euro in Euro-Ländern kostenlos; außerhalb des Euro-Landes 1,75 %; Währungsumrechnung in anderen EWR-Währungen 0,59 %.",
+        "automatenlimit": "600 € pro Tag, 2.000 € pro Woche, 4.000 € pro Monat.",
+        "versicherung": "Kein Reiseversicherungspaket; für 5 € mehr im Monat bietet die GoldKreditkarte Reiseschutz und Priority Pass.",
+        "extras": "3-Raten-Service kostenfrei zubuchbar (ab 200 €); 7 % Rabatt auf Reisebuchungen bei Travelcentive.com; Online- und Bargeldlimits sowie Länder im Online Banking einstellbar.",
+        "mobil": "Apple Pay, Google Pay, Garmin Pay, Swatch Pay.",
+        "voraussetzung": "Volljährige Privatpersonen mit Wohnsitz und unbeschränkter Steuerpflicht in Deutschland, Bonität vorausgesetzt; online mit Commerzbank Girokonto und Online Banking, sonst in jeder Filiale."
+      },
+      "evidence": [
+        [
+          "classic",
+          "39,90€/Jahr"
+        ],
+        [
+          "classic",
+          "Für nur 5 Euro mehr im Monat"
+        ],
+        [
+          "classic",
+          "600€ / Tag; 2.000€ / Woche; 4.000€ / Monat"
+        ],
+        [
+          "classic",
+          "0,59% auf den Euro-Referenzkurs"
+        ],
+        [
+          "kreditkarten",
+          "Jederzeit kostenfrei zubuchbar zu Ihrer Visa Classic-, Gold- und PremiumKreditkarte"
+        ],
+        [
+          "kreditkarten",
+          "automatisch 7 % Rabatt auf den Reisepreis"
+        ]
+      ]
+    },
+    {
+      "id": "goldkreditkarte",
+      "name": "GoldKreditkarte",
+      "category": "kreditkarte",
+      "aliases": [
+        "gold karte",
+        "gold card",
+        "gold credit card",
+        "visa gold",
+        "goldene kreditkarte",
+        "gold"
+      ],
+      "summary": "Kreditkarte für Reisende mit Reise-Sorglos-Paket und Priority Pass.",
+      "price": "99,90 € pro Jahr",
+      "source": "gold",
+      "attributes": {
+        "jahresentgelt": "99,90 € pro Jahr; monatlich kündbar, im Voraus gezahlte Gebühren werden anteilig erstattet.",
+        "bonitaet": "Bonität vorausgesetzt (Schufa-Prüfung); Zahlungslimit bonitätsabhängig.",
+        "abrechnung": "Kartenumsätze werden gesammelt und monatlich vom Girokonto abgebucht.",
+        "bargeld": "Am Geldautomaten im In- und Ausland 1,95 %, mindestens 5,98 €; am Schalter fremder Banken 3 %, mindestens 5,98 €.",
+        "auslandseinsatz": "Bezahlen in Euro in Euro-Ländern kostenlos; außerhalb des Euro-Landes 1,75 %; Währungsumrechnung in anderen EWR-Währungen 0,59 %.",
+        "automatenlimit": "1.000 € pro Tag, 2.000 € pro Woche, 6.000 € pro Monat.",
+        "versicherung": "Reise-Sorglos-Paket für den Karteninhaber: Auslandsreise-Kranken, Auslandsreise-Unfall, Reise-Rücktrittskosten, Reiseabbruch, Reise-Service und Notruf. Gilt auch, wenn die Reise nicht mit der Karte bezahlt wurde.",
+        "extras": "Priority Pass für Airport-Lounges weltweit; 3-Raten-Service kostenfrei zubuchbar (ab 200 €); 7 % Rabatt bei Travelcentive.com; Notfall-Assistance rund um die Uhr unter +49 89 62 42 45 62.",
+        "mobil": "Apple Pay, Google Pay, Garmin Pay, Swatch Pay.",
+        "voraussetzung": "Volljährige Privatpersonen mit Wohnsitz und unbeschränkter Steuerpflicht in Deutschland, Bonität vorausgesetzt."
+      },
+      "evidence": [
+        [
+          "gold",
+          "99,90 € / Jahr"
+        ],
+        [
+          "gold",
+          "1.000 € / Tag; 2.000 € / Woche; 6.000 € / Monat"
+        ],
+        [
+          "gold",
+          "Reise-Service- und Notruf-Versicherung"
+        ],
+        [
+          "gold",
+          "+49 89 62 42 45 62"
+        ],
+        [
+          "gold",
+          "Mit Priority Pass Zugang zu Airport-Lounges weltweit"
+        ]
+      ]
+    },
+    {
+      "id": "premiumkreditkarte",
+      "name": "PremiumKreditkarte",
+      "category": "kreditkarte",
+      "aliases": [
+        "premium kreditkarte",
+        "premium karte",
+        "premium card",
+        "premium credit card",
+        "visa premium",
+        "premiumdebitkarte",
+        "premium debitkarte",
+        "premium debit card"
+      ],
+      "summary": "Premium-Visa-Kreditkarte, kostenlos und nur in Verbindung mit dem PremiumKonto; auch als PremiumDebitkarte erhältlich.",
+      "price": "kostenlos mit PremiumKonto (12,90 € pro Monat)",
+      "source": "premium",
+      "attributes": {
+        "jahresentgelt": "Kein eigenes Jahresentgelt: kostenlos und ausschließlich in Verbindung mit dem PremiumKonto (12,90 € pro Monat).",
+        "bonitaet": "Nach Kontoeröffnung des PremiumKontos kostenfrei beantragbar, Bonität vorausgesetzt.",
+        "abrechnung": "Kreditkarte mit Verfügungsrahmen und monatlicher Sammelabrechnung; die PremiumDebitkarte bucht direkt vom Girokonto ab.",
+        "bargeld": "12 kostenlose Abhebungen pro Jahr und Karte im Inland und 25 im Ausland, an über 2 Millionen Automaten weltweit; danach 1,95 %, mindestens 5,98 €.",
+        "auslandseinsatz": "Außerhalb des Euro-Landes 1,75 %; Währungsumrechnung in anderen EWR-Währungen 0,59 %.",
+        "automatenlimit": "1.000 € pro Tag, 2.000 € pro Woche, 6.000 € pro Monat.",
+        "versicherung": "Premium-Versicherungspaket für die ganze Familie bei gemeinsamen Reisen: Auslandsreise-Kranken, Auslandsreise-Unfall, Reise-Rücktrittskosten, Reiseabbruch, Reise-Service und Notruf, Reisegepäck, Flugverspätung; Handymissbrauchschutz bis 250 € (Familie) und Bargeld-Schutz bis 250 € (nur Karteninhaber). Gilt auch, wenn die Reise nicht mit der Karte bezahlt wurde.",
+        "extras": "Kostenfreie Priority-Pass-Mitgliedschaft (Lounge-Besuche kostenpflichtig); kostenfreier 3-Raten-Service ab 200 €; SMS-Service ab 200 € Einzelumsatz; kontaktlos bis 50 € ohne PIN; bis zu zwei Premiumkarten pro Konto.",
+        "unterschied_gold": "Anders als bei der GoldKreditkarte gelten neben Reise-Rücktritt und Reiseabbruch auch die übrigen Reiseversicherungen für die ganze Familie, wenn sie gemeinsam reist.",
+        "mobil": "Apple Pay, Google Pay, Garmin Pay, Swatch Pay."
+      },
+      "evidence": [
+        [
+          "premium",
+          "Kostenlos und ausschließlich in Verbindung mit dem zusätzlichen PremiumKonto"
+        ],
+        [
+          "premium",
+          "12 Abhebungen pro Jahr und Karte kostenlos"
+        ],
+        [
+          "premium",
+          "25 Abhebungen pro Jahr und Karte kostenlos"
+        ],
+        [
+          "premium",
+          "bis zu einer Höhe von 250 Euro gegen Diebstahl oder Raub gesichert"
+        ],
+        [
+          "premium",
+          "ab 200 Euro Einzelumsatz"
+        ],
+        [
+          "premium",
+          "bis zu einem Betrag von 50 Euro ohne PIN-Eingabe"
+        ],
+        [
+          "premium",
+          "Im Unterschied zur GoldKreditkarte"
+        ]
+      ]
+    },
+    {
+      "id": "young_visa",
+      "name": "Young Visa Kreditkarte",
+      "category": "kreditkarte",
+      "aliases": [
+        "young visa",
+        "studenten kreditkarte",
+        "student credit card",
+        "kreditkarte für studenten",
+        "jugend kreditkarte"
+      ],
+      "summary": "Kostenlose Kreditkarte für Studierende, Azubis, Praktikanten und Volontäre ab 18 zum StartKonto.",
+      "price": "kostenlos mit StartKonto",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "jahresentgelt": "Kostenlos in Verbindung mit dem StartKonto; Ersatzkarte im In- und Ausland 0 €.",
+        "bonitaet": "Ab 18 Jahren, Bonität vorausgesetzt.",
+        "bargeld": "Am Geldautomaten im In- und Ausland 1,95 %, mindestens 5,98 €, eventuell plus Entgelt des Automatenbetreibers.",
+        "auslandseinsatz": "1,75 % außerhalb des Euro-Landes.",
+        "weitere_entgelte": "SEPA-Rücklastschrift 2,84 €; Mahnung 2,56 €; Abrechnungszweitschrift 1,53 €; Beleganforderung 4,09 €."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "In Verbindung mit dem Start-Konto: kostenlos"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "SEPA: 2,84 Euro"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Inland: 1,95 %, mind. 5,98 Euro"
+        ]
+      ]
+    },
+    {
+      "id": "visa_debitkarte",
+      "name": "Visa Debitkarte",
+      "category": "kreditkarte",
+      "aliases": [
+        "visa debit",
+        "visa debit card",
+        "debitkarte",
+        "debit card",
+        "virtual debit card",
+        "virtuelle debitkarte"
+      ],
+      "summary": "Debitkarte, die jeden Umsatz direkt vom Girokonto abbucht; im KlassikKonto inklusive. Zusätzlich gibt es die virtuelle Virtual Debit Card in der App.",
+      "price": "im KlassikKonto inklusive",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "jahresentgelt": "Im KlassikKonto inklusive.",
+        "abrechnung": "Jeder Umsatz wird direkt vom Girokonto abgebucht; volle Kostenkontrolle.",
+        "akzeptanz": "Weltweit über 34 Millionen Visa-Akzeptanzstellen, online, im Ausland und am Geldautomaten; persönliche PIN im Online Banking wählbar.",
+        "virtual_debit_card": "Bei GiroKonto, KlassikKonto und PremiumKonto: rein digitale Karte in der Banking App für Apple Pay und Google Pay, ohne Plastikkarte."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "über 34 Millionen Visa Akzeptanzstellen"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Die virtuelle Debitkarte ist vollständig digital"
+        ]
+      ]
+    },
+    {
+      "id": "girocard",
+      "name": "Girocard mit Visa-Funktion",
+      "category": "kreditkarte",
+      "aliases": [
+        "girocard",
+        "ec karte",
+        "ec card",
+        "bankkarte",
+        "debitkarte mit visa funktion"
+      ],
+      "summary": "Kontaktlose Debitkarte mit Visa-Funktion zu jedem Girokonto; auch im Ausland und online einsetzbar.",
+      "price": "im Girokonto inklusive",
+      "source": "girokonto_eroeffnen",
+      "attributes": {
+        "jahresentgelt": "Bei GiroKonto inklusive; bei KlassikKonto und PremiumKonto bis zu zwei Girocards inklusive.",
+        "akzeptanz": "Dank Visa-Funktion an über 150 Millionen Akzeptanzstellen, auch außerhalb Europas und für Online-Einkäufe; Apple Pay möglich.",
+        "bargeld": "Kostenlos an Automaten der Commerzbank und der Cash Group (Deutsche Bank, HypoVereinsbank, Postbank und Töchter, rund 5.000 Automaten) sowie in teilnehmenden Supermärkten ab 5 bis 20 € Einkauf.",
+        "lieferzeit": "Die PIN kommt zuerst per Post, die Karte einige Tage später in einem separaten Brief; in der Regel etwa eine Woche nach Kontoeröffnung nutzbar."
+      },
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "an über 150 Millionen Akzeptanzstellen einsetzen"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Insgesamt sind das rund 5.000 Geldautomaten"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "zwischen 5 Euro und 20 Euro"
+        ]
+      ]
+    },
+    {
+      "id": "amex_platinum",
+      "name": "American Express Platinum Card",
+      "category": "kreditkarte",
+      "aliases": [
+        "american express",
+        "amex",
+        "platinum card",
+        "amex platinum"
+      ],
+      "summary": "Partnerkarte von American Express aus Metall für besonders exklusive Ansprüche; Details beim Partner American Express.",
+      "price": "keine Angabe auf den Commerzbank-Seiten",
+      "source": "kreditkarten",
+      "attributes": {
+        "vorteile": "Exklusives Startguthaben für Commerzbank Kunden, Reise- und Lifestyle-Service, kostenfreier Zugang zu Airport-Lounges (inklusive 2x Priority Pass), Status-Upgrades bei Hotel- und Mietwagenpartnern, jährliches Restaurantguthaben, SIXT ride Fahrtguthaben und Online-Reiseguthaben.",
+        "hinweis": "Antrag und Konditionen über die Website des Partners American Express."
+      },
+      "evidence": [
+        [
+          "kreditkarten",
+          "Die American Express® Platinum Card aus Metall"
+        ],
+        [
+          "kreditkarten",
+          "Exklusives Startguthaben für Commerzbank Kunden"
+        ]
+      ]
+    },
+    {
+      "id": "money_mate",
+      "name": "money mate",
+      "category": "geldanlage",
+      "aliases": [
+        "moneymate",
+        "money mate",
+        "mani mate",
+        "geldanlage",
+        "investment",
+        "investieren",
+        "vermögensverwaltung",
+        "fondsanlage",
+        "sparplan",
+        "anlage"
+      ],
+      "summary": "Digitale Geldanlage, bei der Experten der Commerzbank mit Allianz Global Investors das Geld weltweit gestreut anlegen; kein Finanzwissen nötig.",
+      "price": "1,65 % Gesamtkosten pro Jahr",
+      "source": "money_mate",
+      "attributes": {
+        "kosten": "Gesamtkosten für alle Leistungen 1,65 % pro Jahr auf den Anlagebetrag, etwa 1,38 € pro Monat bei 1.000 € Anlagewert; werden mit der Anlage verrechnet; ein kleiner Teil ist vorab nicht exakt kalkulierbar; jährlicher Kostenbericht.",
+        "mindestanlage": "Sparen ab 1 € auf dem Verrechnungskonto; ab 50 € Guthaben werden automatisch Fondsanteile gekauft.",
+        "flexibilitaet": "Keine feste Laufzeit, keine Mindestanlage; jederzeit einzahlen, auszahlen, pausieren oder aussteigen. Bei Auszahlung werden Anteile verkauft; das Geld ist in der Regel spätestens nach fünf Bankarbeitstagen auf dem Referenzkonto.",
+        "anlageloesungen": "Vier Anlagelösungen: defensiv, moderat, entschlossen und mutig. Sie investieren weltweit in Aktien, Anleihen, Rohstoffe und Alternative Investments und unterscheiden sich vor allem in der Aktienquote. Ein höherer Aktienanteil bedeutet mehr Risiko, aber auch bessere Gewinnchancen. Fondstyp gemischte Fonds, Währung Euro, ausschüttend.",
+        "risiko": "Der Wert der Anlage kann schwanken, und Aktienmärkte können Rückgänge verzeichnen. Die Commerzbank empfiehlt, nur Geld anzulegen, das nicht für kurzfristige Anschaffungen eingeplant ist.",
+        "verwaltung": "Experten von Allianz Global Investors verwalten die Anlage; die passende Anlagelösung wird bei der Eröffnung über das Anlegerprofil und das Risikoprofil ermittelt.",
+        "eroeffnung": "Online in drei Schritten: mit dem Anlagerechner einen Plan erstellen, bei der Eröffnung Anlegertyp und passende Lösung ermitteln, dann die Entwicklung in Web und App verfolgen. Ein money mate Depot wird automatisch angelegt.",
+        "kontakt": "Persönliche Beratung digital, telefonisch unter 069 5 8000 8000 oder in der Filiale."
+      },
+      "evidence": [
+        [
+          "money_mate",
+          "1,65% pro Jahr auf Ihren Anlagebetrag"
+        ],
+        [
+          "money_mate",
+          "1,38 Euro monatlich bei einem Anlagewert von 1.000 Euro"
+        ],
+        [
+          "money_mate",
+          "Sobald ein Guthaben von 50 Euro auf Ihrem Verrechnungskonto ist"
+        ],
+        [
+          "money_mate",
+          "spätestens nach fünf Bankarbeitstagen"
+        ],
+        [
+          "money_mate",
+          "Ein höherer Aktienanteil bedeutet mehr Risiko, aber auch bessere Gewinnchancen"
+        ],
+        [
+          "money_mate",
+          "Beachten Sie dabei, dass der Wert Ihrer Anlage schwanken kann"
+        ],
+        [
+          "money_mate",
+          "069 5 8000 8000"
+        ]
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "girokonto_kostenlos",
+      "title": "Wann ist das GiroKonto kostenlos?",
+      "keywords": [
+        "kostenlos",
+        "gebührenfrei",
+        "ohne gebühr",
+        "free",
+        "free of charge",
+        "vermögen",
+        "vermögenswerte",
+        "50.000",
+        "kontoführungsgebühr",
+        "monatspreis"
+      ],
+      "answer": "Das GiroKonto kostet 4,90 € pro Monat. Es ist kostenlos in Monaten, in denen Ihre Vermögenswerte unter einer Kundennummer mindestens 50.000 € betragen (Tagesgeld, Festgeld, Sparkonten, Girokonten und Depot; Negativsalden zählen nicht). Bei Online-Eröffnung fällt die Kontogebühr in den ersten 3 Monaten nicht an. Das StartKonto ist bis 27 Jahre kostenlos.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Bei Vermögenswerten ab 50.000€ im Kalendermonat 0,00€ mtl."
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Kontoführungsgebühren fallen erst ab dem 4. Monat an"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Negativsalden auf Girokonten bleiben unberücksichtigt"
+        ]
+      ]
+    },
+    {
+      "id": "kontoeroeffnung",
+      "title": "Girokonto online eröffnen: Ablauf",
+      "keywords": [
+        "eröffnen",
+        "eröffnung",
+        "kontoeröffnung",
+        "open",
+        "opening",
+        "antrag",
+        "legitimation",
+        "ausweis",
+        "identität",
+        "schritte",
+        "wie lange",
+        "dauer"
+      ],
+      "answer": "In drei Schritten: Online-Antrag in wenigen Minuten ausfüllen, dann Identität im Webbrowser mit Personalausweis oder Reisepass bestätigen, danach kommt eine Bestätigungsmail. Online Banking ist meist 1 bis 2 Werktage nach der Legitimation nutzbar, sobald photoTAN aktiviert ist. Die Girocard-PIN kommt zuerst per Post, die Karte einige Tage später; mit der Girocard bezahlen geht normalerweise etwa eine Woche nach Eröffnung.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Das Online Banking können Sie in der Regel 1–2 Werktage nach Ihrer Legitimierung nutzen"
+        ]
+      ]
+    },
+    {
+      "id": "voraussetzungen_girokonto",
+      "title": "Wer kann ein Girokonto eröffnen?",
+      "keywords": [
+        "voraussetzung",
+        "wer kann",
+        "eligibility",
+        "requirements",
+        "volljährig",
+        "wohnsitz",
+        "steuerpflicht",
+        "geschäftlich",
+        "business",
+        "selbstständig"
+      ],
+      "answer": "Volljährige Personen mit Wohnsitz und unbeschränkter Steuerpflicht in Deutschland, auf eigene Rechnung und nur privat. Für Freiberufler und Gewerbetreibende gibt es Geschäftskonten; als privates Gehaltskonto ist das Girokonto möglich. Für Minderjährige gibt es Kinder- und Jugendkonto.",
+      "source": "girokonten",
+      "evidence": [
+        [
+          "girokonten",
+          "Dieses Angebot richtet sich an volljährige Personen mit Wohnsitz und unbeschränkter Steuerpflicht in Deutschland"
+        ]
+      ]
+    },
+    {
+      "id": "startguthaben",
+      "title": "Bedingungen für Startguthaben und Empfehlungsprämie",
+      "keywords": [
+        "prämie",
+        "praemie",
+        "bonus",
+        "startguthaben",
+        "startprämie",
+        "empfehlung",
+        "weiterempfehlung",
+        "kunden werben kunden",
+        "referral",
+        "welcome bonus",
+        "geld bekommen"
+      ],
+      "answer": "Startguthaben gibt es, wenn Sie in den letzten 24 Monaten kein Commerzbank Girokonto hatten, online eröffnen, das Konto drei Monate aktiv nutzen, also mindestens fünf monatliche Buchungen über je 25 Euro ohne Eigenüberweisungen, und Werbemitteilungen per E-Mail und Telefon für mindestens drei Monate zustimmen. Die Empfehlungsprämie gibt es über Kunden werben Kunden, maximal drei Kunden in drei Monaten. Höhe: GiroKonto 100 plus 100 Euro, KlassikKonto 50 plus 100 Euro, PremiumKonto 50 plus 150 Euro.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Mindestens 5 monatliche Buchungen über je 25€"
+        ]
+      ]
+    },
+    {
+      "id": "kontowechsel",
+      "title": "Kontowechselservice",
+      "keywords": [
+        "wechsel",
+        "kontowechsel",
+        "umzug",
+        "kontoumzug",
+        "switch",
+        "switching",
+        "andere bank",
+        "wechseln"
+      ],
+      "answer": "Der Kontowechselservice ist kostenlos, dauert etwa 10 Minuten und läuft digital in Kooperation mit Kontowechsel24. Direkt nach der Kontoeröffnung beauftragen; wichtige Zahlungspartner wie Arbeitgeber, Vermieter, Mobilfunkanbieter und Versicherungen werden automatisch informiert.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "in Kooperation mit Kontowechsel24"
+        ]
+      ]
+    },
+    {
+      "id": "kontomodell_wechseln",
+      "title": "Kontomodell wechseln als Bestandskunde",
+      "keywords": [
+        "upgrade",
+        "kontomodell wechseln",
+        "modell wechseln",
+        "change account model",
+        "von klassik auf premium",
+        "umstellen"
+      ],
+      "answer": "Bestandskunden mit Online Banking können online zu einem anderen Kontomodell wechseln. Ohne Online Banking zuerst Zugangsdaten beantragen. Auch für Gemeinschaftskonten und unter 18 ist der Wechsel möglich.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Dann können Kontoinhaber hier ganz einfach zu einem anderen Kontomodell wechseln"
+        ]
+      ]
+    },
+    {
+      "id": "bargeld",
+      "title": "Wo kann ich kostenlos Bargeld abheben?",
+      "keywords": [
+        "bargeld",
+        "abheben",
+        "geldautomat",
+        "cash",
+        "atm",
+        "withdraw",
+        "cash group",
+        "supermarkt",
+        "einzahlen"
+      ],
+      "answer": "Mit der Girocard kostenlos an allen Automaten der Commerzbank und der Cash Group in Deutschland, also auch Deutsche Bank, HypoVereinsbank, Postbank und deren Töchter, rund 5.000 Automaten, sowie in teilnehmenden Märkten wie Rewe, Penny, Lidl, Edeka oder DM ab 5 bis 20 Euro Einkauf. An Commerzbank-Automaten ist auch Einzahlen kostenlos. Mit Premiumkarten zusätzlich weltweit 12 Abhebungen im Inland und 25 im Ausland pro Jahr und Karte kostenlos.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "an allen Geldautomaten der Commerzbank kostenfrei Bargeld abheben und einzahlen"
+        ]
+      ]
+    },
+    {
+      "id": "dispokredit",
+      "title": "Dispokredit (eingeräumte Kontoüberziehung)",
+      "keywords": [
+        "dispo",
+        "dispokredit",
+        "dispozins",
+        "überziehung",
+        "kontoüberziehung",
+        "overdraft",
+        "überziehen",
+        "verfügungsrahmen konto"
+      ],
+      "answer": "Auf Wunsch und bei ausreichender Bonität kann ein Dispositionskredit beantragt werden; er ist ein dauerhafter Verfügungsrahmen. Den aktuell gültigen Dispozins nennen die öffentlichen Produktseiten nicht; er steht im Preis- und Leistungsverzeichnis. Kreditaufnahme kostet Geld.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Die jeweils aktuell gültigen Dispozinsen finden Sie in unserem Preis- und Leistungsverzeichnis"
+        ]
+      ]
+    },
+    {
+      "id": "sicherheitsgarantie",
+      "title": "Sicherheitsgarantie im Online Banking",
+      "keywords": [
+        "sicherheit",
+        "sicherheitsgarantie",
+        "phishing",
+        "betrug",
+        "schadsoftware",
+        "security",
+        "fraud",
+        "phototan",
+        "online banking sicher"
+      ],
+      "answer": "Online Banking und Banking App sind mit photoTAN geschützt. Bei Schäden durch Phishing oder Schadsoftware erstattet die Commerzbank den Schaden vollständig, wenn Sie ihn nicht vorsätzlich herbeigeführt haben, die Bank sofort informieren, Strafanzeige erstatten und bei der Aufklärung helfen.",
+      "source": "girokonten",
+      "evidence": [
+        [
+          "girokonten",
+          "Sollte Ihnen durch Phishing oder Schadsoftware ein Schaden entstehen, erstatten wir Ihnen diesen vollständig"
+        ]
+      ]
+    },
+    {
+      "id": "karte_sperren",
+      "title": "Karte verloren oder gestohlen",
+      "keywords": [
+        "verloren",
+        "gestohlen",
+        "sperren",
+        "sperrung",
+        "lost",
+        "stolen",
+        "block card",
+        "missbrauch",
+        "haftung",
+        "notfall"
+      ],
+      "answer": "Lassen Sie die Kreditkarte sofort über die Hotline +49 69 50 50 20 40 sperren, erreichbar rund um die Uhr. Bei Missbrauch ohne eigenes Verschulden haften Sie nicht; bei grober Fahrlässigkeit voll. In der Banking App lassen sich Karten im Notfall auch sperren.",
+      "source": "prepaid",
+      "evidence": [
+        [
+          "prepaid",
+          "+49 69 50 50 20 40"
+        ],
+        [
+          "classic",
+          "Bei Missbrauch ohne Kundenverschulden haften Sie nicht"
+        ]
+      ]
+    },
+    {
+      "id": "kreditkarte_beantragen",
+      "title": "Kreditkarte beantragen",
+      "keywords": [
+        "kreditkarte beantragen",
+        "apply credit card",
+        "beantragen",
+        "bestellen",
+        "schufa",
+        "bonität",
+        "credit check"
+      ],
+      "answer": "Volljährige mit Wohnsitz und unbeschränkter Steuerpflicht in Deutschland und passender Bonität. Online brauchen Sie ein Commerzbank Girokonto und Online Banking: in der App unter Profil, Meine Karten, Neue Kreditkarte bestellen, Modell wählen, der Schufa-Übermittlung zustimmen und mit photoTAN freigeben. Alternativ in jeder Filiale. Die Prepaid Kreditkarte braucht keine Bonitätsprüfung.",
+      "source": "classic",
+      "evidence": [
+        [
+          "classic",
+          "Um online eine Kreditkarte beantragen zu können, benötigen Sie ein Girokonto bei der Commerzbank"
+        ]
+      ]
+    },
+    {
+      "id": "kreditkarte_kosten_ausland",
+      "title": "Kosten beim Bezahlen mit Kreditkarte, auch im Ausland",
+      "keywords": [
+        "ausland",
+        "abroad",
+        "foreign",
+        "auslandseinsatz",
+        "fremdwährung",
+        "currency",
+        "urlaub",
+        "reise",
+        "travel",
+        "kosten kreditkarte"
+      ],
+      "answer": "Bezahlen im Inland und in Euro-Ländern kostet nichts. Außerhalb des Euroraums fallen 1,75 % Auslandseinsatzentgelt an, nicht bei Schwedischen Kronen und Rumänischen Leu; in anderen EWR-Währungen 0,59 % Umrechnungsentgelt. Bargeld am Automaten kostet 1,95 %, mindestens 5,98 €, außer bei den Freiabhebungen der Premiumkarten.",
+      "source": "classic",
+      "evidence": [
+        [
+          "classic",
+          "Für Umsätze, die Sie außerhalb des Euroraums tätigen, berechnen wir ein Entgelt für Auslandseinsätze in Höhe von 1,75 % des Umsatzbetrages"
+        ]
+      ]
+    },
+    {
+      "id": "drei_raten_service",
+      "title": "3-Raten-Service",
+      "keywords": [
+        "raten",
+        "3-raten",
+        "ratenzahlung",
+        "installment",
+        "später bezahlen",
+        "buy now pay later"
+      ],
+      "answer": "Einkäufe ab 200 Euro in drei monatlichen Raten bezahlen. Jederzeit kostenfrei zubuchbar zur Visa Classic-, Gold- und PremiumKreditkarte; einmalige Registrierung im Online Banking. Nicht teilbar sind unter anderem Barverfügungen und Glücksspiel-Umsätze.",
+      "source": "kreditkarten",
+      "evidence": [
+        [
+          "kreditkarten",
+          "ab einem Betrag von 200 Euro in drei monatlichen Raten zu bezahlen"
+        ]
+      ]
+    },
+    {
+      "id": "priority_pass",
+      "title": "Priority Pass und Airport-Lounges",
+      "keywords": [
+        "priority pass",
+        "lounge",
+        "flughafen",
+        "airport",
+        "lounges"
+      ],
+      "answer": "Mit der PremiumKreditkarte ist die Priority-Pass-Mitgliedschaft kostenfrei, die einzelnen Lounge-Besuche sind kostenpflichtig. Die GoldKreditkarte enthält ebenfalls den Priority Pass für Airport-Lounges weltweit.",
+      "source": "premium",
+      "evidence": [
+        [
+          "premium",
+          "Die einzelnen Lounge-Besuche sind kostenpflichtig"
+        ]
+      ]
+    },
+    {
+      "id": "eventim_presale",
+      "title": "Exklusive Live-Konzerte im Presale",
+      "keywords": [
+        "konzert",
+        "konzerte",
+        "tickets",
+        "eventim",
+        "presale",
+        "concert"
+      ],
+      "answer": "Mit einer Commerzbank Visa-Karte, also Visa-Debitkarte, Girocard mit Visa-Funktion oder Visa-Kreditkarte, gibt es Zugang zu exklusiven Ticket-Presales bei EVENTIM, für Volljährige mit Wohnsitz in Deutschland. Bis zu 85.000 Tickets für 12 Konzerte, nach Reihenfolge, solange der Vorrat reicht. Informationen kommen per E-Mail oder App bei Werbeeinwilligung.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "bis zu 85.000 Tickets verteilt auf 12 Konzerte"
+        ]
+      ]
+    },
+    {
+      "id": "travelcentive",
+      "title": "7 % Rabatt bei Reisebuchungen",
+      "keywords": [
+        "travelcentive",
+        "rabatt",
+        "reise buchen",
+        "discount",
+        "reisebuchung"
+      ],
+      "answer": "Auf Travelcentive.com, der Reiseplattform von Visa, gibt es automatisch 7 % Rabatt auf den Reisepreis, wenn Sie mit der Classic-, Gold- oder PremiumKreditkarte von Visa bezahlen.",
+      "source": "kreditkarten",
+      "evidence": [
+        [
+          "kreditkarten",
+          "automatisch 7 % Rabatt auf den Reisepreis"
+        ]
+      ]
+    },
+    {
+      "id": "banking_app",
+      "title": "Banking App",
+      "keywords": [
+        "app",
+        "banking app",
+        "mobile",
+        "smartphone",
+        "apple pay",
+        "google pay",
+        "multibanking",
+        "kontoalarm"
+      ],
+      "answer": "Die Banking App bietet biometrischen Login, Multibanking, Kontoalarm per Push, Foto- und Echtzeitüberweisungen, Karten-Management wie PIN ändern, Limits setzen und Karten sperren, FinanzAnalyse, Chat und authentifizierten Anruf aus der App sowie Apple Pay und Google Pay.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Karten-Management: PIN ändern, Limits setzen, Karten im Notfall sperren"
+        ]
+      ]
+    },
+    {
+      "id": "girokonto_vergleich",
+      "title": "Welches Girokonto passt zu mir?",
+      "keywords": [
+        "welches konto",
+        "vergleich",
+        "unterschied",
+        "which account",
+        "compare",
+        "empfehlung",
+        "passt",
+        "best account"
+      ],
+      "answer": "GiroKonto für 4,90 Euro im Monat für alle, die digital banken. KlassikKonto für 9,90 Euro mit Service in Filiale und am Telefon und Visa Debitkarte. PremiumKonto für 12,90 Euro mit Premiumkarten, Reiseversicherung für die Familie und weltweit kostenlosem Bargeld. Für junge Leute gibt es das kostenlose StartKonto.",
+      "source": "girokonto_eroeffnen",
+      "evidence": [
+        [
+          "girokonto_eroeffnen",
+          "Unser Girokonto-Finder hilft Ihnen bei der Auswahl"
+        ]
+      ]
+    },
+    {
+      "id": "kreditkarten_vergleich",
+      "title": "Welche Kreditkarte passt zu mir?",
+      "keywords": [
+        "welche kreditkarte",
+        "kartenvergleich",
+        "which card",
+        "card comparison",
+        "kreditkarten vergleich"
+      ],
+      "answer": "Prepaid für 39,90 Euro im Jahr ohne Bonitätsprüfung, nur mit Guthaben. ClassicKreditkarte für 39,90 Euro im Jahr mit monatlicher Abrechnung. GoldKreditkarte für 99,90 Euro im Jahr mit Reise-Sorglos-Paket und Priority Pass. PremiumKreditkarte kostenlos mit dem PremiumKonto, mit Familienversicherung und kostenlosen Abhebungen weltweit.",
+      "source": "kreditkarten",
+      "evidence": [
+        [
+          "kreditkarten",
+          "Für jeden die passende Kreditkarte"
+        ]
+      ]
+    },
+    {
+      "id": "kontakt",
+      "title": "Kontakt und Beratung",
+      "keywords": [
+        "kontakt",
+        "beratung",
+        "berater",
+        "termin",
+        "filiale",
+        "telefon",
+        "anrufen",
+        "contact",
+        "advisor",
+        "human",
+        "mensch",
+        "mitarbeiter"
+      ],
+      "answer": "Persönliche Beratung ist in den Beratungscentern und Filialen kostenfrei. Für money mate erreichen Sie die Commerzbank unter 069 5 8000 8000 oder per Terminvereinbarung. Kreditkarten sperren unter +49 69 50 50 20 40. Die Commerzbank ist 24 Stunden erreichbar.",
+      "source": "money_mate",
+      "evidence": [
+        [
+          "money_mate",
+          "069 5 8000 8000"
+        ],
+        [
+          "girokonto_eroeffnen",
+          "Persönliche Beratung zu Produkten und Angeboten über unsere Beratungscenter oder Filialen können Sie jederzeit kostenfrei in Anspruch nehmen"
+        ]
+      ]
+    }
+  ],
+  "phones": [
+    {
+      "number": "+49 69 50 50 20 40",
+      "purpose": "Kartensperre (24/7)",
+      "phone_spoken_de": "plus neunundvierzig. Neunundsechzig. Fünfzig, fünfzig. Zwanzig, vierzig.",
+      "phone_spoken_en": "plus four nine, six nine, fifty, fifty, twenty, forty"
+    },
+    {
+      "number": "069 5 8000 8000",
+      "purpose": "Beratung money mate",
+      "phone_spoken_de": "null, sechs, neun. Fünf. Achttausend. Achttausend.",
+      "phone_spoken_en": "zero six nine, five, eight thousand, eight thousand"
+    },
+    {
+      "number": "+49 89 62 42 45 62",
+      "purpose": "Notfall-Assistance GoldKreditkarte",
+      "phone_spoken_de": "plus neunundvierzig. Neunundachtzig. Zweiundsechzig. Zweiundvierzig. Fünfundvierzig. Zweiundsechzig.",
+      "phone_spoken_en": "plus four nine, eight nine, sixty-two, forty-two, forty-five, sixty-two"
+    }
+  ]
+}

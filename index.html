@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Voice Agent Demos · Work Projects</title>
+  <meta name="description" content="Microsoft &amp; Azure Multimodal Full-Duplex Voice Agent showcase: Commerzbank AVA, Haier smart home, and Copilot Skydive native macOS desktop voice agent." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1b17'/%3E%3Crect x='9' y='11' width='4' height='10' rx='2' fill='%23f5f0e6'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23f5f0e6'/%3E%3Crect x='19' y='10' width='4' height='12' rx='2' fill='%23f5f0e6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261228-max1" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="返回顶部">
+      <span class="brand-mark"><span class="bars"><span></span><span></span><span></span></span></span>
+      Voice Agent Demos
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a class="is-active keep" href="#top" data-nav="works" aria-current="page">Works</a>
+      <a href="#commerzbank" data-nav="commerzbank">Commerzbank</a>
+      <a href="#haier" data-nav="haier">Haier</a>
+      <a href="#skydive" data-nav="skydive">Skydive</a>
+      <a href="#architecture" data-nav="architecture">Architecture</a>
+      <a href="#insights" data-nav="insights">Insights</a>
+    </nav>
+  </header>
+
+  <main id="top" class="hscroll" data-hscroll>
+    <div class="hscroll-pin">
+      <div class="hscroll-track">
+        <section class="panel panel-hero hero" aria-labelledby="hero-title" data-nav="works">
+          <span class="eyebrow" data-load style="--i:0"><span class="dot"></span>Microsoft · Multimodal &amp; Full-Duplex Voice Agent · 2026</span>
+          <h1 id="hero-title" data-load style="--i:1">让 Agent 开口说话，<br /><span class="soft">也把事办完。</span></h1>
+          <p class="hero-lead" data-load style="--i:2">
+            这里收录了三个方向的真实语音 Agent 作品：德国 <b>Commerzbank</b> 银行助手 AVA（网页与电话双渠道）、<b>海尔</b>智能家居（两套 3D 家居界面与"有活人感"的小海 App），以及原生 macOS 桌面语音操控体 <b>Copilot Skydive</b>（底层由多模态、全双工 Voice Agent 驱动，实现实时看屏、边说边做与流式操控桌面）。
+          </p>
+
+          <div class="craft-deck" aria-label="Demo 列表" data-load style="--i:3">
+            <a class="craft-card card-1" href="#cb-web" style="--accent:#df5624; --ink-card:#fff4dc">
+              <div class="pattern pattern-wave" aria-hidden="true"></div>
+              <span class="tag">Commerzbank · Web</span>
+              <div class="content"><h3>AVA<br />Mobile Web</h3><p>问答 + 办业务：提额、开户、办卡、pushTAN</p></div>
+            </a>
+            <a class="craft-card card-2" href="#cb-phone" style="--accent:#f3e8cf; --ink-card:#514a3d">
+              <div class="pattern pattern-grid" aria-hidden="true"></div>
+              <span class="tag">Commerzbank · Phone</span>
+              <div class="content"><h3>AVA<br />on the Phone</h3><p>Twilio 电话线：口述验身 + 短信 TAN</p></div>
+            </a>
+            <a class="craft-card card-3" href="#haier-habitat" style="--accent:#2896d8; --ink-card:#e9f8ff">
+              <div class="pattern pattern-dots" aria-hidden="true"></div>
+              <span class="tag">Haier · Web 1</span>
+              <div class="content"><h3>Home<br />Habitat</h3><p>日光客厅里，一句话控制六种家电</p></div>
+            </a>
+            <a class="craft-card card-4" href="#haier-atelier" style="--accent:#171716; --ink-card:#fff3dd">
+              <div class="pattern pattern-rings" aria-hidden="true"></div>
+              <span class="tag">Haier · Web 2</span>
+              <div class="content"><h3>Home<br />Atelier</h3><p>同一后端，沉浸式暗色海景界面</p></div>
+            </a>
+            <a class="craft-card card-5" href="#xiaohai" style="--accent:#76ee9b; --ink-card:#113722">
+              <div class="pattern pattern-stripes" aria-hidden="true"></div>
+              <span class="tag">Haier · App</span>
+              <div class="content"><h3>小海<br />Live App</h3><p>全双工、会插话、会惊喜的"活人感"</p></div>
+            </a>
+            <a class="craft-card card-6" href="#skydive-steering" style="--accent:#2754f5; --ink-card:#eef4ff">
+              <div class="pattern pattern-orbit" aria-hidden="true"></div>
+              <span class="tag">Copilot · macOS</span>
+              <div class="content"><h3>Copilot<br />Skydive</h3><p>多模态看屏、全双工边说边做、随时语音改口</p></div>
+            </a>
+          </div>
+          <div class="scroll-hint" aria-hidden="true">Scroll <span>→</span></div>
+        </section>
+
+        <section class="panel panel-bridge bridge" aria-label="主题" data-nav="works">
+          <div class="bridge-meta reveal"><span>Microsoft · Multimodal &amp; Full-Duplex Voice Agent</span></div>
+          <span class="bridge-line reveal" aria-hidden="true"></span>
+          <p class="bridge-quote word-reveal">一套多模态全双工语音底座，跨越手机、电话与桌面——<br />从帮你<span class="hl">办银行业务</span>、陪你<span class="hl">过生日</span>，到直接<span class="hl">看屏操控整台电脑</span>。</p>
+        </section>
+
+        <section class="panel panel-chapter bg-light" id="commerzbank" aria-labelledby="cb-title" data-nav="commerzbank">
+          <span class="chapter-no reveal">Chapter 01</span>
+          <div class="chapter-head reveal">
+            <div>
+              <span class="customer-badge" style="--c:#ffd400"><i></i>Customer 01 · Germany · RfP workshop</span>
+              <h2 id="cb-title">Commerzbank · AVA</h2>
+            </div>
+            <p>为 Commerzbank RfP workshop 准备的银行语音助手：同一个知识库和模拟交易后端，分别做了手机网页和真实电话两个渠道，支持德语、英语、中文。</p>
+          </div>
+        </section>
+
+        <article class="panel story bg-light" id="cb-web" data-nav="commerzbank">
+          <div class="story-media has-backdrop stage-titled reveal">
+            <div class="backdrop bg-paperglow grain" aria-hidden="true"></div>
+            <h4 class="stage-title">Mobile Page</h4>
+            <div class="phones aligned">
+              <div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-home.webp" alt="AVA 首页" loading="lazy" /></div></div>
+              <div class="phone"><div class="notch"></div><div class="screen">
+                <video data-autoplay muted loop playsinline preload="none" poster="./assets/media/commerzbank/cb-change-limit-poster.webp" aria-label="AVA 提额流程录屏">
+                  <source src="./assets/media/commerzbank/cb-change-limit.mp4" type="video/mp4" />
+                </video>
+              </div></div>
+            </div>
+          </div>
+          <div class="story-copy reveal" style="--c:#4682f0">
+            <span class="kicker">Demo 01 · Web</span>
+            <h3>AVA Mobile Web</h3>
+            <p>一个手机形态的银行 App：先回答 commerzbank.de 上的产品问题，再在核实身份后真正"办事"——每笔交易都要在 App 内的 pushTAN 卡片上批准，完成后给出参考号。</p>
+            <div class="chips">
+              <span class="chip ms">gpt-realtime-2.1</span><span class="chip ms">MAI-Voice Harper</span><span class="chip">Knowledge MCP</span><span class="chip">Transactions MCP</span><span class="chip">DE / EN / ZH</span>
+            </div>
+            <ul class="highlights">
+              <li>知识问答：首页 6 个常见问题 + 38 个推荐追问节点，答案带出处</li>
+              <li>办业务：取现额度、money mate 定投、在线开户、信用卡申请</li>
+              <li>App 交互卡：选卡、选账户、签署同意、pushTAN 批准 / 拒绝</li>
+              <li>三种输入降噪可选：deep / headset / personal</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="https://commerzbank-ava-cq-7250.proudstone-c607aedc.westus2.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+              <a class="btn ghost" href="./commerzbank.html">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <p class="note">站点需要共享账号登录，密码请私下找我。</p>
+          </div>
+        </article>
+
+        <article class="panel story reverse bg-paper" id="cb-phone" data-nav="commerzbank">
+          <div class="story-media has-backdrop reveal">
+            <div class="backdrop bg-night grain" aria-hidden="true"></div>
+            <div class="call-visual" aria-label="电话通话示意">
+              <div class="screen">
+                <div class="avatar">A</div>
+                <div class="who">AVA · Commerzbank</div>
+                <div class="num">+1 223-***-2579</div>
+                <div class="timer">00:00</div>
+                <div class="bubbles">
+                  <div class="bubble me">I'd like to raise my cash limit.</div>
+                  <div class="bubble">Sure. First I need to verify you. What's your participant number?</div>
+                  <div class="bubble me">5500 123 456</div>
+                  <div class="bubble">Thank you, Erika. You have two cards… Which one should it be?</div>
+                  <div class="bubble">I&apos;ve sent a 6-digit TAN by SMS. Please read it to me.</div>
+                </div>
+                <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="story-copy reveal" style="--c:#38bdf8">
+            <span class="kicker">Demo 02 · Phone</span>
+            <h3>AVA on the Phone</h3>
+            <p>把同一个 Voice Agent 绑定到 Twilio 号码，客户直接拨打电话即可。问答部分和网页一致；办业务时没有屏幕，所以身份核实和交易批准全部改成了"说"出来。</p>
+            <div class="chips">
+              <span class="chip ms">Foundry Telephony</span><span class="chip">Twilio Media Streams</span><span class="chip">Spoken digits</span><span class="chip">SMS TAN (simulated)</span>
+            </div>
+            <ul class="highlights">
+              <li>口述 10 位用户号 + 5 位 PIN，Ava 按两位一组复述确认</li>
+              <li>停顿、分段报号时说 "Go on"，合并多段数字，不计为错误</li>
+              <li>模拟短信 TAN，说错拒绝，错 3 次交易作废</li>
+              <li>同一个 Agent 同时支持知识问答和业务办理</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="./commerzbank.html">查看电话演示脚本 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <p class="note">+1 223-***-2579（现场演示专用号，如需实拨请联系演示团队）</p>
+          </div>
+        </article>
+
+        <section class="panel panel-chapter bg-light" id="haier" aria-labelledby="haier-title" data-nav="haier">
+          <span class="chapter-no reveal">Chapter 02</span>
+          <div class="chapter-head reveal">
+            <div>
+              <span class="customer-badge" style="--c:#0a5bd7"><i></i>Customer 02 · China · Smart home POC</span>
+              <h2 id="haier-title">Haier · 智能家居</h2>
+            </div>
+            <p>面向海尔的智能家居语音 POC：一个模拟家庭 + 五个实时语音模型可切换对比；再往前一步，做了一个参考豆包智能座舱、强调"活人感"的小海 App。</p>
+          </div>
+        </section>
+
+        <article class="panel story bg-light" id="haier-habitat" data-nav="haier">
+          <div class="story-media has-backdrop reveal">
+            <div class="backdrop bg-paperglow grain" aria-hidden="true"></div>
+            <div class="desktop-frame">
+              <div class="bar"><i></i><i></i><i></i><span>haier-home-habitat · southeastasia</span></div>
+              <div class="slides">
+                <img src="./assets/media/haier/habitat-desktop.webp" alt="Habitat 客厅与对话面板" loading="lazy" />
+                <img src="./assets/media/haier/habitat-closed.webp" alt="Habitat 关闭面板后的客厅" loading="lazy" />
+              </div>
+            </div>
+            <div class="float-phone"><div class="phone sm"><div class="notch"></div><div class="screen"><img src="./assets/media/haier/habitat-mobile.webp" alt="Habitat 手机版" loading="lazy" /></div></div></div>
+          </div>
+          <div class="story-copy reveal" style="--c:#4682f0">
+            <span class="kicker">Demo 03 · Web 1</span>
+            <h3>Haier Home · Habitat</h3>
+            <p>1.68 米视角的日光客厅（Three.js）。用户说"打开电视""空调调到 24 度""窗帘拉一半"，Agent 调用家电工具，3D 场景、设备卡片和工具日志同步变化。</p>
+            <div class="chips">
+              <span class="chip ms">Realtime Flash</span><span class="chip ms">gpt-realtime-2.1</span><span class="chip ms">GPT Live</span><span class="chip">Doubao Seeduplex</span><span class="chip">Qwen Realtime</span>
+            </div>
+            <ul class="highlights">
+              <li>六种家电：电视、冰箱、空调、加湿器、灯光、窗帘，另有观影 / 舒适 / 离家场景</li>
+              <li>九个函数，支持"大一点""暗一些"这类相对指令</li>
+              <li>五个模型同一套工具，现场一键切换对比</li>
+              <li>中英双语界面，模型跟随用户说话的语言</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="https://haier-home-habitat.greendesert-4a18c053.southeastasia.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+              <a class="btn ghost" href="./haier.html">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel story reverse bg-paper" id="haier-atelier" data-nav="haier">
+          <div class="story-media has-backdrop reveal">
+            <div class="backdrop bg-paperglow grain" aria-hidden="true"></div>
+            <div class="desktop-frame">
+              <div class="bar"><i></i><i></i><i></i><span>haier-home-atelier-review · southeastasia</span></div>
+              <div class="slides">
+                <img src="./assets/media/haier/atelier-desktop.webp" alt="Atelier 海景客厅与对话面板" loading="lazy" />
+                <img src="./assets/media/haier/atelier-closed.webp" alt="Atelier 关闭面板后的场景" loading="lazy" />
+              </div>
+            </div>
+            <div class="float-phone"><div class="phone sm"><div class="notch"></div><div class="screen"><img src="./assets/media/haier/atelier-mobile.webp" alt="Atelier 手机版" loading="lazy" /></div></div></div>
+          </div>
+          <div class="story-copy reveal" style="--c:#4682f0">
+            <span class="kicker">Demo 04 · Web 2</span>
+            <h3>Haier Home · Atelier</h3>
+            <p>与 Habitat 共用同一个后端和 Agent，只换了前端：暗色海景公寓、自由视角漫游。用来说明 Voice Agent 与 UI 是解耦的——换一套界面，语音能力原样复用。</p>
+            <div class="chips">
+              <span class="chip">Same relay & agents</span><span class="chip">Free camera</span><span class="chip">Guest households</span><span class="chip">Southeast Asia</span>
+            </div>
+            <ul class="highlights">
+              <li>每个浏览器一个独立的模拟家庭，互不干扰</li>
+              <li>托管身份访问 Foundry，浏览器不接触任何凭据</li>
+              <li>窗帘按位置缓动，开关状态跟随窗帘位置</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="https://haier-home-atelier-review.greendesert-4a18c053.southeastasia.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+              <a class="btn ghost" href="./haier.html">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel story bg-light" id="xiaohai" data-nav="haier">
+          <div class="story-media has-backdrop reveal">
+            <div class="backdrop bg-aurora grain" aria-hidden="true"></div>
+            <div class="phones">
+              <div class="phone back"><div class="notch"></div><div class="screen"><img src="./assets/media/xiaohai/01-home.webp" alt="小海首页" loading="lazy" /></div></div>
+              <div class="phone front"><div class="notch"></div><div class="screen">
+                <div class="slides">
+                  <img src="./assets/media/xiaohai/02-chat.webp" alt="对话" data-caption="① 打开对话，像朋友一样聊天" loading="lazy" />
+                  <img src="./assets/media/xiaohai/03-birthday-greeting-cakes.webp" alt="生日祝福" data-caption="② 听到咳嗽暗号，生日惊喜开始" loading="lazy" />
+                  <img src="./assets/media/xiaohai/04-birthday-song-karaoke.webp" alt="生日歌" data-caption="③ 小海放生日歌，屏幕满是蛋糕" loading="lazy" />
+                  <img src="./assets/media/xiaohai/05-candle-card.webp" alt="蜡烛卡" data-caption="④ 对着手机吹蜡烛" loading="lazy" />
+                  <img src="./assets/media/xiaohai/06-candle-out-confetti.webp" alt="彩带" data-caption="⑤ 蜡烛熄灭，彩带庆祝" loading="lazy" />
+                </div>
+                <div class="caption"></div>
+              </div></div>
+            </div>
+          </div>
+          <div class="story-copy reveal" style="--c:#7d60ff">
+            <span class="kicker">Demo 05 · App</span>
+            <h3>小海 · Live App</h3>
+            <p>参考豆包智能座舱视频，模拟海尔智家 App 的通用语音助手。目标不是"执行指令"，而是<b>活人感</b>：会接话、会被打断、能记住"等会儿某件事发生时再做"，并用声音和屏幕特效回应现场。</p>
+            <div class="chips">
+              <span class="chip">Doubao Seeduplex（全双工）</span><span class="chip ms">gpt-realtime-2.1 + 晓晓</span><span class="chip ms">GPT Live</span>
+            </div>
+            <ul class="highlights">
+              <li>生日惊喜不是写死的剧本，而是由通用能力自然组合出来</li>
+              <li>"等我咳嗽两声就开始"这类延迟请求 + 咳嗽 / 吹气检测</li>
+              <li>通用工具：音效、屏幕特效、音乐搜索与播放、时间天气</li>
+              <li>三个引擎同一人设与 UI，可现场切换对比</li>
+            </ul>
+            <div class="actions">
+              <a class="btn ghost" href="./haier.html">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <p class="note">目前只在本地运行（需要豆包 key 和本地 relay），分享时我现场演示。</p>
+          </div>
+        </article>
+
+        <section class="panel panel-chapter bg-paper" id="skydive" aria-labelledby="skydive-title" data-nav="skydive">
+          <span class="chapter-no reveal">Chapter 03</span>
+          <div class="chapter-head reveal">
+            <div>
+              <span class="customer-badge" style="--c:#3867f5"><img class="brand-emblem" src="./assets/media/skydive/brand-icon.png" alt="" />Showcase 03 · Native macOS · Multimodal Desktop Voice Agent</span>
+              <h2 id="skydive-title">Copilot Skydive</h2>
+            </div>
+            <p>纯原生 macOS 实时桌面语音智能体（零语音抢麦、纯视觉静默反馈），<b>底层由多模态、全双工 Voice Agent 驱动</b>——集实时看屏视觉理解、全双工持续聆听与打断、多模态推理、流式指令输出于一体，实现真正的边说边做与中途随时安全改口。</p>
+          </div>
+        </section>
+
+        <article class="panel story bg-paper" id="skydive-steering" data-nav="skydive">
+          <div class="story-media has-backdrop reveal">
+            <div class="backdrop bg-night grain" aria-hidden="true"></div>
+            <div class="desktop-frame video-frame">
+              <div class="bar"><i></i><i></i><i></i><span>copilot-skydive · Teams act-while-speaking &amp; mid-flight steering</span></div>
+              <div class="screen">
+                <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo1-poster.webp" controls aria-label="Copilot Skydive 边说边做与中途安全改口录屏">
+                  <source src="./assets/media/skydive/demo1-teams-act-while-speaking-and-mind-change.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="story-copy reveal" style="--c:#3867f5">
+            <span class="kicker">Demo 06 · Act While You Speak</span>
+            <h3>边说边做与中途安全改口</h3>
+            <p>刚说完 <em>"5 minutes late"</em> 就已拉起 Teams 输入消息；用户中途急喊 <em>"Wait, don't send it, change it to 10 minutes late"</em>，全双工快速刹车与原子安全锁当场截停发送动作，原地改字后再稳稳发出——零误发、零等待。</p>
+            <div class="chips">
+              <span class="chip ms">多模态全双工 Voice Agent</span><span class="chip ms">实时看屏理解</span><span class="chip">400ms 高置信早切</span><span class="chip">全双工原子安全锁</span><span class="chip">纯视觉静默反馈</span>
+            </div>
+            <ul class="highlights">
+              <li>端侧双神经模型语音判停：68.8% 命中 400ms 高置信早切（P50 418ms），前半句话音未落已启动</li>
+              <li>800ms 暂定转写 + 400ms 续说保护：长尾 P90 降 400ms，延迟抖动直降 63.5%</li>
+              <li>全双工原子安全锁 + 焦点基线校验：听见改口 250ms 内锁死发送动作</li>
+              <li>因果状态交接：精准接管未发送草稿，只改错字、不重走流程</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="./skydive.html">真机实测数据 &amp; 8 段演示 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn ghost" href="https://github.com/ZhaoChaoqun/Copilot-Skydive" target="_blank" rel="noopener">GitHub 仓库 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </div>
+            <p class="note">macOS 真机实录 21.5 s（含原声指令）· 点画面右上角"开启声音"听现场改口，全部 8 段实录见详情页。</p>
+          </div>
+        </article>
+
+        <article class="panel story reverse bg-light" id="skydive-streaming" data-nav="skydive">
+          <div class="story-media has-backdrop reveal">
+            <div class="backdrop bg-aurora grain" aria-hidden="true"></div>
+            <div class="desktop-frame video-frame">
+              <div class="bar"><i></i><i></i><i></i><span>copilot-skydive · 2048 pace control &amp; multitask desktop drawing</span></div>
+              <div class="screen">
+                <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo4-poster.webp" controls aria-label="Copilot Skydive 流式操控 2048 与同屏绘图录屏">
+                  <source src="./assets/media/skydive/demo4-2048-pace-control-and-multitask-drawing.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="story-copy reveal" style="--c:#6c4cff">
+            <span class="kicker">Demo 07 · Streaming Execution</span>
+            <h3>行级流式操控与同屏多任务</h3>
+            <p>突破传统「整包生成再执行」的串行等待，采用行级流式指令协议：<b>模型吐出首字（TTFT 1.93 s）后仅 +34 ms，首条桌面动作（TTFA 2.05 s）即刻落地</b>。2048 实盘中随时语音 <em>"Go faster / Slow down"</em> 调速，同时在桌面透明墨水层于右侧画花、左侧画太阳。</p>
+            <div class="chips">
+              <span class="chip ms">TTFA − TTFT (+34ms)</span><span class="chip ms">93.7% 上下文缓存</span><span class="chip">行级流式指令协议</span><span class="chip">智能焦点与无变化熔断</span><span class="chip">透明墨水层</span>
+            </div>
+            <ul class="highlights">
+              <li>今日实测首轮 TTFT 1.93s / TTFA 2.05s（增量仅 +34ms），单句端到端 3.08s 优于同机原版 3.85s</li>
+              <li>双通道并行：屏幕旁白与透明墨水实时上屏 + 键鼠操控严格有序执行</li>
+              <li>高频按键智能节拍 + 智能焦点与无变化熔断：切窗或连续两步无变化自动止损</li>
+              <li>详情页完整呈现「前半句 × 后半句」12 秒重叠瀑布图与 8 大场景带声真机实录</li>
+            </ul>
+            <div class="actions">
+              <a class="btn primary" href="./skydive.html#benchmark-vs-original">看 TTFT/TTFA 对标原版 &amp; 4 套架构图 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn ghost" href="./skydive.html#demos">全部 8 段实录 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <p class="note">macOS 真机实录 48.5 s（含原声调速与同屏绘图指令）· 全部 8 段多场景实录见详情页。</p>
+          </div>
+        </article>
+
+        <section class="panel section panel-section bg-paper" id="architecture" aria-labelledby="arch-title" data-nav="architecture">
+          <div class="section-head reveal">
+            <h2 id="arch-title">同一套多模态全双工底座，四层拼装</h2>
+            <p>三个系列、七组作品的共同骨架：从手机网页、电话热线到原生桌面，底层统一由多模态、全双工 Voice Agent 能力驱动。</p>
+          </div>
+          <div class="arch reveal">
+            <div class="arch-col"><div class="lay">Layer 1 · Client</div><h4>前端与原生渠道</h4><ul><li>手机网页（全双工音频、打断、字幕）</li><li>Three.js 3D 智能家居场景</li><li>Twilio 运营商电话线</li><li>原生 macOS 桌面端（实时看屏、透明墨水）</li></ul></div>
+            <div class="arch-col accent"><div class="lay">Layer 2 · Multimodal Agent</div><h4>多模态全双工编排</h4><ul><li>统一 Agent 定义：人设、规则、工具一处维护</li><li>实时看屏视觉理解 + 多模态流式推理</li><li>行级流式指令输出（TTFT 1.93s → +34ms 落地首动作 TTFA）</li><li>93.7% 上下文缓存命中 + 全双工原子安全锁</li></ul></div>
+            <div class="arch-col accent"><div class="lay">Layer 3 · Full-Duplex Voice</div><h4>全双工语音交互</h4><ul><li>语义判停、背景插话识别与远场降噪</li><li>端侧双神经模型语音判停（400ms 早切）</li><li>800ms 暂定转写 + 400ms 续说保护机制</li><li>自然语音合成或纯视觉静默反馈按场景切换</li></ul></div>
+            <div class="arch-col"><div class="lay">Layer 4 · Tools</div><h4>业务工具与桌面能力</h4><ul><li>银行知识 MCP &amp; 模拟交易 MCP + pushTAN</li><li>家电控制函数、音乐、天气与屏幕特效</li><li>桌面交互能力集：精准键鼠、透明墨水、卡片与画布</li></ul></div>
+          </div>
+        </section>
+
+        <section class="panel section panel-section bg-light" id="insights" aria-labelledby="insights-title" data-nav="insights">
+          <div class="section-head reveal">
+            <h2 id="insights-title">做 demo 时学到的</h2>
+            <p>这些结论都来自真实通话、录音评测、17 场真机实测与线上 trace，详情页里有更多上下文。</p>
+          </div>
+          <div class="insights insights-4">
+            <div class="insight reveal" style="--c:#2896d8"><span class="num">67%→100%</span><h4>dVAD 只开"开始检测"</h4><p>插话 / 附和场景里，Flash 和 gpt-realtime-2.1 的正确率都从 67% 提到 100%，且不增加延迟。</p><span class="src">Haier · backchannel eval</span></div>
+            <div class="insight reveal" style="--c:#2896d8"><span class="num">0/3 vs 3/3</span><h4>一句填充语决定工具调用</h4><p>Flash 的开场白从"好的，稍等。"改成"好的"，关闭类指令的工具调用从 3/3 掉到 0/3。文本测试预测不了音频行为。</p><span class="src">Haier · Flash audio check</span></div>
+            <div class="insight reveal" style="--c:#8a7d6b"><span class="num">+0.95 s</span><h4>Handoff 不如单 Agent</h4><p>把 AVA 拆成多节点 handoff，质量持平，但开场路由多一次推理，首轮慢约 0.95 s。保留扁平单 Agent。</p><span class="src">Commerzbank · handoff A/B</span></div>
+            <div class="insight reveal" style="--c:#8a7d6b"><span class="num">89% vs 86%</span><h4>知识 MCP vs Foundry IQ</h4><p>同一题集上自建 MCP 正确率 89%，Foundry IQ 86%，后者慢约 1.5 s。语音场景选 MCP。</p><span class="src">Commerzbank · grounding report</span></div>
+            <div class="insight reveal" style="--c:#315fcb"><span class="num">2×</span><h4>同一句话说了两遍</h4><p>gpt-realtime-2.1 会把同一句同时放进 commentary 和 final_answer，两遍都被读出。电话版靠指令规避，并已反馈平台。</p><span class="src">Commerzbank · phone traces</span></div>
+            <div class="insight reveal" style="--c:#315fcb"><span class="num">DTMF</span><h4>平台 bug：按键被丢弃</h4><p>Twilio 发送 track="inbound"，Vienna 只认 "inbound_track"，导致 DTMF 全部丢失。已定位并提交修复，电话版先改用口述验身。</p><span class="src">Commerzbank · Twilio telephony</span></div>
+            <div class="insight reveal" style="--c:#3867f5"><span class="num">-63.5%</span><h4>800ms 暂定转写 + 续说保护</h4><p>静音满 800ms 提前启动云端识别，同时并行守护 400ms 续说窗口：实测长尾 P90 降 400ms，延迟抖动从 272.6ms 收敛至 99.6ms。</p><span class="src">Skydive · 17 场真机实测</span></div>
+            <div class="insight reveal" style="--c:#6c4cff"><span class="num">+34 ms</span><h4>行级流式指令，边吐边动手</h4><p>告别整包闭合等待，2026-12-28 真机配对实测：首字（TTFT）到首动作（TTFA）仅 +34 ms，较整包 JSON 省至 4.75 s；前半句话音未落已打开 App，整句说完仅 3.28 秒发出消息。</p><span class="src">Skydive · 全双工重叠执行</span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="hscroll-progress" aria-hidden="true"><i></i></div>
+  </main>
+
+  <footer class="site-footer no-rule">
+    <span>Voice Agent Demos · Enterprise Customer &amp; Partner Showcase · 2026-12</span>
+    <span>所有身份、账户、交易和家电均为模拟数据；非 Commerzbank / 海尔官方应用。Skydive 录屏为 macOS 真机实录。</span>
+  </footer>
+
+  <script src="./assets/site.js?v=20261228-skydive1" defer></script>
+</body>
+</html>

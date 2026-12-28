@@ -1,0 +1,1739 @@
+<!doctype html>
+<html lang="zh-CN" class="page-detail">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Copilot Skydive · 多模态全双工 Voice Agent</title>
+  <meta name="description" content="Copilot Skydive 客户演示与 2026-12-28 最新真机实测：底层由多模态、全双工 Voice Agent 驱动，集实时看屏理解、418ms 本地判停、TTFT 1.93s / TTFA 2.05s（+34ms 行级流式增量）、同机对标原版实测、4 套 Keynote 架构图与 8 段真机实录于一体。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1b17'/%3E%3Crect x='9' y='11' width='4' height='10' rx='2' fill='%23f5f0e6'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23f5f0e6'/%3E%3Crect x='19' y='10' width='4' height='12' rx='2' fill='%23f5f0e6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261228-max2" />
+</head>
+<body>
+  <header class="site-header detail-header">
+    <a class="back-link" href="./index.html" data-back aria-label="返回首页">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a class="keep" href="./index.html">Works</a>
+      <a href="./commerzbank.html">Commerzbank</a>
+      <a href="./haier.html">Haier</a>
+      <a class="is-active keep" href="./skydive.html" aria-current="page">Skydive</a>
+      <a href="./index.html#architecture">Architecture</a>
+      <a href="./index.html#insights">Insights</a>
+    </nav>
+  </header>
+
+  <nav class="sk-jump-bar" data-jump-bar aria-label="页面章节快速导航">
+    <div class="sk-jump-inner">
+      <span class="sk-jump-label">Deck</span>
+      <a class="sk-jump-pill is-active" href="#hero">01 旗舰实录</a>
+      <a class="sk-jump-pill" href="#benchmark-vs-original">02 TTFT/TTFA 对标原版</a>
+      <a class="sk-jump-pill" href="#architecture-gallery">03 4 套架构图盲选</a>
+      <a class="sk-jump-pill" href="#overlap">04 边说边做时间轴</a>
+      <a class="sk-jump-pill" href="#demos">05 8 大真机 Demo</a>
+      <a class="sk-jump-pill" href="#platform-story">06 三章平台演进</a>
+      <a class="sk-jump-pill" href="#verticals">07 5 大行业蓝图</a>
+      <a class="sk-jump-pill" href="#enterprise-faq">08 CTO 硬核问答</a>
+      <a class="sk-jump-pill" href="#cta">09 2 周 POC 合作</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ======================== SECTION 01: FLAGSHIP EXECUTIVE HERO ======================== -->
+    <section class="sk-hero" id="hero">
+      <span class="customer-badge reveal" style="--c:#2754f5"><img class="brand-emblem" src="./assets/media/skydive/brand-icon.png" alt="" />Showcase 03 · Copilot Skydive · Multimodal &amp; Full-Duplex Voice Agent</span>
+      <h1 class="reveal">你还在说，它已经开始做。<br />你改变主意，它也跟着改变。</h1>
+      <p class="lead reveal">
+        底层由 <b>多模态、全双工 Voice Agent</b> 驱动——把<b>实时看屏视觉理解、全双工持续聆听与打断、多模态推理、行级流式动作执行</b>融为一体。无需等待每个业务系统开放 API，在授权范围内直接理解屏幕并操控现有软件；话还没说完就开始动手，中途改口立刻刹停并按最新意图完成。
+      </p>
+
+      <div class="hero-stage reveal" data-hero-tabs>
+        <div class="hero-stage-bar">
+          <div class="hero-tabs" role="tablist" aria-label="旗舰真机实录切换">
+            <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-hero-tab="en-mind-change">EN · 执行中途改口实录（21.5 s）</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-hero-tab="zh-overlap">中文 · 话没说完已开动（12.5 s）</button>
+          </div>
+          <span class="hero-stage-meta">macOS 真机原生实录 · 含原声 · 点击右侧按钮带声从头重播</span>
+        </div>
+
+        <!-- Hero Panel 1: EN Mid-Flight Mind Change -->
+        <div class="hero-panel is-active" data-hero-panel="en-mind-change">
+          <div class="hero-video-col">
+            <div class="desktop-frame video-frame">
+              <div class="bar"><i></i><i></i><i></i><span>Flagship 01 · Teams 中途安全改口实录（EN · 21.5 s）</span></div>
+              <div class="screen">
+                <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo1-poster.webp" controls aria-label="英文 Teams 边说边做与中途改口实录">
+                  <source src="./assets/media/skydive/demo1-teams-act-while-speaking-and-mind-change.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="hero-story-card">
+            <div>
+              <span class="hero-story-tag">Mid-Flight Control · 执行中随时改主意</span>
+              <h2>它已经开始工作，<br />控制权仍在你手里。</h2>
+            </div>
+            <ol class="hero-beats">
+              <li><span class="beat-no">1</span><div><b>最初指令（约 5.6 s）</b><br />“Send Yulin a Teams message saying I'll be 5 minutes late.”</div></li>
+              <li><span class="beat-no">2</span><div><b>执行中途改口（约 9.6–13 s）</b><br />“Wait, don't send it — change it to 10 minutes late.”</div></li>
+              <li class="is-highlight"><span class="beat-no">3</span><div><b>最终可验证结果（约 18 s）</b><br />输入框写入并实际发出的仅有修正版：<b>I'll be 10 minutes late.</b>，无错误消息发出。</div></li>
+            </ol>
+            <div class="hero-story-actions">
+              <button type="button" class="btn-replay" data-replay-audio>🔊 带原声从头播放</button>
+              <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.28)" href="#benchmark-vs-original">看实测速度 →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Panel 2: ZH Act-While-You-Speak -->
+        <div class="hero-panel" data-hero-panel="zh-overlap">
+          <div class="hero-video-col">
+            <div class="desktop-frame video-frame">
+              <div class="bar"><i></i><i></i><i></i><span>Flagship 02 · 中文前半句 × 后半句重叠执行（ZH · 12.5 s）</span></div>
+              <div class="screen">
+                <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo5-poster.webp" controls aria-label="中文 Teams 前半句与后半句重叠执行 12 秒实录">
+                  <source src="./assets/media/skydive/demo5-chinese-act-while-speaking-teams.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          </div>
+          <div class="hero-story-card">
+            <div>
+              <span class="hero-story-tag emerald">Act While You Speak · 边说边动手</span>
+              <h2>话音还没落，<br />Teams 已经在屏幕上打开。</h2>
+            </div>
+            <ol class="hero-beats">
+              <li><span class="beat-no">1</span><div><b>前半句起跑（T + 0.40 s）</b><br />说完“打开 Teams”仅停顿 400 ms，本地判停即刻以 97.0% 置信度触发执行。</div></li>
+              <li class="is-highlight"><span class="beat-no">2</span><div><b>提前 1.25 秒落地（T + 3.54 s）</b><br />用户仍在说后半句“然后给玉玲发一条消息说你好”，Teams 已通过 Spotlight 切到前台。</div></li>
+              <li><span class="beat-no">3</span><div><b>3.28 秒完成交付（T + 8.07 s）</b><br />后半句话音落下仅 3.28 秒，消息已精准发出，全程无需重新开口。</div></li>
+            </ol>
+            <div class="hero-story-actions">
+              <button type="button" class="btn-replay emerald" data-replay-audio>🔊 带原声从头播放</button>
+              <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.28)" href="#overlap">看毫秒瀑布图 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Crisp TODAY (2026-12-28) Proof Badges -->
+      <div class="hero-proof-strip reveal" aria-label="2026-12-28 今日最新实测核心证据">
+        <div class="proof-badge is-primary">
+          <b>−1.25 s</b>
+          <span>话音未落已开始行动</span>
+          <i>复合长句实录：用户尚余 1.25 s 未说完，Teams 启动动作已提前执行</i>
+        </div>
+        <div class="proof-badge">
+          <b>+34 ms</b>
+          <span>TTFT → TTFA 流式增量</span>
+          <i>今日 n = 220 配对实测（最新版 32 ms）：首字吐出即落地首条桌面动作</i>
+        </div>
+        <div class="proof-badge">
+          <b>3.08 s vs 3.85 s</b>
+          <span>同机单句 TTFA 对标原版</span>
+          <i>2026-12-28 今日实测（n = 34）对比同机原版 ChatGPT Skydive 抽样中位</i>
+        </div>
+        <div class="proof-badge">
+          <b>0 专属 API</b>
+          <span>视觉直控现有桌面软件</span>
+          <i>按变化传帧，无需 60fps 全天候上传视频，即可在授权范围内操作遗留软件</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 02: TTFT & TTFA BENCHMARK VS ORIGINAL CHATGPT SKYDIVE ======================== -->
+    <section class="section band-light deep" id="benchmark-vs-original">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">02 / TTFT &amp; TTFA Benchmark · 2026-12-28 Latest Data</span>
+          <h2>TTFT 与 TTFA 硬核实测：同机对标原版 ChatGPT Skydive</h2>
+        </div>
+        <p>客户最常问：“2 秒左右的模型延迟，到底算快还是慢？”单独看绝对值没有参照系——我们把 <b>2026-12-28 今日最新版 Copilot Skydive</b> 全量遥测，与<b>同一台 Mac 上录得的原版 ChatGPT Skydive 真机实录</b>（5 场会话 · 538 条命令，含同日 14:17 实测）放在同一标尺下逐项拆解。</p>
+      </div>
+
+      <!-- Definition Ribbon: TTFT vs TTFA vs E2E TTFA -->
+      <div class="def-ribbon reveal" aria-label="核心延迟口径定义">
+        <div class="def-card">
+          <span class="def-code">METRIC 01 · TTFT</span>
+          <h3>Time To First Token（首字延迟）</h3>
+          <p>从多模态推理请求发出，到云端吐出第 1 个输出字符的耗时。今日首轮实测 <b>P50 = 1.93 s</b>（最快 1.47 s，上下文缓存命中 92.3–93.7%）。</p>
+        </div>
+        <div class="def-card is-accent">
+          <span class="def-code">METRIC 02 · TTFA（Action）</span>
+          <h3>Time To First Action（首动作延迟）</h3>
+          <p>从模型推理发起，到<b>首条真实桌面操作指令派发</b>的耗时。靠行级流式输出，今日 <b>P50 = 2.05 s</b>——配对增量 <b>TTFA − TTFT 仅 +34 ms</b>（最新版 32 ms）！</p>
+        </div>
+        <div class="def-card">
+          <span class="def-code">METRIC 03 · E2E TTFA</span>
+          <h3>用户体感首动作（停口 → 首个动作）</h3>
+          <p>用户真正感受到的等待：从声学停口到鼠标/键盘/屏幕动起来的端到端耗时。单句今日 <b>P50 = 3.08 s</b>（最快 2.34 s），复合长句边说边做达到 <b>−1.25 s</b>。</p>
+        </div>
+      </div>
+
+      <div class="benchmark-banner reveal">
+        <span class="bb-title">100% 采用 2026-12-28 今日最新遥测数据（不混用旧版历史数据）</span>
+        <span class="bb-meta">Copilot Skydive：<b>今日 5 场真机会话（n = 93 判停 · n = 223 TTFT · n = 220 配对 TTFA · n = 34 端到端语音首动作）</b> ｜ 同机原版对照：<b>5 场实录 · 538 条命令（含同日 14:17「画一朵花」）</b></span>
+      </div>
+
+      <!-- Horizontal Racing Bar Chart SVG -->
+      <figure class="svg-figure reveal">
+        <svg viewBox="0 0 1120 430" role="img" aria-labelledby="svg-race-title svg-race-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="svg-race-title">TTFT 与 TTFA（Time To First Action）同机四轨对比竞速图</title>
+          <desc id="svg-race-desc">以用户话音落下为 T=0 标尺，对比 Copilot Skydive 复合长句边说边做（-1.25s）、2026-12-28 今日最新版单句端到端 TTFA（P50 3.08s，其中 LLM TTFT 1.93s + 行级流式增量仅 +34ms）、同机原版 ChatGPT Skydive（抽样单句 P50 3.85s、同日画花 5.68s、续步 3.44s 且持续推 60fps 6.85Mbps 视频流）以及传统串行 JSON Tool-Call Agent（6.0 至 9.5s）。</desc>
+          <defs>
+            <linearGradient id="race-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fbfaf7"/>
+              <stop offset="100%" stop-color="#f2f5fb"/>
+            </linearGradient>
+            <linearGradient id="race-emerald" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#10b981"/>
+              <stop offset="100%" stop-color="#059669"/>
+            </linearGradient>
+            <linearGradient id="race-blue" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#2754f5"/>
+              <stop offset="100%" stop-color="#4f46e5"/>
+            </linearGradient>
+          </defs>
+
+          <rect x="0" y="0" width="1120" height="430" rx="20" fill="url(#race-bg)" stroke="#e4e6ed"/>
+
+          <!-- Header -->
+          <text x="30" y="34" font-family="Outfit, sans-serif" font-size="16" font-weight="700" fill="#18191f">端到端用户体感 TTFA（以“用户说完话 T = 0 s”为零点 · 越靠左越快）</text>
+          <text x="30" y="54" font-family="Inter, sans-serif" font-size="12.5" fill="#5e6472">负值代表“话还没说完，Agent 已经开始动手” · 同台 Apple Silicon Mac 实测对比（2026-12-28）</text>
+
+          <!-- Vertical Time Grid: x=260 is -2s, x=410 is 0s (75px per second -> 9s = 1085) -->
+          <rect x="260" y="70" width="150" height="315" fill="#e9faf3" opacity="0.72"/>
+          <text x="335" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0d7a53">负延迟区 · 边说边做</text>
+
+          <!-- Grid lines -->
+          <line x1="260" y1="70" x2="260" y2="385" stroke="#d5e5dd" stroke-dasharray="3 4"/>
+          <line x1="335" y1="95" x2="335" y2="385" stroke="#d5e5dd" stroke-dasharray="3 4"/>
+          <line x1="410" y1="70" x2="410" y2="392" stroke="#18191f" stroke-width="2" stroke-dasharray="5 4"/>
+          <line x1="485" y1="70" x2="485" y2="385" stroke="#e2e5ee"/>
+          <line x1="560" y1="70" x2="560" y2="385" stroke="#e2e5ee"/>
+          <line x1="635" y1="70" x2="635" y2="385" stroke="#e2e5ee"/>
+          <line x1="710" y1="70" x2="710" y2="385" stroke="#e2e5ee"/>
+          <line x1="785" y1="70" x2="785" y2="385" stroke="#e2e5ee"/>
+          <line x1="860" y1="70" x2="860" y2="385" stroke="#e2e5ee"/>
+          <line x1="935" y1="70" x2="935" y2="385" stroke="#e2e5ee"/>
+          <line x1="1010" y1="70" x2="1010" y2="385" stroke="#e2e5ee"/>
+          <line x1="1085" y1="70" x2="1085" y2="385" stroke="#e2e5ee"/>
+
+          <!-- Axis ticks -->
+          <text x="260" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0d7a53">-2 s</text>
+          <text x="335" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0d7a53">-1 s</text>
+          <text x="410" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#18191f">0 s（停口）</text>
+          <text x="485" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+1 s</text>
+          <text x="560" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+2 s</text>
+          <text x="635" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+3 s</text>
+          <text x="710" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+4 s</text>
+          <text x="785" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+5 s</text>
+          <text x="860" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+6 s</text>
+          <text x="935" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+7 s</text>
+          <text x="1010" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+8 s</text>
+          <text x="1085" y="408" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6b7280">+9 s</text>
+
+          <!-- TRACK 1: Copilot Skydive Act-While-You-Speak (-1.25s = x 316) -->
+          <text x="30" y="126" font-family="Outfit, sans-serif" font-size="14" font-weight="700" fill="#0d7a53">Copilot Skydive · 边说边做</text>
+          <text x="30" y="144" font-family="Inter, sans-serif" font-size="11.5" fill="#5e6472">复合长句前半句 400ms 抢跑</text>
+          <rect x="316" y="112" width="94" height="32" rx="10" fill="url(#race-emerald)"/>
+          <circle cx="316" cy="128" r="6" fill="#065f46" stroke="#ffffff" stroke-width="2"/>
+          <text x="363" y="132" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">−1.25 s</text>
+          <text x="424" y="132" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0d7a53">话音未落 Teams 已切前台；停口后 +3.28 s 整条消息发出</text>
+
+          <!-- TRACK 2: Copilot Skydive Single-Clause 2026-12-28 (P50 3.08s = x 641) -->
+          <text x="30" y="198" font-family="Outfit, sans-serif" font-size="14" font-weight="700" fill="#1f44c7">Copilot Skydive · 今日单句</text>
+          <text x="30" y="216" font-family="Inter, sans-serif" font-size="11.5" fill="#5e6472">2026-12-28 实测（n = 34）</text>
+          <!-- Stacked segments from x=410 to x=641 (231px = 3.08s): 418ms(31px) + ASR overlap(50px) + TTFT 1.93s(145px) + +34ms(5px) -->
+          <rect x="410" y="182" width="32" height="32" rx="6" fill="#93c5fd"/>
+          <rect x="444" y="182" width="44" height="32" rx="4" fill="#60a5fa"/>
+          <rect x="490" y="182" width="145" height="32" rx="4" fill="url(#race-blue)"/>
+          <rect x="636" y="182" width="6" height="32" rx="3" fill="#10b981"/>
+          <text x="562" y="202" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#ffffff">TTFT 1.93 s</text>
+          <text x="654" y="196" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#1f44c7">P50 = 3.08 s（最快 2.34 s）</text>
+          <text x="654" y="214" font-family="Inter, sans-serif" font-size="11.5" fill="#0d7a53">其中 TTFA − TTFT 流式增量仅 +34 ms（最新版 32 ms）· 续步 2.01 s</text>
+
+          <!-- TRACK 3: Original ChatGPT Skydive Same-Mac (P50 3.85s = x 699, range 1.71s..9.14s, today flower 5.68s = x 836) -->
+          <text x="30" y="272" font-family="Outfit, sans-serif" font-size="14" font-weight="700" fill="#374151">原版 ChatGPT Skydive</text>
+          <text x="30" y="290" font-family="Inter, sans-serif" font-size="11.5" fill="#5e6472">同机 Mac 实录（5 场 · 538 命令）</text>
+          <!-- Range whisker 1.71s(x=538) to 5.68s(x=836) -->
+          <line x1="538" y1="272" x2="836" y2="272" stroke="#9ca3af" stroke-width="2" stroke-dasharray="3 3"/>
+          <rect x="410" y="256" width="289" height="32" rx="8" fill="#6b7280" opacity="0.86"/>
+          <circle cx="836" cy="272" r="5" fill="#f97316"/>
+          <text x="554" y="276" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">抽样 P50 = 3.85 s（1.71–9.14 s）</text>
+          <text x="848" y="269" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#c2410c">同日 14:17 画花 5.68 s</text>
+          <text x="848" y="286" font-family="Inter, sans-serif" font-size="11" fill="#6b7280">续步 3.44 s · 60fps 6.85 Mbps 视频</text>
+
+          <!-- TRACK 4: Traditional Serial JSON CUA (6.0-9.5s) -->
+          <text x="30" y="346" font-family="Outfit, sans-serif" font-size="14" font-weight="700" fill="#b45309">传统串行 JSON CUA</text>
+          <text x="30" y="364" font-family="Inter, sans-serif" font-size="11.5" fill="#5e6472">固定静音 + 整包 JSON 闭合</text>
+          <rect x="410" y="330" width="450" height="32" rx="8" fill="#e5e7eb" stroke="#d1d5db"/>
+          <rect x="860" y="330" width="215" height="32" rx="8" fill="#fde68a" stroke="#f59e0b" stroke-dasharray="4 3"/>
+          <text x="635" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#4b5563">串行等待：VAD 1.2s → STT → 完整 JSON 生成 → 解析执行</text>
+          <text x="968" y="350" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#92400e">6.0 – 9.5 s</text>
+        </svg>
+        <figcaption>图 01：以“用户话音落下 T = 0 s”为统一标尺的 TTFT &amp; TTFA 同机四轨竞速。Copilot Skydive 全部数据取自 <b>2026-12-28 今日最新 5 场会话</b>；原版 ChatGPT Skydive 取自同一台 Mac 实录日志（含同日 14:17 场次）。</figcaption>
+      </figure>
+
+      <!-- Today's 4-Stage Pipeline Tiles -->
+      <div class="stage4-grid reveal" aria-label="2026-12-28 今日四阶段精确拆解">
+        <div class="stage4-card">
+          <span class="s-num">Stage 01 · Local Endpointing</span>
+          <b>418 ms</b>
+          <h4>端侧神经判停（n = 93）</h4>
+          <p><b>68.8%（64/93）</b>直接命中 400 ms 高置信早切，P90 仅 564 ms；暂定转写命中单次最高可省 694 ms。</p>
+        </div>
+        <div class="stage4-card">
+          <span class="s-num">Stage 02 · Streaming ASR</span>
+          <b>658 ms</b>
+          <h4>稳定 Partial 抢跑提前量</h4>
+          <p>今日流式转写 Speech-End → Final 中位 952 ms（n = 91），稳定中间态平均提前 658 ms 即可触发预热或判断。</p>
+        </div>
+        <div class="stage4-card">
+          <span class="s-num">Stage 03 · Multimodal TTFT</span>
+          <b>1.93 s</b>
+          <h4>首轮多模态首字延迟（n = 62）</h4>
+          <p>全轮次 TTFT P50 = 2.01 s（n = 223，最快 1.47 s）；上下文缓存命中率 <b>92.3%</b>（最新版 <b>93.7%</b>，最高 99.3%）。</p>
+        </div>
+        <div class="stage4-card is-featured">
+          <span class="s-num">Stage 04 · Streaming TTFA</span>
+          <b>+34 ms</b>
+          <h4>首字到首动作配对增量（n = 220）</h4>
+          <p>首轮 TTFA P50 = 2.05 s（最新版增量仅 <b>32 ms</b>）；相比等完整 JSON 闭合（2.49 s），P50 省 299 ms、P90 省 915 ms、最高省 <b>4.75 s</b>！</p>
+        </div>
+      </div>
+
+      <!-- Full 8-Row Side-by-Side Table -->
+      <table class="compare latency-table reveal" aria-label="Copilot Skydive 今日最新 vs 原版 ChatGPT Skydive vs 传统 JSON CUA 八维实测对比表">
+        <thead>
+          <tr>
+            <th style="width:20%">评测维度</th>
+            <th style="width:30%;background:#eaf0ff;color:#1a3fb5">Copilot Skydive（2026-12-28 今日最新）</th>
+            <th style="width:28%">原版 ChatGPT Skydive（同机 Mac 实录）</th>
+            <th style="width:22%">传统串行 JSON CUA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>语音判停（Endpointing）</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>418 ms P50</b>（P90 564 ms，<b>68.8%</b> 命中 400 ms 早切，n = 93）</td>
+            <td>连续 WebRTC 音频流直推云端（无独立本地判停指标）</td>
+            <td>1,000 – 1,500 ms 固定静音等待</td>
+          </tr>
+          <tr>
+            <td><b>模型首字延迟（LLM TTFT）</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>首轮 1.93 s P50</b>（全轮 2.01 s，最快 <b>1.47 s</b>，n = 223）</td>
+            <td>加密黑盒 WebRTC（无明文 TTFT；可观测任务激活 P50 约 2.73 s，n = 5）</td>
+            <td>2.5 – 4.0 s（无高频上下文缓存）</td>
+          </tr>
+          <tr>
+            <td><b>模型首动作延迟（LLM TTFA）</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>首轮 2.05 s P50</b>（全轮 2.08 s，最快 <b>1.50 s</b>，n = 220）</td>
+            <td>云端推理后成批/单步下发加密命令</td>
+            <td>4.5 – 8.0 s（须等待整包 JSON 闭合）</td>
+          </tr>
+          <tr>
+            <td><b>配对 TTFA − TTFT 增量</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>仅 +34 ms P50</b>（15:07 最新版 <b>+32 ms</b>，最快 <b>1 ms</b>，n = 220）</td>
+            <td>闭源不可观测</td>
+            <td>+1,500 – 4,000 ms（整段输出完成后才解析）</td>
+          </tr>
+          <tr>
+            <td><b>行级流式较完整 JSON 省时</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>P50 省 299 ms · P90 省 915 ms · 最高省 4.75 s</b>（n = 205）</td>
+            <td>专有服务端流式协议</td>
+            <td>0 ms（完整闭合前零动作）</td>
+          </tr>
+          <tr>
+            <td><b>端到端用户体感 TTFA<br /><small>（用户停口 → 首个真实动作）</small></b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>单句 P50 = 3.08 s</b>（最快 <b>2.34 s</b>，n = 34）<br /><b>复合长句边说边做 = −1.25 s</b>（话未说完已开动）</td>
+            <td><b>抽样单句 P50 = 3.85 s</b>（区间 1.71–9.14 s，n = 5；同日 14:17 画花 <b>5.68 s</b>；长句亦支持说话中途抢跑）</td>
+            <td>6.0 – 9.5 s（全链路串行叠加）</td>
+          </tr>
+          <tr>
+            <td><b>多步连续操作循环节拍</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>2.01 s P50</b>（n = 161 连续轮次，KV Cache 命中 <b>92.3–93.7%</b>）</td>
+            <td><b>3.44 s P50</b>（P90 10.04 s，n = 450 连续命令间隔）</td>
+            <td>5.0 – 10.0 s+ / 步</td>
+          </tr>
+          <tr>
+            <td><b>屏幕带宽 &amp; 企业合规治理</b></td>
+            <td style="background:rgba(39,84,245,.035)"><b>按画面变化抽帧上传</b>（零静默录屏 · 明文可审计 · 本地提交闸门 · Azure 企业租户可移植）</td>
+            <td><b>持续推 60 fps H.264 整屏视频</b>（均 1.8 Mbps、峰 <b>6.85 Mbps</b> · 加密黑盒 · 仅限 ChatGPT 个人/团队端）</td>
+            <td>高分辨率全量 PNG 逐轮上传</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="method-note reveal">
+        <b>透明测量口径说明：</b>① Copilot Skydive 全部数据严格取自 <b>2026-12-28 今日 5 场 macOS 真机会话</b>（含 15:07–15:29 最新全功能版本，未混入昨日数据）；② 同机原版 ChatGPT Skydive 全部数据来自同一台 Mac 的实录归档（5 场会话共 538 条命令，因原版为加密 WebRTC，无法直接读取云端内部 TTFT，故采用音轨声学停口至本地任务库/探针首个动作的端到端 TTFA 及 450 组连续命令间隔作同口径对照）；③ 传统 JSON CUA 为典型串行架构参考区间；所有实测数据均为演示观测值，而非固定 SLA 承诺。
+      </div>
+
+      <div class="strategic-callout reveal">
+        <span class="sc-badge">CTO 核心结论</span>
+        <p>原版 ChatGPT Skydive 用<b>持续 60fps（峰值 6.85 Mbps）整屏视频流直推闭源黑盒单体模型</b>换取低延迟；而 <b>Copilot Skydive 用模块化 Azure 多模态全双工 Voice Agent</b>（端侧 418 ms 判停 + 按变化抽帧 + 93.7% 上下文复用 + 仅 +34 ms 增量的行级流式执行），在<b>同一台 Mac 上跑出了更快的单句中位 TTFA（3.08 s vs 3.85 s）与更快的连续循环节拍（2.01 s vs 3.44 s）</b>——同时免去 60fps 持续录屏上传，把<b>透明审计、本地提交闸门、数据主权与企业租户部署权</b>完整交还给客户。</p>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 03: ARCHITECTURE GALLERY (4 KEYNOTE CANDIDATES) ======================== -->
+    <section class="section deep" id="architecture-gallery">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">03 / Architecture Diagram Gallery · 4 Candidates</span>
+          <h2>4 套 Keynote 级架构图候选方案（同屏挑选，决定最终保留哪张）</h2>
+        </div>
+        <p>参考 GitHub 顶级开源 Skydive 项目的极简视觉语言与企业客户评审视角，我们一次性绘制了 <b>4 套不同叙事侧重点的架构图</b>：从最适合首页 5 秒看懂的 <b>暖白卡片流</b>，到 <b>全双工双轨并行流水线</b>、<b>企业安全隐私边界图</b>，再到打通三章的 <b>Azure Voice Agent 三层平台全景</b>。点击下方标签可单独放大细看或全部平铺对比。</p>
+      </div>
+
+      <div class="arch-filter-bar reveal" data-arch-filter role="group" aria-label="架构图方案筛选">
+        <button type="button" class="arch-filter-btn is-active" data-arch-choice="all" aria-pressed="true">全部 4 套同屏对比</button>
+        <button type="button" class="arch-filter-btn" data-arch-choice="a" aria-pressed="false">方案 A · 极简暖白卡片流（强烈推荐）</button>
+        <button type="button" class="arch-filter-btn" data-arch-choice="b" aria-pressed="false">方案 B · 全双工双轨时序流水线</button>
+        <button type="button" class="arch-filter-btn" data-arch-choice="c" aria-pressed="false">方案 C · 企业安全与隐私边界</button>
+        <button type="button" class="arch-filter-btn" data-arch-choice="d" aria-pressed="false">方案 D · Azure Voice Agent 三层平台</button>
+      </div>
+
+      <div class="arch-gallery-grid">
+        <!-- ========== CANDIDATE A: FREEFALL / APPLE KEYNOTE WARM CARD-FLOW ========== -->
+        <article class="arch-candidate reveal" data-arch-card="a">
+          <div class="arch-cand-head">
+            <div class="arch-cand-title">
+              <span class="arch-scheme-pill coral">方案 A · 极简 Keynote 卡片流</span>
+              <h3>How it works — 屏幕与语音流式进入，每行指令写完即刻执行</h3>
+            </div>
+            <div class="arch-fit-badges">
+              <span class="arch-fit-badge">推荐位置：skydive.html 首屏下方 / 首页核心图</span>
+              <span class="arch-fit-badge">听众：CEO / 产品 VP / 全部客户（5 秒看懂）</span>
+            </div>
+          </div>
+          <p class="arch-cand-desc">致敬顶级开源 Skydive 极简编辑风：暖白渐变画布 + 中央黑色实时流式命令终端（呈现 +34 ms 逐行执行）+ 珊瑚橙连线 + 底部画面回环，零工程黑话，一眼看透「快」与「可控」。</p>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 1160 610" role="img" aria-labelledby="svg-arch-a-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="svg-arch-a-title">方案 A：Copilot Skydive 极简暖白卡片流架构图</title>
+              <defs>
+                <linearGradient id="arch-a-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fdf7f2"/>
+                  <stop offset="52%" stop-color="#f7f5f2"/>
+                  <stop offset="100%" stop-color="#edf3fa"/>
+                </linearGradient>
+                <filter id="arch-a-shadow" x="-10%" y="-10%" width="120%" height="130%">
+                  <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1d2433" flood-opacity="0.07"/>
+                </filter>
+                <marker id="arch-a-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#e85d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </marker>
+                <marker id="arch-a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#7c8594" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </marker>
+              </defs>
+
+              <rect x="0" y="0" width="1160" height="610" rx="22" fill="url(#arch-a-bg)"/>
+
+              <!-- Title Block -->
+              <text x="58" y="72" font-family="Outfit, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.03em" fill="#17171a">How it works</text>
+              <text x="58" y="106" font-family="Inter, sans-serif" font-size="16.5" fill="#505662">按需看屏与全双工语音协同进入。每一行指令写完的瞬间（+34 ms）即刻在桌面落地执行。</text>
+
+              <!-- Dotted feedback loop around bottom -->
+              <path d="M 1074 282 L 1118 282 L 1118 552 L 32 552 L 32 238 L 56 238" fill="none" stroke="#e85d2a" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round" marker-end="url(#arch-a-coral)"/>
+              <rect x="430" y="537" width="300" height="28" rx="14" fill="#f7f5f2"/>
+              <text x="580" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="500" fill="#5f6672">每批动作后按需截屏并做画面稳定校验（零 60fps 持续录屏）</text>
+
+              <!-- LEFT COLUMN: Screen Stream Card -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="64" y="176" width="222" height="134" rx="18" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <rect x="86" y="198" width="30" height="30" rx="8" fill="#fff1eb"/>
+              <path d="M94 209 v-3 h3 M108 206 h3 v3 M111 217 v3 h-3 M97 220 h-3 v-3" fill="none" stroke="#e85d2a" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="101" cy="213" r="2.2" fill="#e85d2a"/>
+              <text x="86" y="252" font-family="Outfit, sans-serif" font-size="17" font-weight="700" fill="#17171a">On-demand capture</text>
+              <text x="86" y="274" font-family="Inter, sans-serif" font-size="12.8" fill="#646b78">按轮次与动作后按需截屏，</text>
+              <text x="86" y="292" font-family="Inter, sans-serif" font-size="12.8" fill="#646b78">带画面稳定检测与静态去重。</text>
+
+              <!-- LEFT COLUMN: Voice Stream Card -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="64" y="346" width="222" height="138" rx="18" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <rect x="86" y="368" width="30" height="30" rx="8" fill="#fff1eb"/>
+              <path d="M94 383 v0 M98 378 v10 M102 375 v16 M106 379 v8 M110 383 v0" stroke="#e85d2a" stroke-width="2" stroke-linecap="round"/>
+              <text x="86" y="422" font-family="Outfit, sans-serif" font-size="17" font-weight="700" fill="#17171a">Full-duplex voice</text>
+              <text x="86" y="444" font-family="Inter, sans-serif" font-size="12.8" fill="#646b78">全双工实时流式转写，</text>
+              <text x="86" y="462" font-family="Inter, sans-serif" font-size="12.8" fill="#646b78">边说边判断停顿、插话与改口。</text>
+
+              <!-- CENTER TOP: Multimodal Voice Agent Card with Dark Live Terminal -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="342" y="148" width="304" height="226" rx="20" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <text x="366" y="180" font-family="Outfit, sans-serif" font-size="17.5" font-weight="700" fill="#17171a">Multimodal Voice Agent</text>
+              <text x="366" y="201" font-family="Inter, sans-serif" font-size="12.5" fill="#646b78">Azure 驱动 · 一行一个原生操作，边吐边执行</text>
+
+              <!-- Dark Live Streaming Terminal -->
+              <rect x="364" y="216" width="260" height="136" rx="13" fill="#111318"/>
+              <text x="380" y="244" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#6ee7b7">✓</text>
+              <text x="398" y="244" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#d1d5db">hotkey cmd space</text>
+              <text x="380" y="270" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#6ee7b7">✓</text>
+              <text x="398" y="270" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#d1d5db">text Teams  ·  press return</text>
+              <text x="380" y="296" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#fb923c">▸</text>
+              <text x="398" y="296" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" font-weight="600" fill="#ffffff">click 412 288</text>
+              <text x="556" y="296" font-family="ui-monospace, SF Mono, monospace" font-size="10.8" fill="#fb923c">running</text>
+              <text x="380" y="322" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#6b7280">·</text>
+              <text x="398" y="322" font-family="ui-monospace, SF Mono, monospace" font-size="12.5" fill="#9ca3af">text I'll be 10 min late</text>
+              <rect x="570" y="310" width="2.2" height="14" fill="#fb923c"/>
+              <text x="380" y="343" font-family="Inter, sans-serif" font-size="10.5" fill="#6ee7b7">TTFT 1.93 s  →  +34 ms 派发首动作（缓存 93.7%）</text>
+
+              <!-- CENTER BOTTOM: Fast Local Turn & Steering Card -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="342" y="394" width="304" height="114" rx="20" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <text x="366" y="424" font-family="Outfit, sans-serif" font-size="16.5" font-weight="700" fill="#17171a">Fast local turn &amp; steering</text>
+              <text x="366" y="444" font-family="Inter, sans-serif" font-size="12.2" fill="#646b78">说完没？正在插话/改口吗？端侧神经模型瞬间判定</text>
+              <text x="366" y="486" font-family="Outfit, sans-serif" font-size="30" font-weight="800" fill="#e85d2a">418 ms</text>
+              <text x="480" y="472" font-family="Inter, sans-serif" font-size="11.8" font-weight="600" fill="#374151">68.8% 高置信早切</text>
+              <text x="480" y="489" font-family="Inter, sans-serif" font-size="11.5" fill="#646b78">对比整包等待省至 4.75 s</text>
+
+              <!-- RIGHT TOP-MID: Safety Gate Card -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="706" y="198" width="188" height="168" rx="20" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <text x="728" y="232" font-family="Outfit, sans-serif" font-size="17" font-weight="700" fill="#17171a">Voice brake &amp; confirm</text>
+              <text x="728" y="254" font-family="Inter, sans-serif" font-size="12.4" fill="#646b78">开口改口即撤销后续许可，</text>
+              <text x="728" y="272" font-family="Inter, sans-serif" font-size="12.4" fill="#646b78">高风险步骤支持显式确认。</text>
+              <!-- Pill inside Safety Gate -->
+              <rect x="726" y="298" width="148" height="36" rx="18" fill="#fefbf5" stroke="#e9cfa3" stroke-width="1.5"/>
+              <circle cx="745" cy="316" r="7.5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="34 14"/>
+              <text x="760" y="320" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#1f2937">Voice Brake</text>
+              <text x="826" y="320" font-family="Inter, sans-serif" font-size="11.5" fill="#6b7280">即刻刹停</text>
+
+              <!-- RIGHT FAR: Native Executor Card -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="944" y="198" width="136" height="168" rx="20" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <circle cx="980" cy="236" r="14" fill="#e85d2a" opacity="0.16"/>
+              <path d="M975 228 L989 236 L981 238 L978 246 Z" fill="#e85d2a"/>
+              <text x="964" y="278" font-family="Outfit, sans-serif" font-size="17" font-weight="700" fill="#17171a">Executor</text>
+              <text x="964" y="300" font-family="Inter, sans-serif" font-size="12.4" fill="#646b78">原生键鼠操控</text>
+              <text x="964" y="318" font-family="Inter, sans-serif" font-size="12.4" fill="#646b78">&amp; 静默视觉</text>
+              <text x="964" y="336" font-family="Inter, sans-serif" font-size="12.4" fill="#646b78">卡片 / 墨水层</text>
+
+              <!-- RIGHT BOTTOM: You Stay in Charge Card -->
+              <g filter="url(#arch-a-shadow)">
+                <rect x="706" y="408" width="374" height="100" rx="20" fill="#ffffff" stroke="#ece9e4"/>
+              </g>
+              <text x="730" y="440" font-family="Outfit, sans-serif" font-size="17" font-weight="700" fill="#17171a">You stay in charge</text>
+              <text x="730" y="464" font-family="Inter, sans-serif" font-size="13" fill="#525866">执行中双击 <tspan font-weight="700" fill="#17171a">Esc</tspan> 中断任务（保留标注），空闲双击一键清屏；</text>
+              <text x="730" y="485" font-family="Inter, sans-serif" font-size="13" fill="#525866">随时开口改口即刹停续写，退出会话自动清空桌面标注。</text>
+
+              <!-- CORAL FLOW ARROWS -->
+              <!-- Screen -> Multimodal Agent -->
+              <path d="M 286 243 L 336 243" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#arch-a-coral)"/>
+              <!-- Voice -> Fast Local Turn -->
+              <path d="M 286 415 C 314 415, 314 446, 336 446" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#arch-a-coral)"/>
+              <!-- Fast Local Turn -> Multimodal Agent -->
+              <path d="M 494 394 L 494 379" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#arch-a-coral)"/>
+              <!-- Multimodal Agent -> Safety Gate -->
+              <path d="M 646 266 C 674 266, 678 278, 700 278" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#arch-a-coral)"/>
+              <text x="676" y="246" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.2" font-weight="600" fill="#505662">每行写完</text>
+              <text x="676" y="261" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.2" fill="#e85d2a">即刻派发</text>
+              <!-- Fast Local Turn -> Safety Gate (mid-flight brake) -->
+              <path d="M 646 446 C 678 446, 672 326, 700 326" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#arch-a-coral)"/>
+              <!-- Safety Gate -> Executor -->
+              <path d="M 894 282 L 938 282" fill="none" stroke="#e85d2a" stroke-width="2" marker-end="url(#arch-a-coral)"/>
+              <!-- You Stay in Charge -> Executor dashed stop/pause -->
+              <path d="M 1012 408 L 1012 372" fill="none" stroke="#7c8594" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arch-a-slate)"/>
+              <text x="1024" y="394" font-family="Inter, sans-serif" font-size="11.5" fill="#6b7280">stop / pause</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- ========== CANDIDATE B: DUAL-TRACK FULL-DUPLEX TIMELINE PIPELINE ========== -->
+        <article class="arch-candidate reveal" data-arch-card="b">
+          <div class="arch-cand-head">
+            <div class="arch-cand-title">
+              <span class="arch-scheme-pill emerald">方案 B · 全双工双轨并行架构</span>
+              <h3>为什么能「边说边做」+「改口即刹停」：四条并行泳道时序图</h3>
+            </div>
+            <div class="arch-fit-badges">
+              <span class="arch-fit-badge">推荐位置：技术深挖 / 延迟专章</span>
+              <span class="arch-fit-badge">听众：CTO / 语音与 AI 架构师</span>
+            </div>
+          </div>
+          <p class="arch-cand-desc">清晰拆解四条并行泳道如何在同一时间轴上重叠运转：用户还在说后半句时前半句已进入执行，中途改口时本地声学层直接触发提交闸门刹停，零等待、零重头再来。</p>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 1160 470" role="img" aria-labelledby="svg-arch-b-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="svg-arch-b-title">方案 B：四泳道全双工并发与改口刹停架构图</title>
+              <defs>
+                <linearGradient id="arch-b-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#131824"/>
+                  <stop offset="100%" stop-color="#1b2336"/>
+                </linearGradient>
+                <marker id="arch-b-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-linecap="round"/>
+                </marker>
+                <marker id="arch-b-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round"/>
+                </marker>
+              </defs>
+
+              <rect x="0" y="0" width="1160" height="470" rx="22" fill="url(#arch-b-bg)"/>
+
+              <text x="36" y="42" font-family="Outfit, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Full-Duplex 4-Lane Architecture · 听、看、想、做四轨并行</text>
+              <text x="36" y="64" font-family="Inter, sans-serif" font-size="13" fill="#94a3b8">实测时间锚点来自 2026-12-28 最新版 Copilot Skydive：判停 418 ms · TTFT 1.93 s · TTFA +34 ms · 提前 −1.25 s 开动</text>
+
+              <!-- Swimlane backgrounds -->
+              <rect x="28" y="84" width="1104" height="76" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+              <rect x="28" y="172" width="1104" height="76" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+              <rect x="28" y="260" width="1104" height="82" rx="12" fill="rgba(39,84,245,0.12)" stroke="rgba(129,140,248,0.28)"/>
+              <rect x="28" y="354" width="1104" height="84" rx="12" fill="rgba(16,185,129,0.10)" stroke="rgba(52,211,153,0.28)"/>
+
+              <!-- Lane labels -->
+              <text x="48" y="118" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#e2e8f0">Track 1 · 用户语音</text>
+              <text x="48" y="138" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">自然说话 &amp; 随时改口</text>
+
+              <text x="48" y="206" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#5eead4">Track 2 · 端侧感知</text>
+              <text x="48" y="226" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">418ms 判停 &amp; 按需截屏</text>
+
+              <text x="48" y="296" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#93c5fd">Track 3 · Voice Agent</text>
+              <text x="48" y="316" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">多模态推理 &amp; 行级流式</text>
+
+              <text x="48" y="392" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#6ee7b7">Track 4 · 桌面执行</text>
+              <text x="48" y="412" font-family="Inter, sans-serif" font-size="11.5" fill="#94a3b8">键鼠动作 &amp; 提交闸门</text>
+
+              <!-- Vertical Overlap Highlight Band -->
+              <rect x="434" y="84" width="274" height="354" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-dasharray="4 4"/>
+              <rect x="485" y="72" width="172" height="22" rx="11" fill="#059669"/>
+              <text x="571" y="87" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#ffffff">全双工重叠区：提前 1.25 s</text>
+
+              <!-- Track 1 blocks -->
+              <rect x="210" y="100" width="150" height="44" rx="10" fill="#334155"/>
+              <text x="285" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">前半句：“打开 Teams…”</text>
+              <text x="285" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">自然语流</text>
+
+              <rect x="442" y="100" width="258" height="44" rx="10" fill="#334155"/>
+              <text x="571" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#ffffff">后半句：“…给玉玲发消息说迟到 5 分钟”</text>
+              <text x="571" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#5eead4">用户仍在说话</text>
+
+              <rect x="748" y="100" width="220" height="44" rx="10" fill="#92400e" stroke="#fbbf24"/>
+              <text x="858" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="12.5" font-weight="700" fill="#fef3c7">中途急喊：“别发！改成 10 分钟”</text>
+              <text x="858" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#fde68a">全双工插话纠偏</text>
+
+              <!-- Track 2 blocks -->
+              <rect x="362" y="188" width="94" height="44" rx="10" fill="#0f766e"/>
+              <text x="409" y="207" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">418 ms 早切</text>
+              <text x="409" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#ccfbf1">68.8% 命中</text>
+
+              <rect x="474" y="188" width="212" height="44" rx="10" fill="#1e293b" stroke="#334155"/>
+              <text x="580" y="207" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">流式 ASR 持续追踪</text>
+              <text x="580" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#94a3b8">Partial 提前 658 ms</text>
+
+              <rect x="758" y="188" width="150" height="44" rx="10" fill="#b45309"/>
+              <text x="833" y="207" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">实时插话刹停信号</text>
+              <text x="833" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#fef3c7">立即锁定不可逆提交</text>
+
+              <!-- Track 3 blocks -->
+              <rect x="442" y="276" width="176" height="50" rx="10" fill="#2754f5"/>
+              <text x="530" y="297" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13" font-weight="700" fill="#ffffff">TTFT 1.93 s · 缓存 93.7%</text>
+              <text x="530" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#dbeafe">流式吐出第 1 行：打开 Teams</text>
+
+              <rect x="650" y="276" width="146" height="50" rx="10" fill="#3730a3"/>
+              <text x="723" y="297" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">续步推理 2.01 s</text>
+              <text x="723" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.8" fill="#e0e7ff">准备输入聊天内容</text>
+
+              <rect x="920" y="276" width="194" height="50" rx="10" fill="#1d4ed8" stroke="#60a5fa"/>
+              <text x="1017" y="297" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">原地续接：改写为 10 分钟</text>
+              <text x="1017" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.8" fill="#dbeafe">保留已执行状态，不从头重来</text>
+
+              <!-- Track 4 blocks -->
+              <rect x="576" y="370" width="150" height="52" rx="10" fill="#059669"/>
+              <text x="651" y="391" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13" font-weight="700" fill="#ffffff">+34 ms 首动作落地</text>
+              <text x="651" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d1fae5">Teams 已在前台就绪！</text>
+
+              <rect x="758" y="370" width="150" height="52" rx="10" fill="#7c2d12" stroke="#f97316"/>
+              <text x="833" y="391" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffedd5">🔒 拦截发送键</text>
+              <text x="833" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.8" fill="#fed7aa">错误 5 分钟未发出</text>
+
+              <rect x="930" y="370" width="184" height="52" rx="10" fill="#10b981"/>
+              <text x="1022" y="391" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13" font-weight="700" fill="#ffffff">✓ 仅发送 10 分钟消息</text>
+              <text x="1022" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#ecfdf5">零误发 · 零重新打开应用</text>
+
+              <!-- Connectors -->
+              <path d="M 409 232 L 409 301 L 436 301" fill="none" stroke="#5eead4" stroke-width="1.8" marker-end="url(#arch-b-mint)"/>
+              <path d="M 600 326 L 600 364" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#arch-b-mint)"/>
+              <path d="M 833 144 L 833 182" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arch-b-amber)"/>
+              <path d="M 833 232 L 833 364" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arch-b-amber)"/>
+              <path d="M 1017 326 L 1017 364" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#arch-b-mint)"/>
+            </svg>
+          </div>
+          <!-- Paired Real-Machine Demos mapped 1:1 to Left & Right halves of Diagram B -->
+          <div class="arch-paired-demos">
+            <div class="arch-paired-head">
+              <b>对照真机实录看懂上面这张四轨图（左半图 ⇄ 左视频 · 右半图 ⇄ 右视频）</b>
+              <span>点击视频右上角“开启声音”即可听原声，同步对照四条泳道的真实动作发生时刻</span>
+            </div>
+            <div class="arch-paired-grid">
+              <!-- Left Demo: Maps 1:1 to Green Overlap Zone -->
+              <div class="arch-paired-card is-left">
+                <span class="arch-paired-tag">对应左半图 · 绿色全双工重叠区（提前 1.25 s）</span>
+                <h4>中文 Teams 边说边做实录（12.5 s · 带原声）</h4>
+                <div class="desktop-frame video-frame">
+                  <div class="bar"><i></i><i></i><i></i><span>Demo A · 话音未落 Teams 已在前台就绪</span></div>
+                  <div class="screen">
+                    <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo5-poster.webp" controls aria-label="对照四轨图左半段的中文 Teams 边说边做实录">
+                      <source src="./assets/media/skydive/demo5-chinese-act-while-speaking-teams.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                </div>
+                <ol class="arch-paired-steps">
+                  <li><code>T+0.40s</code><span><b>Track 2 早切：</b>说完“打开 Teams”仅停顿 400ms，端侧模型以 97.0% 置信度立刻放行。</span></li>
+                  <li><code>T+3.54s</code><span><b>Track 3→4 重叠：</b>你仍在说“然后给玉玲发一条消息说你好”，Teams 已抢先 <b>1.25 s</b> 切到前台。</span></li>
+                  <li><code>T+8.07s</code><span><b>端到端收尾：</b>后半句话音落下仅 <b>3.28 s</b>，消息精准发出。</span></li>
+                </ol>
+              </div>
+
+              <!-- Right Demo: Maps 1:1 to Amber Barge-In & Voice Brake -->
+              <div class="arch-paired-card is-right">
+                <span class="arch-paired-tag">对应右半图 · 橙色插话刹停 &amp; 原地续接</span>
+                <h4>英文 Teams 中途改口实录（21.5 s · 带原声）</h4>
+                <div class="desktop-frame video-frame">
+                  <div class="bar"><i></i><i></i><i></i><span>Demo B · 急喊“别发！改 10 分钟”零误发</span></div>
+                  <div class="screen">
+                    <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo1-poster.webp" controls aria-label="对照四轨图右半段的英文 Teams 中途改口实录">
+                      <source src="./assets/media/skydive/demo1-teams-act-while-speaking-and-mind-change.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                </div>
+                <ol class="arch-paired-steps">
+                  <li><code>~5.6 s</code><span><b>Track 1 初始指令：</b>口述 “I'll be 5 minutes late.”，Agent 同步切入目标会话准备撰稿。</span></li>
+                  <li><code>~9.6 s</code><span><b>Track 2 语音刹停：</b>急喊 “Wait, don't send it — change to 10 minutes”，立刻拦截旧提交并交回已执行状态。</span></li>
+                  <li><code>~18.0 s</code><span><b>Track 3→4 原地续接：</b>无需重新打开应用，最终仅写入并发出修正版 <b>I'll be 10 minutes late.</b></span></li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ========== CANDIDATE C: ENTERPRISE DEFENSE-IN-DEPTH & PRIVACY BOUNDARY ========== -->
+        <article class="arch-candidate reveal" data-arch-card="c">
+          <div class="arch-cand-head">
+            <div class="arch-cand-title">
+              <span class="arch-scheme-pill">方案 C · 企业级安全与隐私边界图</span>
+              <h3>数据留在哪里？谁批准高风险操作？一图通过银行与安全官评审</h3>
+            </div>
+            <div class="arch-fit-badges">
+              <span class="arch-fit-badge">推荐位置：安全合规页 / 金融与医疗客户必看</span>
+              <span class="arch-fit-badge">听众：CISO / 银行风控 / 采购合规</span>
+            </div>
+          </div>
+          <p class="arch-cand-desc">借鉴开源企业级纵深防御视角，用一条清晰的信任边界线划开「设备本地（Stays on Device）」与「Azure 企业专属云」，正面回答屏幕数据去向、零 60fps 持续录屏与不可逆提交闸门。</p>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 1160 500" role="img" aria-labelledby="svg-arch-c-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="svg-arch-c-title">方案 C：本地可信边界与 Azure 企业云纵深防御架构图</title>
+              <defs>
+                <marker id="arch-c-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#2754f5" stroke-width="1.8" stroke-linecap="round"/>
+                </marker>
+                <marker id="arch-c-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#15805d" stroke-width="1.8" stroke-linecap="round"/>
+                </marker>
+              </defs>
+
+              <rect x="0" y="0" width="1160" height="500" rx="22" fill="#f7f8fb" stroke="#e4e7ef"/>
+
+              <!-- Left Zone: Local Trust Boundary -->
+              <rect x="28" y="28" width="524" height="390" rx="20" fill="#ffffff" stroke="#15805d" stroke-width="2" stroke-dasharray="7 5"/>
+              <rect x="46" y="16" width="290" height="26" rx="13" fill="#15805d"/>
+              <text x="191" y="33" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">本地设备可信边界 · STAYS ON DEVICE</text>
+
+              <!-- Local boxes -->
+              <rect x="52" y="64" width="224" height="92" rx="14" fill="#f0fdf7" stroke="#bbf7d0"/>
+              <text x="68" y="90" font-family="Outfit, sans-serif" font-size="14.5" font-weight="700" fill="#065f46">端侧声学与静默守卫</text>
+              <text x="68" y="112" font-family="Inter, sans-serif" font-size="12" fill="#374151">• 本地双神经模型 418 ms 判停</text>
+              <text x="68" y="131" font-family="Inter, sans-serif" font-size="12" fill="#374151">• 未说话时麦克风零云端上传</text>
+              <text x="68" y="148" font-family="Inter, sans-serif" font-size="11.5" fill="#059669">静音即零带宽、零空闲费用</text>
+
+              <rect x="298" y="64" width="230" height="92" rx="14" fill="#f0fdf7" stroke="#bbf7d0"/>
+              <text x="314" y="90" font-family="Outfit, sans-serif" font-size="14.5" font-weight="700" fill="#065f46">按需抽帧与窗口隔离</text>
+              <text x="314" y="112" font-family="Inter, sans-serif" font-size="12" fill="#374151">• 仅画面变化时单帧按需编码</text>
+              <text x="314" y="131" font-family="Inter, sans-serif" font-size="12" fill="#374151">• 拒绝 60fps 全天候持续录屏</text>
+              <text x="314" y="148" font-family="Inter, sans-serif" font-size="11.5" fill="#059669">支持按应用/窗口白名单授权</text>
+
+              <rect x="52" y="180" width="476" height="106" rx="14" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+              <text x="70" y="208" font-family="Outfit, sans-serif" font-size="15.5" font-weight="700" fill="#9a3412">本地安全策略引擎 &amp; 不可逆动作提交闸门（Local Commit Barrier）</text>
+              <text x="70" y="232" font-family="Inter, sans-serif" font-size="12.5" fill="#431407">• <b>安全分层：</b>读取/导航/草稿可流式加速；<b>发送 / 提交 / 高风险操作</b>支持显式确认原语与语音插话即时撤回许可。</text>
+              <text x="70" y="253" font-family="Inter, sans-serif" font-size="12.5" fill="#431407">• <b>人工最高优先级：</b>随时开口改口即触发语音刹停，双击 Esc 硬件急停，并内置窗口焦点变更保护。</text>
+              <text x="70" y="274" font-family="Inter, sans-serif" font-size="12" fill="#c2410c">• 明文指令与动作因果日志全程落盘可审计，杜绝黑盒误操作无法追责。</text>
+
+              <rect x="52" y="308" width="476" height="86" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+              <text x="70" y="335" font-family="Outfit, sans-serif" font-size="14.5" font-weight="700" fill="#1e293b">双通道本地执行与零打扰反馈</text>
+              <text x="70" y="357" font-family="Inter, sans-serif" font-size="12.3" fill="#475569">通道 A（静默视觉）：实时旁白 · 毛玻璃摘要卡片 · 屏幕圈点高亮（开放办公/诊室零外放隐私泄露）</text>
+              <text x="70" y="377" font-family="Inter, sans-serif" font-size="12.3" fill="#475569">通道 B（桌面操控）：授权键鼠执行 · 画面稳定校验 · 失败自动止损</text>
+
+              <!-- Right Zone: Azure Enterprise Tenant -->
+              <rect x="646" y="28" width="486" height="390" rx="20" fill="#ffffff" stroke="#2754f5" stroke-width="2"/>
+              <rect x="664" y="16" width="320" height="26" rx="13" fill="#2754f5"/>
+              <text x="824" y="33" text-anchor="middle" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">AZURE 企业专属租户边界 · ENTERPRISE CLOUD</text>
+
+              <rect x="672" y="64" width="434" height="92" rx="14" fill="#eef3ff" stroke="#c7d7fe"/>
+              <text x="690" y="90" font-family="Outfit, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Azure Voice Live 实时语音与多模态理解</text>
+              <text x="690" y="113" font-family="Inter, sans-serif" font-size="12.3" fill="#334155">• 流式语音转写（仅处理活跃语音段） + 屏幕关键帧视觉理解</text>
+              <text x="690" y="133" font-family="Inter, sans-serif" font-size="12.3" fill="#334155">• <b>企业级承诺：</b>会话级瞬态处理、数据不用于公共模型训练、支持区域数据驻留</text>
+
+              <rect x="672" y="180" width="434" height="106" rx="14" fill="#eef3ff" stroke="#c7d7fe"/>
+              <text x="690" y="208" font-family="Outfit, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Foundry 多模态全双工 Agent 编排引擎</text>
+              <text x="690" y="232" font-family="Inter, sans-serif" font-size="12.3" fill="#334155">• 93.7% 上下文缓存复用 · TTFT 1.93 s · 行级流式指令输出（TTFA 仅 +34 ms）</text>
+              <text x="690" y="253" font-family="Inter, sans-serif" font-size="12.3" fill="#334155">• 模块化可移植：不绑定单一消费端 App，支持接入企业自有规则与知识库</text>
+              <text x="690" y="273" font-family="Inter, sans-serif" font-size="12" fill="#2754f5">• 输出受限结构化明文动作，交回本地安全闸门逐条校验后方可执行</text>
+
+              <rect x="672" y="308" width="434" height="86" rx="14" fill="#f5f3ff" stroke="#ddd6fe"/>
+              <text x="690" y="335" font-family="Outfit, sans-serif" font-size="14.5" font-weight="700" fill="#4c1d95">企业现有 API / MCP / 身份权限体系（API First）</text>
+              <text x="690" y="357" font-family="Inter, sans-serif" font-size="12.3" fill="#4b5563">• 已有稳定业务接口（如银行交易/ERP API）时优先直连 API / MCP</text>
+              <text x="690" y="377" font-family="Inter, sans-serif" font-size="12.3" fill="#4b5563">• 仅当旧系统无 API 或跨应用协作时，启用授权 GUI 视觉操控兜底</text>
+
+              <!-- TLS Bridge Arrows between Local and Cloud -->
+              <path d="M 554 110 L 640 110" fill="none" stroke="#2754f5" stroke-width="2.2" marker-end="url(#arch-c-blue)"/>
+              <text x="598" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#1f44c7">TLS 1.3</text>
+              <text x="598" y="128" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#475569">仅活跃语音</text>
+              <text x="598" y="142" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#475569">+ 变化关键帧</text>
+
+              <path d="M 644 233 L 558 233" fill="none" stroke="#15805d" stroke-width="2.2" marker-end="url(#arch-c-green)"/>
+              <text x="598" y="221" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#15805d">行级指令流</text>
+              <text x="598" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#475569">须经本地闸门</text>
+
+              <!-- Bottom Governance Banner -->
+              <rect x="28" y="434" width="1104" height="44" rx="12" fill="#181d2a"/>
+              <text x="580" y="461" text-anchor="middle" font-family="Outfit, sans-serif" font-size="14" font-weight="600" fill="#ffffff">企业落地黄金法则：API First（有接口先走 API） → GUI Where Needed（无接口处授权视觉兜底） → Human Approval（高风险必经人工确认）</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- ========== CANDIDATE D: UNIFIED AZURE VOICE AGENT 3-TIER PLATFORM EVOLUTION ========== -->
+        <article class="arch-candidate reveal" data-arch-card="d">
+          <div class="arch-cand-head">
+            <div class="arch-cand-title">
+              <span class="arch-scheme-pill violet">方案 D · Azure Voice Agent 三层平台全景</span>
+              <h3>一图讲通 Commerzbank + Haier + Skydive：同一平台愿景，三种行动半径</h3>
+            </div>
+            <div class="arch-fit-badges">
+              <span class="arch-fit-badge">推荐位置：首页全局架构 / 演讲收尾压轴页</span>
+              <span class="arch-fit-badge">听众：企业决策层 / 跨行业客户</span>
+            </div>
+          </div>
+          <p class="arch-cand-desc">打破“三个孤立 Demo”的错觉，把整套 Showcase 统一成 Azure Voice Agent 从 <b>连接业务 API → 连接智能设备 → 直接操作现有软件</b> 的阶梯式能力演进，让不同行业客户一眼找到自己的切入点。</p>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 1160 510" role="img" aria-labelledby="svg-arch-d-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="svg-arch-d-title">方案 D：Azure Voice Agent 三层平台演进全景架构图</title>
+              <defs>
+                <linearGradient id="arch-d-core" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#17203a"/>
+                  <stop offset="50%" stop-color="#22336b"/>
+                  <stop offset="100%" stop-color="#19384a"/>
+                </linearGradient>
+                <marker id="arch-d-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+                </marker>
+              </defs>
+
+              <rect x="0" y="0" width="1160" height="510" rx="22" fill="#faf9f6" stroke="#e5e3dc"/>
+
+              <!-- Top Unified Platform Core -->
+              <rect x="36" y="28" width="1088" height="104" rx="18" fill="url(#arch-d-core)"/>
+              <text x="64" y="64" font-family="Outfit, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Azure Voice Agent Platform · 多模态 × 全双工智能体核心</text>
+              <text x="64" y="90" font-family="Inter, sans-serif" font-size="13.5" fill="#cbd5e1">听懂自然语音与随时打断  ·  看懂实时画面与环境状态  ·  流式推理与低延迟行动派发  ·  企业级权限与人工审批</text>
+              <rect x="850" y="48" width="248" height="62" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)"/>
+              <text x="974" y="74" text-anchor="middle" font-family="Outfit, sans-serif" font-size="14" font-weight="700" fill="#7ef0cf">按需选起点，不必一步到位</text>
+              <text x="974" y="95" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#e2e8f0">Web · App · 电话 · 设备 · 桌面</text>
+
+              <!-- Arrows down into 3 pillars -->
+              <path d="M 208 132 L 208 168" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arch-d-arr)"/>
+              <path d="M 580 132 L 580 168" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arch-d-arr)"/>
+              <path d="M 952 132 L 952 168" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arch-d-arr)"/>
+
+              <!-- Pillar 01: Commerzbank -->
+              <rect x="36" y="176" width="344" height="236" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+              <rect x="56" y="196" width="126" height="24" rx="12" fill="#fef3c7"/>
+              <text x="119" y="212" text-anchor="middle" font-family="Outfit, sans-serif" font-size="11.5" font-weight="700" fill="#92400e">STAGE 01 · 业务 API</text>
+              <text x="56" y="248" font-family="Outfit, sans-serif" font-size="20" font-weight="700" fill="#18191f">Commerzbank · AVA</text>
+              <text x="56" y="272" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#b45309">懂业务的声音：听懂需求，办理交易</text>
+              <text x="56" y="300" font-family="Inter, sans-serif" font-size="12.5" fill="#4b5563">• 入口：手机 Web、电话客服通道</text>
+              <text x="56" y="322" font-family="Inter, sans-serif" font-size="12.5" fill="#4b5563">• 行动：企业知识库 + 业务 API / MCP</text>
+              <text x="56" y="344" font-family="Inter, sans-serif" font-size="12.5" fill="#4b5563">• 控制：身份核实 + pushTAN 交易审批</text>
+              <rect x="56" y="366" width="304" height="30" rx="8" fill="#f8fafc"/>
+              <text x="208" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#334155">适合：已有核心业务 API 的银行、保险、客服</text>
+
+              <!-- Pillar 02: Haier -->
+              <rect x="408" y="176" width="344" height="236" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+              <rect x="428" y="196" width="134" height="24" rx="12" fill="#d1fae5"/>
+              <text x="495" y="212" text-anchor="middle" font-family="Outfit, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">STAGE 02 · 智能设备</text>
+              <text x="428" y="248" font-family="Outfit, sans-serif" font-size="20" font-weight="700" fill="#18191f">Haier · Habitat / 小海</text>
+              <text x="428" y="272" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#047857">懂环境的声音：自然陪伴，控万物</text>
+              <text x="428" y="300" font-family="Inter, sans-serif" font-size="12.5" fill="#4b5563">• 入口：家庭中控屏、智能硬件、车机</text>
+              <text x="428" y="322" font-family="Inter, sans-serif" font-size="12.5" fill="#4b5563">• 行动：设备 IoT 工具 + 多 UI 皮肤复用</text>
+              <text x="428" y="344" font-family="Inter, sans-serif" font-size="12.5" fill="#4b5563">• 控制：随时插话调参 + 实时状态可视反馈</text>
+              <rect x="428" y="366" width="304" height="30" rx="8" fill="#f8fafc"/>
+              <text x="580" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#334155">适合：智能家居、汽车座舱、消费硬件厂商</text>
+
+              <!-- Pillar 03: Copilot Skydive (Highlighted Frontier) -->
+              <rect x="780" y="176" width="344" height="236" rx="18" fill="#f4f7ff" stroke="#2754f5" stroke-width="2.2"/>
+              <rect x="800" y="196" width="174" height="24" rx="12" fill="#2754f5"/>
+              <text x="887" y="212" text-anchor="middle" font-family="Outfit, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">STAGE 03 · 零 API 视觉直控</text>
+              <text x="800" y="248" font-family="Outfit, sans-serif" font-size="20" font-weight="700" fill="#18191f">Copilot Skydive</text>
+              <text x="800" y="272" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#1f44c7">看得见、能动手：直控任何现有软件</text>
+              <text x="800" y="300" font-family="Inter, sans-serif" font-size="12.5" fill="#1e293b">• 入口：原生桌面工作站、跨应用工作流</text>
+              <text x="800" y="322" font-family="Inter, sans-serif" font-size="12.5" fill="#1e293b">• 行动：看屏理解 + 行级流式操控（+34 ms）</text>
+              <text x="800" y="344" font-family="Inter, sans-serif" font-size="12.5" fill="#1e293b">• 控制：边说边做（−1.25 s）+ 中途改口锁发送</text>
+              <rect x="800" y="366" width="304" height="30" rx="8" fill="#dbeafe"/>
+              <text x="952" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">适合：遗留 ERP/CRM、临床工作站、交易台</text>
+
+              <!-- Unified Governance Bar at Bottom -->
+              <rect x="36" y="432" width="1088" height="52" rx="14" fill="#ffffff" stroke="#d9dce6"/>
+              <text x="580" y="454" text-anchor="middle" font-family="Outfit, sans-serif" font-size="13.5" font-weight="700" fill="#18191f">统一企业信任底座（跨三层共享原则）</text>
+              <text x="580" y="473" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#525866">企业身份认证与最小权限  ·  高影响动作人工审批闸门（pushTAN / Commit Barrier）  ·  全链路可观测遥测与审计留痕</text>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 04: ACT WHILE YOU SPEAK WATERFALL + DEMO 5 ======================== -->
+    <section class="section deep" id="overlap">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">02 / Signature Breakthrough · Full-Duplex Overlap</span>
+          <h2>前半句 × 后半句重叠执行：话还没说完，App 已经打开</h2>
+        </div>
+        <p>传统串行 Voice Agent 必须干等用户把一整句话全部说完才启动识别与操作，说完后仍需傻等 7–9 秒；全双工 Voice Agent 听完前半句即刻抢跑，真正实现「人还在说话，电脑已经在干活」。</p>
+      </div>
+
+      <p class="takeaway reveal">用户后半句还剩 1.25 秒没说完，Teams 已经被切到了屏幕正前方；话音落下仅 3.28 秒，“你好”消息已经稳稳发出。</p>
+
+      <!-- Signature Millisecond Waterfall SVG -->
+      <figure class="diagram-card reveal">
+        <svg viewBox="0 0 980 448" role="img" aria-labelledby="svg-overlap-title svg-overlap-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="svg-overlap-title">前半句 × 后半句重叠执行毫秒级实测瀑布图对比</title>
+          <desc id="svg-overlap-desc">对比传统串行 Voice Agent（说完后仍需等待 7 至 9 秒）与多模态全双工 Voice Agent 前半句提前起跑的真实 macOS 时间轴：T+0.00s 说完打开 Teams，T+0.40s 以 97.0% 置信度早切启动，T+1.02s 用户接说后半句，T+3.54s 后半句尚余 1.25 秒时 Teams 已切到前台，T+4.79s 后半句说完，T+8.07s 话音落仅 3.28 秒消息已发出。</desc>
+          <defs>
+            <marker id="ov-arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#15805d" />
+            </marker>
+            <marker id="ov-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#c9411b" />
+            </marker>
+          </defs>
+
+          <rect x="0" y="0" width="980" height="448" rx="12" fill="#ffffff" />
+
+          <!-- Time Axis Header (1s = 57.04px from x=165 to x=935, range 0..13.5s) -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif" font-size="11" fill="#62686e">
+            <text x="165" y="24" text-anchor="middle" font-weight="700" fill="#2a2e32">T+0.00s</text>
+            <text x="223" y="24" text-anchor="middle">T+1.02s</text>
+            <text x="367" y="24" text-anchor="middle" font-weight="700" fill="#15805d">T+3.54s</text>
+            <text x="438" y="24" text-anchor="middle" font-weight="700" fill="#2a2e32">T+4.79s</text>
+            <text x="625" y="24" text-anchor="middle" font-weight="700" fill="#15805d">T+8.07s</text>
+            <text x="837" y="24" text-anchor="middle">T+11.8s</text>
+            <text x="935" y="24" text-anchor="middle" fill="#b43c19">T+13.5s</text>
+          </g>
+
+          <!-- Vertical Grid Lines -->
+          <g stroke="#e7ebef" stroke-width="1" stroke-dasharray="3 4">
+            <line x1="165" y1="34" x2="165" y2="412" stroke="#b9c2cc" stroke-dasharray="none" />
+            <line x1="223" y1="34" x2="223" y2="412" />
+            <line x1="438" y1="34" x2="438" y2="412" stroke="#c5ccd6" stroke-dasharray="none" />
+            <line x1="625" y1="34" x2="625" y2="412" stroke="#9ad8be" />
+            <line x1="837" y1="34" x2="837" y2="412" />
+            <line x1="935" y1="34" x2="935" y2="412" />
+          </g>
+
+          <!-- Golden Overlap Shaded Zone (T+1.02s .. T+3.54s) -->
+          <rect x="223" y="164" width="144" height="206" rx="8" fill="#1f9d74" fill-opacity="0.08" />
+          <line x1="367" y1="34" x2="367" y2="394" stroke="#15805d" stroke-width="1.8" stroke-dasharray="5 3" />
+
+          <!-- ==================== TOP: TRADITIONAL SERIAL AGENT ==================== -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <rect x="16" y="42" width="134" height="72" rx="10" fill="#fbf3f0" stroke="#f0c7ba" />
+            <text x="28" y="66" font-size="12.5" font-weight="700" fill="#9a2f12">传统串行 Agent</text>
+            <text x="28" y="84" font-size="10.5" fill="#b44a2a">必须等整句说完</text>
+            <text x="28" y="100" font-size="10.5" fill="#b44a2a">才能开始第一步</text>
+
+            <!-- Passive wait during speech -->
+            <rect x="165" y="48" width="273" height="36" rx="8" fill="#eef1f5" stroke="#cfd6e0" />
+            <text x="301" y="70" text-anchor="middle" font-size="11.2" font-weight="600" fill="#5b636d">被动干等整句话彻底说完（桌面零动作）</text>
+
+            <!-- Post-speech 7-9s wait -->
+            <rect x="442" y="48" width="466" height="36" rx="8" fill="#fbe0d7" stroke="#e8a48e" />
+            <text x="675" y="64" text-anchor="middle" font-size="11.2" font-weight="700" fill="#9a2f12">串行执行：判停 → 完整转写 → 推理 → 打开 Teams → 找人发消息</text>
+            <text x="675" y="78" text-anchor="middle" font-size="10" fill="#b43c19">话音落后仍需傻等 7–9 秒，交互体验明显卡顿</text>
+
+            <!-- Wait duration callout -->
+            <line x1="442" y1="100" x2="908" y2="100" stroke="#c9411b" stroke-width="1.5" marker-start="url(#ov-arr-coral)" marker-end="url(#ov-arr-coral)" />
+            <rect x="596" y="90" width="160" height="20" rx="10" fill="#fff1ec" stroke="#f0b6a3" />
+            <text x="676" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b43c19">说完后干等 7–9 秒</text>
+          </g>
+
+          <!-- Divider Banner -->
+          <line x1="16" y1="126" x2="964" y2="126" stroke="#dce0e3" stroke-width="1" />
+          <rect x="16" y="138" width="556" height="24" rx="12" fill="#eef3ff" />
+          <text x="28" y="154" font-family="Inter, -apple-system, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#2754f5">多模态全双工 Voice Agent · 前半句提前起跑（macOS 中文 12.5 秒真机实测）</text>
+
+          <!-- ==================== LANE 1: USER SPEECH ==================== -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <text x="16" y="196" font-size="12.5" font-weight="700" fill="#2a2e32">① 用户语音流</text>
+            <text x="16" y="212" font-size="10.5" fill="#62686e">自然停顿连说</text>
+
+            <!-- Half 1 end marker -->
+            <circle cx="165" cy="198" r="6" fill="#2754f5" />
+            <rect x="108" y="170" width="108" height="20" rx="6" fill="#2754f5" />
+            <text x="162" y="184" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">说完「打开 Teams」</text>
+
+            <!-- Natural pause 0.00 -> 1.02 -->
+            <line x1="171" y1="198" x2="221" y2="198" stroke="#9aa4b2" stroke-width="2" stroke-dasharray="3 3" />
+
+            <!-- Half 2 speech bar 1.02 -> 4.79 -->
+            <rect x="223" y="178" width="215" height="40" rx="9" fill="#34383c" />
+            <text x="330" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">接说后半句（1.02s → 4.79s）</text>
+            <text x="330" y="210" text-anchor="middle" font-size="10" fill="#cfd6e2">“然后给玉玲发一条消息说你好”</text>
+
+            <!-- Remaining 1.25s marker -->
+            <rect x="369" y="222" width="166" height="19" rx="9" fill="#e6f7ef" stroke="#8fd4b8" />
+            <text x="452" y="235" text-anchor="middle" font-size="9.8" font-weight="700" fill="#136e50">此时后半句还剩 1.25 秒没说完!</text>
+          </g>
+
+          <!-- ==================== LANE 2: HALF-1 EARLY EXECUTION ==================== -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <text x="16" y="274" font-size="12.5" font-weight="700" fill="#2754f5">② 前半句抢跑</text>
+            <text x="16" y="290" font-size="10.5" fill="#62686e">与后半句并发</text>
+
+            <!-- 0.40s trigger badge -->
+            <circle cx="188" cy="276" r="5.5" fill="#2754f5" />
+            <rect x="188" y="256" width="179" height="40" rx="9" fill="#2754f5" />
+            <text x="277" y="273" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">T+0.40s 早切（置信度 97.0%）</text>
+            <text x="277" y="287" text-anchor="middle" font-size="9.5" fill="#dce6ff">并行转写 + 看屏规划 + Spotlight</text>
+
+            <!-- T+3.54s WOW milestone -->
+            <circle cx="367" cy="276" r="7" fill="#15805d" stroke="#ffffff" stroke-width="2" />
+            <rect x="378" y="258" width="234" height="36" rx="9" fill="#15805d" />
+            <text x="495" y="274" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">T+3.54s · Teams 已切到前台!</text>
+            <text x="495" y="287" text-anchor="middle" font-size="9.5" fill="#d9faee">Spotlight 自动唤起就位（人还在说话）</text>
+          </g>
+
+          <!-- ==================== LANE 3: HALF-2 INSTANT DELIVERY ==================== -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <text x="16" y="346" font-size="12.5" font-weight="700" fill="#15805d">③ 后半句收口</text>
+            <text x="16" y="362" font-size="10.5" fill="#62686e">零重复启动</text>
+
+            <rect x="438" y="326" width="187" height="40" rx="9" fill="#6c4cff" />
+            <text x="531" y="343" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">接力找「玉玲」并发送</text>
+            <text x="531" y="357" text-anchor="middle" font-size="9.5" fill="#e5deff">T+4.79s → T+8.07s（仅 3.28 秒）</text>
+
+            <circle cx="625" cy="346" r="7" fill="#15805d" stroke="#ffffff" stroke-width="2" />
+            <rect x="638" y="326" width="256" height="40" rx="9" fill="#15805d" />
+            <text x="766" y="344" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">T+8.07s · “你好”已成功发出!</text>
+            <text x="766" y="358" text-anchor="middle" font-size="9.8" fill="#d9faee">话音落仅 3.28 秒（对比传统串行 7–9 秒）</text>
+          </g>
+
+          <!-- Bottom Legend & Time Saved Bracket -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <rect x="165" y="396" width="204" height="32" rx="16" fill="#effaf5" stroke="#8fd4b8" />
+            <text x="267" y="416" text-anchor="middle" font-size="11" font-weight="700" fill="#136e50">黄金重叠窗口：边说边开 App</text>
+
+            <line x1="438" y1="412" x2="625" y2="412" stroke="#15805d" stroke-width="2" marker-start="url(#ov-arr-emerald)" marker-end="url(#ov-arr-emerald)" />
+            <rect x="466" y="400" width="130" height="24" rx="12" fill="#15805d" />
+            <text x="531" y="416" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">话音落仅 3.28 s</text>
+
+            <line x1="636" y1="412" x2="908" y2="412" stroke="#15805d" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ov-arr-emerald)" />
+            <rect x="688" y="400" width="194" height="24" rx="12" fill="#eef3ff" />
+            <text x="785" y="416" text-anchor="middle" font-size="10.8" font-weight="700" fill="#2754f5">较传统串行节省 4–6 秒等待</text>
+          </g>
+        </svg>
+        <figcaption>图 2 ·「前半句 × 后半句重叠执行」毫秒级真机瀑布图：在用户说“打开 Teams”后 400 ms 即以 97.0% 置信度抢跑；后半句还剩 1.25 秒没说完，Teams 已切到前台，话音落仅 3.28 秒完成消息发送。</figcaption>
+      </figure>
+
+      <!-- Paired Live Real-Machine Video + Millisecond Timeline Card -->
+      <div class="overlap-media-grid reveal">
+        <div class="overlap-video-card">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>demo5 · 中文实录 · 前半句 × 后半句重叠执行（12.5 s）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo5-poster.webp" controls aria-label="中文真机实录：前半句打开 Teams 与后半句发消息重叠执行">
+                <source src="./assets/media/skydive/demo5-chinese-act-while-speaking-teams.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="overlap-video-caption">
+            <span><b>配套真机原声视频</b> · 12.5 s 一镜到底，无剪辑加速</span>
+            <span>点击画面右上角 <b>“开启声音”</b>，对照右侧毫秒时间轴观看</span>
+          </div>
+        </div>
+
+        <aside class="timeline-card" aria-label="12.5 秒真机毫秒级节点拆解">
+          <div class="tl-head">
+            <h3>12 秒奇迹 · 逐帧实测节点</h3>
+            <span class="tl-tag">真机原声对应</span>
+          </div>
+          <ol class="timeline-steps">
+            <li>
+              <span class="t-mark">T+0.00s</span>
+              <span class="t-body">用户说完前半句：<b>“打开 Teams”</b></span>
+            </li>
+            <li>
+              <span class="t-mark">T+0.40s</span>
+              <span class="t-body">端侧高置信判停触发（置信度 <b>97.0%</b>），立刻启动前半句识别与执行</span>
+            </li>
+            <li>
+              <span class="t-mark">T+1.02s</span>
+              <span class="t-body">用户自然开口接说后半句：<b>“然后给玉玲发一条消息说你好”</b></span>
+            </li>
+            <li class="is-wow">
+              <span class="t-mark">T+3.54s</span>
+              <span class="t-body"><b>高光时刻（后半句还剩 1.25 秒没说完！）</b>Spotlight 已自动唤起并将 <b>Teams 切到前台</b></span>
+            </li>
+            <li class="is-finish">
+              <span class="t-mark">T+8.07s</span>
+              <span class="t-body">T+4.79s 刚说完后半句 → 话音落仅 <b>3.28 秒</b>，“你好”消息已精准发出！</span>
+            </li>
+          </ol>
+          <div class="tl-compare">
+            体验跃迁：传统串行方案说完后仍需傻等 <span class="old">7–9 秒</span>；全双工重叠执行将用户感知等待压缩至 <b>3.28 秒</b>，跨应用操作一气呵成。
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 05: ALL 8 REAL-MACHINE DEMOS (BUSINESS-IMPACT RANKED) ======================== -->
+    <section class="section band-light deep" id="demos">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">05 / Real-Machine Multi-Scenario Gallery</span>
+          <h2>8 大真实场景真机录屏画廊（全部带原声 · 按客户决策价值分层）</h2>
+        </div>
+        <p>8 段精选 macOS 真机带声实录分为两层：<b>第一层 4 段直击企业办公、全双工改口、跨应用信息汇总与高频压力测试</b>；<b>第二层 4 段展示创意共创、中文持续操控与现场互动暖场</b>。点击任意视频右上角即可带原声从头播放。</p>
+      </div>
+
+      <div class="demo-tier-head reveal">
+        <h3>Tier 1 · 核心企业生产力与全双工能力证明（4 段首选演示）</h3>
+        <span>推荐客户会议前 3 分钟主讲，覆盖改口安全、边说边做、跨应用查日程与高频多任务压测</span>
+      </div>
+
+      <div class="skydive-gallery">
+        <!-- Demo 01 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>01 · Teams 边说边做与中途安全改口（EN）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo1-poster.webp" controls aria-label="Demo 1 英文 Teams 边说边做与中途改口录屏">
+                <source src="./assets/media/skydive/demo1-teams-act-while-speaking-and-mind-change.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge">Tier 1 · 全双工改口与可控性</span><span class="demo-dur">21.5 s</span></div>
+          <h3>Teams 中途改口实录：执行到一半改主意，只发修正版（EN）</h3>
+          <div class="voice-quote">
+            <b>口头指令（EN）</b>
+            “Send Yulin a Teams message saying I'll be 5 minutes late.” → 中途急喊：“Wait, don't send it, change it to 10 minutes late.”
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>Agent 在工作时仍持续聆听；用户临时改口后，实际发出的仅有修改后的 10 分钟消息，直击企业最关心的“防误发信任”。</div>
+        </article>
+
+        <!-- Demo 02 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>02 · 中文前半句 × 后半句重叠执行（ZH）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo5-poster.webp" controls aria-label="Demo 2 中文前半句与后半句重叠执行 12 秒极速发消息录屏">
+                <source src="./assets/media/skydive/demo5-chinese-act-while-speaking-teams.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge emerald">Tier 1 · 边说边做速度证明</span><span class="demo-dur">12.5 s</span></div>
+          <h3>前半句 × 后半句重叠执行：话音未落已切入 Teams（ZH）</h3>
+          <div class="voice-quote">
+            <b>口头指令（ZH）</b>
+            “打开 Teams” → 自然停顿后接说：“然后给玉玲发一条消息说你好”
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>前半句停顿 400 ms 即触发抢跑，后半句还剩 1.25 s 未说完 Teams 已到前台，停口后仅 3.28 秒消息发出。</div>
+        </article>
+
+        <!-- Demo 03 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>03 · 跨原生 App 自主查 Teams 周三日程（EN）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo2-poster.webp" controls aria-label="Demo 3 跨原生 App 自主查 Teams 周三日程并卡片汇总录屏">
+                <source src="./assets/media/skydive/demo2-teams-calendar-wednesday.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge emerald">Tier 1 · 零 API 视觉读取与静默卡片</span><span class="demo-dur">24.8 s</span></div>
+          <h3>无需日历 API：自主看屏查 Teams 周三日程并弹出毛玻璃摘要卡（EN）</h3>
+          <div class="voice-quote">
+            <b>口头指令（EN）</b>
+            “Check my Teams calendar for Wednesday and summarize my meetings.”
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>证明面对没有开放专属接口的复杂桌面界面，Voice Agent 也能自主滚动阅读并用安静的视觉摘要卡交付结果——办公与诊室零外放打扰。</div>
+        </article>
+
+        <!-- Demo 04 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>04 · 实时调速 2048 + 同屏多任务手绘压测（EN）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo4-poster.webp" controls aria-label="Demo 4 实时调速 2048 与桌面两侧多任务手绘压力测试录屏">
+                <source src="./assets/media/skydive/demo4-2048-pace-control-and-multitask-drawing.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge violet">Tier 1 · 高频实时性与多任务压测</span><span class="demo-dur">48.5 s</span></div>
+          <h3>高频压力测试：2048 实时变速引导 + 桌面两侧同步视觉标注（EN）</h3>
+          <div class="voice-quote">
+            <b>口头指令（EN）</b>
+            持续操控中途随时开口 “Go faster” / “Slow down” 调速，并同步指挥在右侧画笑脸花、左侧画太阳。
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>不是为了演示玩游戏，而是用极端高频界面证明“持续执行 + 随时调速 + 同屏视觉圈点”并行不断流（想象把棋盘换成业务监控大盘）。</div>
+        </article>
+      </div>
+
+      <div class="demo-tier-head tier-2 reveal">
+        <h3>Tier 2 · 视觉共创、中文持续引导与现场互动暖场（4 段扩展素材）</h3>
+        <span>适合客户深入体验桌面标注引导、多轮增量修改与中文高速连续交互</span>
+      </div>
+
+      <div class="skydive-gallery">
+        <!-- Demo 05 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>05 · 直接桌面手绘艺术花朵与追问叠绘蝴蝶（ZH）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo7-poster.webp" controls aria-label="Demo 5 直接桌面手绘艺术花朵与追问叠加蝴蝶细节录屏">
+                <source src="./assets/media/skydive/demo7-desktop-ink-flower-and-butterfly.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge">Tier 2 · 屏幕视觉标注与增量叠绘</span><span class="demo-dur">27.7 s</span></div>
+          <h3>透明墨水层直接桌面作画 + 追问叠加蝴蝶细节（ZH）</h3>
+          <div class="voice-quote">
+            <b>口头指令（ZH）</b>
+            语音指挥直接在桌面手绘一朵艺术花，随后看屏追问在花旁叠加翩翩飞舞的蝴蝶细节。
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>展示透明墨水叠加层理解当前画面的能力——迁移到企业场景就是零门槛的“实时屏幕圈点教学、远程运维指导与设计评审标注”。</div>
+        </article>
+
+        <!-- Demo 06 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>06 · 中文极速 2048 + 连续语音全双工引导（ZH）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo8-poster.webp" controls aria-label="Demo 6 中文极速 2048 与连续语音全双工引导录屏">
+                <source src="./assets/media/skydive/demo8-2048-blazing-fast-steering.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge">Tier 2 · 中文连续高频引导</span><span class="demo-dur">38.1 s</span></div>
+          <h3>极速 2048 + 中文连续多轮全双工实时引导（ZH）</h3>
+          <div class="voice-quote">
+            <b>口头指令（ZH）</b>
+            高速连续操控期间，持续用中文下达调速与策略反馈，Agent 不停机边做边听。
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>验证中文语境下连续高频操作与全双工随呼随应的稳定性，无焦点劫持、无状态失控。</div>
+        </article>
+
+        <!-- Demo 07 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>07 · 原生浮动画布共创与一句话迭代升级（EN）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo3-poster.webp" controls aria-label="Demo 7 原生浮动画布共创画花并一句话叠加表情与闪光录屏">
+                <source src="./assets/media/skydive/demo3-interactive-flower-canvas.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge violet">Tier 2 · 独立工作区增量协作</span><span class="demo-dur">28.5 s</span></div>
+          <h3>原生浮动画布共创：画花 → 一句话叠加生动表情与闪光（EN）</h3>
+          <div class="voice-quote">
+            <b>口头指令（EN）</b>
+            “Draw a flower on a canvas.” → 连续追问：“Add more expressive details.”
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>凭借 93.7% 上下文缓存命中与实时看屏记忆，在完整保留底稿构图的前提下做增量精修。</div>
+        </article>
+
+        <!-- Demo 08 -->
+        <article class="demo-card reveal">
+          <div class="desktop-frame video-frame">
+            <div class="bar"><i></i><i></i><i></i><span>08 · 零打扰屏幕流式文字动效暖场（ZH）</span></div>
+            <div class="screen">
+              <video data-autoplay muted loop playsinline preload="metadata" poster="./assets/media/skydive/demo6-poster.webp" controls aria-label="Demo 8 零打扰屏幕流式文字动效变红放大移至中心录屏">
+                <source src="./assets/media/skydive/demo6-live-ink-warmup-color-scale.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="demo-meta"><span class="demo-badge violet">Tier 2 · 纯视觉流式文字反馈</span><span class="demo-dur">20.8 s</span></div>
+          <h3>现场暖场：零语音打扰屏幕流式文字（变红 / 放超大 / 移至中心）</h3>
+          <div class="voice-quote">
+            <b>口头指令（ZH）</b>
+            连续语音指挥透明屏幕文字浮层即时变红、放大至超大字号，并平滑移至屏幕正中央。
+          </div>
+          <div class="demo-takeaway"><b>客户价值：</b>展示纯视觉静默交互与大号屏幕标注能力，适合发布会/客户现场前 20 秒快速破冰。</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 06: UNIFIED 3-CHAPTER PLATFORM STORY ======================== -->
+    <section class="section deep" id="platform-story">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">06 / One Platform Story · Three Ways to Act</span>
+          <h2>三章合体：从连接业务系统、连接设备，到直接操作现有软件</h2>
+        </div>
+        <p>Commerzbank、Haier 与 Copilot Skydive 不是三个孤立的 Demo，而是 <b>Azure Voice Agent 能力半径不断扩大的三个台阶</b>——无论客户当前有 API、有硬件，还是只有一套 20 年没改过的桌面老系统，都能立刻找到最稳妥的落地起点。</p>
+      </div>
+
+      <table class="platform-matrix reveal" aria-label="三大 Showcase 平台能力阶梯对比表">
+        <thead>
+          <tr>
+            <th style="width:16%">维度</th>
+            <th style="width:27%"><span class="pm-ch">Chapter 01</span>Commerzbank · AVA</th>
+            <th style="width:27%"><span class="pm-ch">Chapter 02</span>Haier · Habitat / 小海</th>
+            <th class="col-skydive" style="width:30%"><span class="pm-ch">Chapter 03 · Frontier</span>Copilot Skydive</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>核心一句话</b></td>
+            <td><b>懂业务的声音</b>：从问答走向受控交易</td>
+            <td><b>懂环境的声音</b>：从被动指令走向主动陪伴</td>
+            <td class="col-skydive"><b>看得见、能动手</b>：让语音成为所有软件的自然交互层</td>
+          </tr>
+          <tr>
+            <td><b>Agent 理解什么</b></td>
+            <td>企业知识库、合规规则与交易上下文</td>
+            <td>用户情绪、家庭场景与多设备实时状态</td>
+            <td class="col-skydive">实时屏幕画面变化、跨应用界面与中途插话意图</td>
+          </tr>
+          <tr>
+            <td><b>Agent 如何执行</b></td>
+            <td>结构化业务 API / MCP 工具调用</td>
+            <td>智能设备 IoT 控制接口与跨端 UI 同步</td>
+            <td class="col-skydive">无需应用专属 API，行级流式（+34 ms）授权桌面操控</td>
+          </tr>
+          <tr>
+            <td><b>用户如何掌控</b></td>
+            <td>身份核验 + 手机 <b>pushTAN</b> 交易审批</td>
+            <td>随时语音插话微调 + 实时视觉状态反馈</td>
+            <td class="col-skydive">执行中途改口锁发送 + 双击 Esc 急停 + 触碰键鼠立即让位</td>
+          </tr>
+          <tr>
+            <td><b>适合哪类企业</b></td>
+            <td>银行、保险、电信、已有 API 的企业客服<br /><a class="pm-link" href="./commerzbank.html">查看 Commerzbank 详情 →</a></td>
+            <td>智能家电、汽车座舱、消费硬件、机器人<br /><a class="pm-link" href="./haier.html">查看 Haier 详情 →</a></td>
+            <td class="col-skydive">拥有遗留 ERP/CRM、临床工作站、金融交易台或跨软件流程的企业</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="method-note reveal">
+        <b>架构透明度提示：</b>上述三章共同展示 Azure Voice Agent 的平台能力谱系与交互原则（自然语音 + 业务执行 + 人工掌控），各行业 Demo 会根据场景选用最匹配的语音引擎、模型与工具连接层，而非强行绑定单一固定运行时。
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 07: 5-INDUSTRY VERTICAL INTEGRATION BLUEPRINT ======================== -->
+    <section class="section band-light deep" id="verticals">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">07 / Embed Into Your Product · Industry Blueprint</span>
+          <h2>如何把这套能力集成到你们自己的产品与服务中？</h2>
+        </div>
+        <p>客户看完 Skydive 最自然的问题是：“如果放进我们自己的软件或设备里会怎样？”以下 5 个高价值行业蓝图，均已可直接复用今天验证过的<b>多模态看屏 + 418 ms 端侧判停 + 流式执行 + 本地提交闸门</b>架构模式。</p>
+      </div>
+
+      <div class="verticals-grid">
+        <article class="vertical-card reveal">
+          <div class="vert-top"><span class="vert-idx">01</span><span class="vert-mode">零遗留系统改造</span></div>
+          <h3>遗留 ERP / CRM 与保险理赔后台</h3>
+          <p>面对 SAP、内网工单、理赔门户等十几套没有 API 或改造周期长达半年的旧界面，以侧边伴随层直接叠加多模态 Voice Agent：运营人员口述筛选逾期订单、核对异常并草拟跟进邮件，中途发现客户已付款一句话即可剔除。</p>
+          <div class="vert-foot"><b>核心收益：</b>跳过漫长接口改造；<b>提交 / 过账 / 赔付</b>默认由本地 Commit Barrier 冻结待人确认。</div>
+        </article>
+
+        <article class="vertical-card reveal">
+          <div class="vert-top"><span class="vert-idx">02</span><span class="vert-mode">静默零语音外放</span></div>
+          <h3>医疗临床工作站（EHR / 影像 / 口腔）</h3>
+          <p>医生查房或阅片时双手被占用，传统系统每看一位患者要点击数十次。通过语音直达病历检索、自动切换检查视图，并以<b>安静的毛玻璃视觉摘要卡片</b>呈现关键指标，避免诊室公放语音泄露患者隐私。</p>
+          <div class="vert-foot"><b>核心收益：</b>边说边翻阅病历压缩录入耗时；<b>无朗读纯视觉反馈</b>天然契合医疗隐私场景。</div>
+        </article>
+
+        <article class="vertical-card reveal">
+          <div class="vert-top"><span class="vert-idx">03</span><span class="vert-mode">改口刹停防误操作</span></div>
+          <h3>金融交易台与财富管理运营</h3>
+          <p>面对多屏行情终端、合规审批系统与 Excel 报表，理财顾问或交易运营可语音跨窗口调取客户持仓并准备调整草稿；一旦市场波动或口误，开口喊停立即锁死最终确认键，绝不越权放行。</p>
+          <div class="vert-foot"><b>核心收益：</b>将 Commerzbank 的 <b>pushTAN 审批理念</b>延伸至桌面多屏工作台，兼顾极速与零越权。</div>
+        </article>
+
+        <article class="vertical-card reveal">
+          <div class="vert-top"><span class="vert-idx">04</span><span class="vert-mode">418 ms 端侧早切</span></div>
+          <h3>智能汽车座舱与工业 HMI 硬件</h3>
+          <p>多屏座舱与工厂 HMI 交互中，传统“说完等 3 秒再播报”的语音助手充满机械感。端侧 418 ms 判停配合行级流式执行，让导航、温控与工况巡检在话音未落时已顺滑响应，并支持“再快点 / 调低两度 / 算了”持续微调。</p>
+          <div class="vert-foot"><b>核心收益：</b>把 <b>TTFA − TTFT 压至 +34 ms</b>，消除等待僵硬感，打造真正像副驾一样的自然交互。</div>
+        </article>
+
+        <article class="vertical-card reveal">
+          <div class="vert-top"><span class="vert-idx">05</span><span class="vert-mode">透明墨水实时圈点</span></div>
+          <h3>复杂 SaaS 引导、CAD 与企业客服协办</h3>
+          <p>面对按钮密密麻麻的专业设计软件、云控制台或企业后台，新员工与客户经常找不到入口。复用 Skydive 的<b>全屏透明墨水圈点 + 浮层说明卡</b>，让 Agent 直接在用户屏幕上圈出关键配置项，讲清原因并在获得许可后一步代办。</p>
+          <div class="vert-foot"><b>核心收益：</b>把“桌面手绘花朵”底层能力直接转化为<b>企业软件内嵌导师与零工单自助服务</b>。</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 08: SKEPTICAL CTO & BANK BUYER Q&A ======================== -->
+    <section class="section deep" id="enterprise-faq">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">08 / Enterprise Trust &amp; Buyer Q&amp;A</span>
+          <h2>客户现场最尖锐的 6 个问题，直接给真话</h2>
+        </div>
+        <p>我们主动把银行客户、安全官与架构师在会议室里一定会当场追问的 6 个硬问题摆在台面上，不回避短板、不讲空话，只给实测证据与工程边界。</p>
+      </div>
+
+      <div class="faq-grid">
+        <details class="faq-item reveal" open>
+          <summary>Q1 · 约 2 秒的 LLM 首字延迟（TTFT），在真实业务里会不会觉得慢？</summary>
+          <div class="faq-body">如果把 2 秒当成“说完后死等 2 秒再加整包生成 3 秒”，确实会慢。但我们从三个层面改变了体感：① 行级流式让 <b>TTFA 只比 TTFT 多 34 ms</b>（不是等完整回复）；② 2026-12-28 同机单句端到端 TTFA 为 <b>3.08 s</b>（最快 2.34 s），已快于同机原版 ChatGPT Skydive 的抽样中位 <b>3.85 s</b>；③ 复合多步指令通过前半句 418 ms 抢跑，把模型思考时间折叠进用户继续说话的过程里，实现 <b>−1.25 s 提前开动</b>。</div>
+        </details>
+
+        <details class="faq-item reveal" open>
+          <summary>Q2 · 看屏幕会不会把公司电脑全天候录屏上传？数据安全怎么保障？</summary>
+          <div class="faq-body"><b>不会 60fps 全天候录屏。</b>同机实测显示原版会持续推 60fps 视频流（峰值 6.85 Mbps），而 Copilot Skydive 采用<b>按画面变化触发的按需关键帧上传</b>：未触发任务或画面静止时零画面上传；企业部署于客户专属 <b>Azure 租户</b>，数据仅作会话级瞬态处理、不用于模型训练，且支持应用白名单与本地一键暂停。</div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Q3 · 怎么防止 AI 误点发送、误删数据或误转一笔钱？</summary>
+          <div class="faq-body">演示里的“改口零误发”是体验证据，企业落地靠的是<b>架构级硬制度</b>：我们在本地执行层内置 <b>Commit Barrier（提交闸门）</b>——读取、查询、填草稿可流式加速，但凡涉及<b>发送、付款、删除、审批提交</b>等不可逆动作，默认强制停下来等待用户确认或二次鉴权（正如 Commerzbank 的 pushTAN），同时随时支持开口刹停或双击 <b>Esc</b> 硬件级急停。</div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Q4 · 目标软件的 UI 一改版，视觉操控会不会就碎掉？</summary>
+          <div class="faq-body"><b>诚实回答：GUI 通道的维护成本确实高于结构化 API。</b>因此我们的企业架构原则始终是 <b>API First，GUI Where Needed</b>：只要系统已有稳定接口（如核心银行交易、IoT 设备），优先走 API / MCP；视觉操控专用于解决那些<b>没有 API、跨多个第三方软件、或等待 IT 排期太久</b>的高摩擦流程，并依靠每步操作后的画面稳定核验降低误点风险。</div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Q5 · 演示里的 2048 和画花很酷，但跟我们企业业务有什么关系？</summary>
+          <div class="faq-body">我们从不拿游戏和画花当商业卖点——它们是两个极佳的<b>底层能力压力测试</b>：<b>2048</b> 证明了高频连续状态变化下依然可以随时语音调速与插话（对应金融交易台、生产监控大盘的实时巡检）；<b>桌面透明墨水手绘</b>证明了不破坏原软件界面的全屏视觉叠加层（对应复杂 SaaS 操作引导、临床标注与远程协办）。</div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Q6 · 今天演示的是 macOS 真机，我们企业员工大多用 Windows 或 Web 怎么办？</summary>
+          <div class="faq-body"><b>完全透明：</b>当前真机录屏与全部延迟数据均在 macOS 原生端采集。但底层驱动引擎是平台无关的 <b>Azure 多模态全双工 Voice Agent</b>（流式语音转写 + 多模态推理 + 行级流式指令协议 + 提交闸门模型），同一套云端编排与协议规范可平滑对接 <b>Windows 桌面侧边栏、企业 Web 应用或移动端 App</b>。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ======================== SECTION 09: EXECUTIVE CTA + COLLAPSIBLE TECHNICAL APPENDIX ======================== -->
+    <section class="section band-light deep" id="cta">
+      <div class="cta-slide reveal">
+        <span class="chapter-no">09 / Bring Voice Agents to Your Product</span>
+        <h2>带一个你们今天只能靠人点界面的流程来，<br />两周内一起跑出可验证的真机 PoC。</h2>
+        <p class="cta-lead">不需要重写现有业务系统，也不需要一口气全面改造。从一个高频、多步骤、用户最头疼的真实流程切入，把多模态全双工 Voice Agent 与你们已有的 API、权限体系和人工审批规则接在一起。</p>
+
+        <div class="poc-steps">
+          <div class="poc-step">
+            <span class="ps-no">STEP 01 · 30 分钟共创</span>
+            <h3>锁定 1 个高摩擦真实流程</h3>
+            <p>挑出员工或客户今天最耗时的跨系统任务（带一份脱敏样本界面或现有 API 清单即可）。</p>
+          </div>
+          <div class="poc-step">
+            <span class="ps-no">STEP 02 · 划定边界</span>
+            <h3>明确 API 优先与提交闸门</h3>
+            <p>逐项确认：哪几步直连现有业务 API、哪几步走授权视觉操控、哪一步必须停下来等人工批准。</p>
+          </div>
+          <div class="poc-step">
+            <span class="ps-no">STEP 03 · 2 周真机验收</span>
+            <h3>用真实业务指标衡量成败</h3>
+            <p>在正常路径、拒绝路径、执行中途改口三条用例上做端到端回放验收，数据说话后再决定扩面。</p>
+          </div>
+        </div>
+
+        <div class="poc-kpi-wrap">
+          <div class="poc-kpi-label">建议共同约定的 6 项企业级 PoC 验收指标</div>
+          <div class="poc-kpis">
+            <div class="poc-kpi"><b>端到端任务完成率</b><span>覆盖跨界面与多步骤正常路径</span></div>
+            <div class="poc-kpi"><b>单任务操作耗时下降</b><span>对比人工纯键鼠操作基线</span></div>
+            <div class="poc-kpi"><b>中途改口与撤回成功率</b><span>验证全双工插话与原地续接</span></div>
+            <div class="poc-kpi"><b>未授权高风险动作 = 0</b><span>验证 Commit Barrier 与人工审批</span></div>
+            <div class="poc-kpi"><b>用户体感首动作 TTFA</b><span>核验流式派发与前置抢跑表现</span></div>
+            <div class="poc-kpi"><b>单次成功任务综合成本</b><span>核算缓存命中与按需传帧开销</span></div>
+          </div>
+        </div>
+
+        <div class="cta-actions">
+          <a class="btn primary" href="#hero">重看 21 秒旗舰改口实录 ↑</a>
+          <a class="btn ghost" href="#architecture-gallery">再挑一套架构图 ↑</a>
+          <a class="btn ghost" href="./index.html" data-back>返回三大行业 Showcase 首页</a>
+        </div>
+      </div>
+
+      <!-- Collapsible Technical Deep-Dive Appendix for Architects -->
+      <details class="tech-appendix reveal" id="tech-appendix">
+        <summary>技术深度附录（面向系统架构师）：行级流式指令双通道执行图 &amp; 全双工因果交接机制</summary>
+        <div class="appendix-body">
+          <div id="streaming">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">03 / Streaming Command Protocol</span>
+          <h2>行级流式指令协议：首字吐出 +34 ms，动作即刻落地</h2>
+        </div>
+        <p>传统方案必须等待整包结构化指令全部生成完毕才开始动手；我们设计了极简的行级流式指令协议，让多模态推理输出与桌面真实操控彻底重叠，并通过双通道并行兼顾实时视觉反馈与键鼠秩序。</p>
+      </div>
+
+      <p class="takeaway reveal">不必等模型写完一整份操作计划——每吐出一行指令，桌面立刻执行一步；首条动作距首个 Token 仅 +34 ms。</p>
+
+      <figure class="diagram-card reveal">
+        <svg viewBox="0 0 960 404" role="img" aria-labelledby="svg-stream-title svg-stream-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="svg-stream-title">行级流式指令协议与双通道并行执行架构图</title>
+          <desc id="svg-stream-desc">展示多模态全双工 Voice Agent 按行流式输出操作指令，经行级流式指令解析引擎即时分发至通道 A 纯视觉静默反馈层（实时旁白、透明墨水、毛玻璃卡片与浮动画布）和通道 B 桌面操控有序执行队列（精准键鼠、实时看屏画面稳定检测、全双工原子安全锁与智能焦点无变化熔断）。</desc>
+          <defs>
+            <marker id="st-arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#3f4448" />
+            </marker>
+            <marker id="st-arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#6c4cff" />
+            </marker>
+            <marker id="st-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#2754f5" />
+            </marker>
+          </defs>
+
+          <rect x="0" y="0" width="960" height="404" rx="12" fill="#ffffff" />
+
+          <!-- Column 1: Streaming Multimodal Output -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <rect x="18" y="24" width="248" height="356" rx="14" fill="#1e222a" />
+            <circle cx="36" cy="44" r="4.5" fill="#ff5f57" />
+            <circle cx="51" cy="44" r="4.5" fill="#febc2e" />
+            <circle cx="66" cy="44" r="4.5" fill="#28c840" />
+            <text x="82" y="48" font-size="11" font-weight="600" fill="#a9b2c2">多模态流式指令输出</text>
+            <line x1="18" y1="62" x2="266" y2="62" stroke="#303642" />
+
+            <g font-size="11.2">
+              <text x="32" y="86" fill="#7c8798">首行旁白（实时渐进上屏）</text>
+              <text x="32" y="106" fill="#7be0ff" font-weight="600">正在改写为迟到 10 分钟…</text>
+
+              <text x="32" y="136" fill="#7c8798">每完成一行，即刻入队执行</text>
+              <rect x="28" y="146" width="228" height="24" rx="5" fill="#2a3140" />
+              <text x="38" y="162" fill="#ffd479">① 定位并点击消息输入框</text>
+
+              <rect x="28" y="176" width="228" height="24" rx="5" fill="#2a3140" />
+              <text x="38" y="192" fill="#c7d0dd">② 全选已有草稿</text>
+
+              <rect x="28" y="206" width="228" height="24" rx="5" fill="#2a3140" />
+              <text x="38" y="222" fill="#82f2bf">③ 输入：迟到 10 分钟</text>
+
+              <rect x="28" y="236" width="228" height="24" rx="5" fill="#3a252a" stroke="#e06c75" stroke-width="0.9" />
+              <text x="38" y="252" fill="#ff9ca6">④ 发送确认</text>
+              <text x="172" y="252" font-size="9.8" fill="#ff9ca6">安全锁门控</text>
+
+              <rect x="28" y="266" width="228" height="24" rx="5" fill="#2a3140" />
+              <text x="38" y="282" fill="#b79cff">⑤ 透明墨水提示：已发送</text>
+
+              <text x="32" y="314" fill="#7c8798">后续指令仍在流式生成中…</text>
+            </g>
+
+            <rect x="30" y="330" width="224" height="38" rx="8" fill="#2754f5" fill-opacity="0.24" stroke="#5b7cfa" stroke-width="0.8" />
+            <text x="142" y="347" text-anchor="middle" font-size="10.5" font-weight="700" fill="#cddaff">整轮尚未生成结束</text>
+            <text x="142" y="361" text-anchor="middle" font-size="9.5" fill="#9fb8ff">前序动作早已在桌面顺序落地</text>
+          </g>
+
+          <!-- Arrow 1 -->
+          <line x1="268" y1="202" x2="314" y2="202" stroke="#3f4448" stroke-width="2" marker-end="url(#st-arr-dark)" />
+          <text x="291" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#62686e">流式行</text>
+
+          <!-- Column 2: Line-Level Streaming Protocol Engine -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <rect x="318" y="64" width="222" height="276" rx="14" fill="#f7f8fb" stroke="#cfd6e2" stroke-width="1.3" />
+            <rect x="318" y="64" width="222" height="44" rx="14" fill="#34383c" />
+            <rect x="318" y="92" width="222" height="16" fill="#34383c" />
+            <text x="429" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">行级流式指令解析引擎</text>
+
+            <rect x="332" y="122" width="194" height="52" rx="9" fill="#ffffff" stroke="#e0e5ec" />
+            <text x="344" y="142" font-size="11.5" font-weight="700" fill="#2a2e32">1 · 遇换行即刻发射</text>
+            <text x="344" y="160" font-size="10.2" fill="#62686e">告别整包闭合等待，零后置卡顿</text>
+
+            <rect x="332" y="184" width="194" height="52" rx="9" fill="#ffffff" stroke="#e0e5ec" />
+            <text x="344" y="204" font-size="11.5" font-weight="700" fill="#2a2e32">2 · 渐进式视觉预览</text>
+            <text x="344" y="222" font-size="10.2" fill="#62686e">屏幕旁白与流式文字实时吐字</text>
+
+            <rect x="332" y="246" width="194" height="52" rx="9" fill="#ffffff" stroke="#e0e5ec" />
+            <text x="344" y="266" font-size="11.5" font-weight="700" fill="#2a2e32">3 · 双通道无阻塞路由</text>
+            <text x="344" y="284" font-size="10.2" fill="#62686e">视觉呈现与键鼠操控彻底解耦</text>
+
+            <rect x="340" y="308" width="178" height="22" rx="11" fill="#e6f7ef" />
+            <text x="429" y="323" text-anchor="middle" font-size="10.5" font-weight="700" fill="#136e50">首字后仅 +34 ms 动作落地</text>
+          </g>
+
+          <!-- Fork Arrows -->
+          <path d="M 540 174 C 570 174, 566 106, 598 106" fill="none" stroke="#6c4cff" stroke-width="2" marker-end="url(#st-arr-violet)" />
+          <path d="M 540 230 C 570 230, 566 286, 598 286" fill="none" stroke="#2754f5" stroke-width="2" marker-end="url(#st-arr-blue)" />
+
+          <!-- Channel A: Visual Feedback -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <rect x="602" y="24" width="340" height="162" rx="14" fill="#f7f4ff" stroke="#d4c7ff" stroke-width="1.3" />
+            <text x="620" y="48" font-size="12.5" font-weight="700" fill="#4628c7">通道 A · 纯视觉静默反馈层（零语音抢麦）</text>
+
+            <rect x="620" y="62" width="146" height="50" rx="9" fill="#ffffff" stroke="#ddd3ff" />
+            <text x="632" y="82" font-size="11.5" font-weight="700" fill="#2a2e32">实时旁白浮层</text>
+            <text x="632" y="98" font-size="10" fill="#62686e">意图确认逐字即时显现</text>
+
+            <rect x="778" y="62" width="146" height="50" rx="9" fill="#ffffff" stroke="#ddd3ff" />
+            <text x="790" y="82" font-size="11.5" font-weight="700" fill="#2a2e32">全屏透明墨水层</text>
+            <text x="790" y="98" font-size="10" fill="#62686e">手绘与流式文字不抢焦点</text>
+
+            <rect x="620" y="122" width="304" height="48" rx="9" fill="#ffffff" stroke="#ddd3ff" />
+            <text x="632" y="142" font-size="11.5" font-weight="700" fill="#2a2e32">原生毛玻璃摘要卡 &amp; 浮动画布</text>
+            <text x="632" y="158" font-size="10" fill="#62686e">日程结论卡片一屏呈现 · 可连续语音追问迭代画作</text>
+          </g>
+
+          <!-- Channel B: Desktop Control FIFO -->
+          <g font-family="Inter, -apple-system, PingFang SC, sans-serif">
+            <rect x="602" y="202" width="340" height="178" rx="14" fill="#f1f5ff" stroke="#c3d4ff" stroke-width="1.3" />
+            <text x="620" y="226" font-size="12.5" font-weight="700" fill="#1e44c7">通道 B · 桌面操控有序队列（精准可靠）</text>
+
+            <rect x="620" y="240" width="146" height="54" rx="9" fill="#ffffff" stroke="#cad8ff" />
+            <text x="632" y="260" font-size="11.5" font-weight="700" fill="#2a2e32">键鼠串行精准操控</text>
+            <text x="632" y="276" font-size="10" fill="#62686e">点击 / 输入 / 快捷键</text>
+            <text x="632" y="288" font-size="9.5" fill="#2754f5">高频连续按键智能节拍</text>
+
+            <rect x="778" y="240" width="146" height="54" rx="9" fill="#ffffff" stroke="#cad8ff" />
+            <text x="790" y="260" font-size="11.5" font-weight="700" fill="#2a2e32">实时看屏视觉闭环</text>
+            <text x="790" y="276" font-size="10" fill="#62686e">画面一稳定即提前早退</text>
+            <text x="790" y="288" font-size="9.5" fill="#2754f5">无遮挡干净画面 + 指针定位</text>
+
+            <rect x="620" y="304" width="304" height="60" rx="9" fill="#232836" />
+            <text x="634" y="323" font-size="10.8" font-weight="700" fill="#ffffff">企业级双护栏：全双工原子安全锁 + 智能熔断</text>
+            <text x="634" y="342" font-size="10" fill="#cfd8e8">· 听见用户打断瞬间锁死回车与提交，并校验焦点基线</text>
+            <text x="634" y="356" font-size="10" fill="#cfd8e8">· 窗口切走或连续 2 步视觉无变化 → 自动熔断停手</text>
+          </g>
+        </svg>
+        <figcaption>图 3 · 行级流式指令协议架构：多模态流式输出经行级解析引擎无阻塞拆分至纯视觉静默反馈层与桌面有序操控队列，首条动作距首字仅 +34 ms。</figcaption>
+      </figure>
+
+      <h3 class="sub reveal">为什么用「行级流式指令协议」替代传统整包函数调用</h3>
+      <table class="compare reveal" style="margin-bottom:36px">
+        <thead><tr><th style="width:22%">对比维度</th><th style="width:36%">传统整包结构化调用</th><th>行级流式指令协议</th></tr></thead>
+        <tbody>
+          <tr><td><b>首动作触发时机</b></td><td>必须等整个结构化输出完全闭合、整轮生成结束后才能解析执行</td><td><b>每吐完一行即刻落地</b>，距模型首字仅 <b>+34 ms</b>，生成与执行完全重叠</td></tr>
+          <tr><td><b>输出效率与带宽</b></td><td>冗长结构包装与转义字符拉高输出耗时</td><td>极简文本行协议，高信息密度、极低首行延迟</td></tr>
+          <tr><td><b>实时视觉反馈</b></td><td>生成完成前界面只能被动等待转圈</td><td>首行意图旁白与透明墨水文字随流式输出实时显现，进度一目了然</td></tr>
+          <tr><td><b>中途急停安全度</b></td><td>整批指令一次下发，难以在两步之间精准刹车</td><td>逐行受控执行，原子安全锁可在任意关键提交动作前毫秒级截停</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="sub reveal">面向全桌面场景的四大原生交互能力</h3>
+      <div class="tool-cards reveal">
+        <div class="tool-card">
+          <span class="small-index">01 / DESKTOP CONTROL</span>
+          <code>精准键鼠与高频节拍</code>
+          <p>点击、拖拽、快捷键与文本输入严格按序串行落地；高频连续按键自动平滑节拍，兼顾疾速 2048 操控与系统响应稳定。</p>
+        </div>
+        <div class="tool-card">
+          <span class="small-index">02 / VISUAL PACING</span>
+          <code>自适应画面稳定检测</code>
+          <p>实时监测屏幕帧变化：应用切换或动画一旦稳定立即推进下一步，告别机械死等；需要严格控速时则精准按节拍执行。</p>
+        </div>
+        <div class="tool-card">
+          <span class="small-index">03 / TRANSPARENT INK</span>
+          <code>全屏透明墨水与流式文字</code>
+          <p>鼠标完全穿透、绝不抢占当前应用焦点，支持一边操作原生软件或游戏，一边在桌面任意区域手绘或呈现流式动效文字。</p>
+        </div>
+        <div class="tool-card">
+          <span class="small-index">04 / SILENT SURFACE</span>
+          <code>毛玻璃摘要卡与浮动画布</code>
+          <p>无需冗长语音朗读打扰办公：信息汇总以原生毛玻璃卡片优雅弹出，视觉创作可开启支持多轮语音追问迭代的独立浮动画布。</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:28px">
+        <div class="callout reveal" style="--c:#2754f5">
+          <b>智能焦点与无变化熔断。</b> 高频连续操作期间持续守护前台窗口焦点与屏幕视觉变化：一旦窗口焦点意外漂移，或<b>连续两步桌面无任何画面响应</b>，系统立刻自动熔断停手，绝不盲目连按。
+        </div>
+        <div class="callout reveal" style="--c:#6c4cff">
+          <b>无遮挡干净看屏 + 指针坐标增强。</b> 摒弃在画面上叠加红十字准星的粗糙做法（避免遮挡细小按钮文字），始终以干净清晰的桌面画面配合精准指针坐标输入模型，大幅提升复杂界面的点击精度。
+        </div>
+      </div>
+    </div>
+          <div id="steering">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">04 / Full-Duplex Steering &amp; Atomic Safety</span>
+          <h2>全双工随时改口：跑得极快，更刹得极稳</h2>
+        </div>
+        <p>边说边做真正的难点不在“快”，而在“快的同时零误发”。当你急喊 <em>“Wait, don't send it, change it to 10 minutes late”</em>，系统在 250 ms 内锁死即将按下的发送键，并把未发出的草稿精准交接给下一轮改写。</p>
+      </div>
+
+      <p class="takeaway reveal">客户敢把键盘与发送键交给 Voice Agent 的底气，是在任意毫秒都能把不可逆动作锁在门外，并无缝转向新意图。</p>
+
+      <div class="gate-flow reveal" style="margin-bottom:32px">
+        <div class="gate-step"><b>全双工意图路由</b><span>端侧毫秒级四路判定：急停 / 改道 / 续说合并 / 杂音过滤</span></div>
+        <i>→</i>
+        <div class="gate-step"><b>250ms 极速刹车</b><span>听到打断词不等整句说完，250 ms 内即刻降速冻结</span></div>
+        <i>→</i>
+        <div class="gate-step accent"><b>全双工原子安全锁</b><span>听见开口或改口瞬间原子锁死回车与提交按钮点击</span></div>
+        <i>→</i>
+        <div class="gate-step"><b>焦点基线校验</b><span>恢复续跑前核验前台应用焦点，杜绝切窗误输入</span></div>
+        <i>→</i>
+        <div class="gate-step"><b>因果状态交接</b><span>四维同步：已落地动作 / 已取消队列 / 屏幕现状 / 新意图</span></div>
+      </div>
+
+      <h3 class="sub reveal">全双工持续聆听的四路实时意图路由</h3>
+      <div class="tool-cards reveal" style="margin-bottom:32px">
+        <div class="tool-card">
+          <span class="small-index">INTENT 01</span>
+          <code>急停刹车</code>
+          <p>捕捉 <em>“等一下 / 别发 / 停”</em> 等打断词，250 ms 内启动极速刹车并瞬间收紧全双工原子安全锁。</p>
+        </div>
+        <div class="tool-card">
+          <span class="small-index">INTENT 02</span>
+          <code>不停机改道</code>
+          <p>执行中途直接改字、换目标或实时调速（<em>“更快 / 慢一点 / 改成迟到 10 分钟”</em>），零重启平滑转向。</p>
+        </div>
+        <div class="tool-card">
+          <span class="small-index">INTENT 03</span>
+          <code>续说合并</code>
+          <p>与 800 ms 暂定转写及 400 ms 续说保护窗联动，把用户换气后的补充条件自动拼为一条完整指令。</p>
+        </div>
+        <div class="tool-card">
+          <span class="small-index">INTENT 04</span>
+          <code>杂音静默过滤</code>
+          <p>自动屏蔽环境杂音与非指令附和，保证连续桌面任务或高速游戏操控不被无关声响意外打断。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div style="display:grid; gap:14px; align-content:start">
+          <div class="callout reveal" style="--c:#2754f5">
+            <b>全双工原子安全锁（不可逆操作护城河）。</b> 只要检测到用户开口或打断意图，许可状态即刻原子翻转，待执行队列中尚未落地的回车发送、确认提交等高风险动作当场挂起并撤销，同时校验焦点基线避免误触其他窗口。
+          </div>
+          <div class="callout reveal" style="--c:#15805d">
+            <b>四维因果状态交接账本。</b> 急停后的新一轮推理绝不“从头失忆”，而是精准读取四维现状：<b>① 已完成动作</b>、<b>② 已拦截动作</b>、<b>③ 屏幕已有改动</b>、<b>④ 最新口头指令</b>——直接原地修改输入框草稿并稳妥发送，零重复绕路。
+          </div>
+        </div>
+
+        <div class="script reveal">
+          <b>现场因果回放 · 中途安全改口 &amp; 不停机多任务</b>
+          <ol>
+            <li>用户开口：<i>“Send Yulin a Teams message saying I'll be 5 minutes late.”</i> → 端侧 400 ms 早切立即拉起 Teams 并输入草稿</li>
+            <li>发送键将落未落瞬间，用户急喊：<i>“Wait, don't send it, change it to 10 minutes late.”</i></li>
+            <li>全双工意图路由命中急停 → <b>250 ms 内锁死原子安全锁</b>，发送动作零误发拦截</li>
+            <li>因果状态交接同步“草稿已输入 5 分钟、尚未发出” → 原地全选改写为 10 分钟后稳稳发出</li>
+            <li>同等能力支撑 2048 高速操控：游戏途中随时语音调速、并在两侧桌面同时手绘花朵与太阳，全程不断流</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="./index.html" data-back>← 返回全部 Demo</a>
+    <span>Copilot Skydive · Multimodal &amp; Full-Duplex Voice Agent · 全部最新指标取自 2026-12-28 macOS 真机实测。</span>
+  </footer>
+  <script src="./assets/site.js?v=20261228-max1" defer></script>
+</body>
+</html>

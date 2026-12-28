@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="zh-CN" class="page-detail">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Commerzbank AVA · Voice Agent Demos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1b17'/%3E%3Crect x='9' y='11' width='4' height='10' rx='2' fill='%23f5f0e6'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23f5f0e6'/%3E%3Crect x='19' y='10' width='4' height='12' rx='2' fill='%23f5f0e6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261228-skydive1" />
+</head>
+<body>
+  <header class="site-header detail-header">
+    <a class="back-link" href="./index.html" data-back aria-label="返回首页">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a class="keep" href="./index.html">Works</a>
+      <a class="is-active keep" href="./commerzbank.html" aria-current="page">Commerzbank</a>
+      <a href="./haier.html">Haier</a>
+      <a href="./skydive.html">Skydive</a>
+      <a href="./index.html#architecture">Architecture</a>
+      <a href="./index.html#insights">Insights</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="detail-hero">
+      <span class="customer-badge reveal" style="--c:#df5624"><i></i>Customer 01 · Commerzbank · Germany</span>
+      <h1 class="reveal">AVA，会办业务的<br />银行语音助手</h1>
+      <p class="lead reveal">Commerzbank 在 RfP workshop 中希望看到：语音助手不止能回答"信用卡丢了怎么办"，还能在核实身份之后真正执行交易，并且遵循银行的 pushTAN 安全习惯。</p>
+      <div class="meta-grid reveal">
+        <div class="meta"><b>Model</b><span>gpt-realtime-2.1</span></div>
+        <div class="meta"><b>Voice</b><span>en-US-Harper · MAI-Voice-2.1-Flash</span></div>
+        <div class="meta"><b>Languages</b><span>Deutsch · English · 中文</span></div>
+        <div class="meta"><b>Channels</b><span>Mobile web · Twilio phone</span></div>
+      </div>
+      <div class="actions reveal">
+        <a class="btn ghost" href="https://commerzbank-ava-cq-7250.proudstone-c607aedc.westus2.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Web Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+      <nav class="toc reveal" aria-label="本页目录">
+        <a href="#web">录屏</a><a href="#flows">流程</a><a href="#phone">电话</a><a href="#expressive">表现力</a><a href="#knowledge">Knowledge MCP</a><a href="#mcp-vs-fiq">MCP vs Foundry IQ</a><a href="#suggestions">推荐问题</a><a href="#transactions">交易实现</a>
+      </nav>
+    </section>
+
+    <section class="section" id="web">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">01 / Recordings</span>
+          <h2>Web · 四段真实录屏</h2>
+        </div>
+        <p>全部是公网站点上的真实语音会话录屏：Ava 用知识 MCP 回答问题，用交易 MCP 办理业务。</p>
+      </div>
+      <div class="video-row has-backdrop">
+        <div class="backdrop bg-paperglow grain" aria-hidden="true"></div>
+        <div class="video-card reveal">
+          <div class="phone"><div class="notch"></div><div class="screen"><video data-autoplay muted loop playsinline preload="none" poster="./assets/media/commerzbank/cb-knowledge-qa-poster.webp" controls><source src="./assets/media/commerzbank/cb-knowledge-qa.mp4" type="video/mp4" /></video></div></div>
+          <b>知识问答</b><span>首页常见问题 + 推荐问题，答案来自 commerzbank.de</span>
+        </div>
+        <div class="video-card reveal">
+          <div class="phone"><div class="notch"></div><div class="screen"><video data-autoplay muted loop playsinline preload="none" poster="./assets/media/commerzbank/cb-change-limit-poster.webp" controls><source src="./assets/media/commerzbank/cb-change-limit.mp4" type="video/mp4" /></video></div></div>
+          <b>调整取现额度</b><span>身份核实 → 选卡 → pushTAN 批准 → 参考号</span>
+        </div>
+        <div class="video-card reveal">
+          <div class="phone"><div class="notch"></div><div class="screen"><video data-autoplay muted loop playsinline preload="none" poster="./assets/media/commerzbank/cb-money-mate-poster.webp" controls><source src="./assets/media/commerzbank/cb-money-mate.mp4" type="video/mp4" /></video></div></div>
+          <b>设置 money mate 定投</b><span>金额、策略、频率逐项确认后提交</span>
+        </div>
+        <div class="video-card reveal">
+          <div class="phone"><div class="notch"></div><div class="screen"><video data-autoplay muted loop playsinline preload="none" poster="./assets/media/commerzbank/cb-open-account-poster.webp" controls><source src="./assets/media/commerzbank/cb-open-account.mp4" type="video/mp4" /></video></div></div>
+          <b>在线开户</b><span>选择账户模型、勾选条款、签署申请、开户奖励</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="flows">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">02 / Flows</span>
+          <h2>三条业务流程</h2>
+        </div>
+        <p>录屏里的关键画面，按步骤拆开看。</p>
+      </div>
+      <div class="flow reveal">
+        <div class="flow-head"><h3>Flow A · 提高取现额度</h3><p>English · 身份核实与 pushTAN</p></div>
+        <div class="strip" data-carousel>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-home.webp" alt="" loading="lazy" /></div></div><figcaption><b>1 · 首页</b>六个常见问题入口与"Requests"业务入口</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-identity-verify.webp" alt="" loading="lazy" /></div></div><figcaption><b>2 · 身份核实</b>姓名 → 生日 → 国家与证件号，逐项询问</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-card-picker.webp" alt="" loading="lazy" /></div></div><figcaption><b>3 · 选卡</b>仅在有歧义时弹出持卡列表，也可直接说卡名</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-pushtan.webp" alt="" loading="lazy" /></div></div><figcaption><b>4 · pushTAN</b>App 内批准卡片，展示完整交易披露</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-completed.webp" alt="" loading="lazy" /></div></div><figcaption><b>5 · 完成</b>Agent 查询交易状态确认 COMPLETED 后才报完成</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="flow reveal">
+        <div class="flow-head"><h3>Flow B · 在线开户</h3><p>Deutsch · 账户模型、同意书与开户奖励</p></div>
+        <div class="strip" data-carousel>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-home-de.webp" alt="" loading="lazy" /></div></div><figcaption><b>1 · 首页</b>德语界面，"Aufträge" 里有"GiroKonto online eröffnen"</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-identity-verify.webp" alt="" loading="lazy" /></div></div><figcaption><b>2 · 身份核实</b>与 Flow A 相同：姓名 → 生日 → 国家与证件号（英文截图）</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-account-models.webp" alt="" loading="lazy" /></div></div><figcaption><b>3 · 选择账户模型</b>GiroKonto 等账户以卡片形式展示</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-consent.webp" alt="" loading="lazy" /></div></div><figcaption><b>4 · 签署同意</b>条款复选框从不预选，必须用户显式勾选</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-bonus.webp" alt="" loading="lazy" /></div></div><figcaption><b>5 · 开户奖励</b>满足条件时展示 celebration 卡片</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="flow reveal">
+        <div class="flow-head"><h3>Flow C · 申请信用卡</h3><p>English · 四种卡产品、不可用原因、Ordered 状态</p></div>
+        <div class="strip" data-carousel>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-home.webp" alt="" loading="lazy" /></div></div><figcaption><b>1 · 首页</b>直接说出想申请的卡即可开始</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-identity-verify.webp" alt="" loading="lazy" /></div></div><figcaption><b>2 · 身份核实</b>查看可申请的卡之前先核实身份</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-card-offers.webp" alt="" loading="lazy" /></div></div><figcaption><b>3 · 卡产品</b>Prepaid / Classic / Gold / Premium，已持有或不满足条件的置灰并说明原因</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-card-approval.webp" alt="" loading="lazy" /></div></div><figcaption><b>4 · 申请批准</b>年费、征信、邮寄时间四行披露完整保留</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-gold-ordered.webp" alt="" loading="lazy" /></div></div><figcaption><b>5 · 已申请</b>新卡状态变为 Ordered / 已申请</figcaption></figure>
+          <figure><div class="phone"><div class="notch"></div><div class="screen"><img src="./assets/media/commerzbank/cb-login.webp" alt="" loading="lazy" /></div></div><figcaption><b>附 · 共享登录</b>公网站点由服务端登录页保护，三语界面</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="phone">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">03 / Phone</span>
+          <h2>Phone · 没有屏幕时怎么办业务</h2>
+        </div>
+        <p>问答部分与网页一致。差异集中在"你是谁"和"你同意吗"这两步：网页可以用卡片，电话只能靠说。</p>
+      </div>
+      <table class="compare reveal">
+        <thead><tr><th style="width:18%"></th><th>Web</th><th>Phone</th></tr></thead>
+        <tbody>
+          <tr><td><b>入口</b></td><td>手机网页，点麦克风开始</td><td>拨打 Twilio 号码，Foundry Telephony 直接接入 Agent</td></tr>
+          <tr><td><b>身份核实</b></td><td>姓名、生日、国家与证件号</td><td>10 位用户号 + 5 位 PIN（电话银行习惯），按两位一组复述确认</td></tr>
+          <tr><td><b>选择卡 / 账户</b></td><td>弹出选择卡片，也可语音说出</td><td>Ava 先报出列表，再问 "Which one should it be?"</td></tr>
+          <tr><td><b>交易批准</b></td><td>App 内 pushTAN 卡片，点批准 / 拒绝</td><td>模拟短信 TAN，来电者念出 6 位数字；说错拒绝，错 3 次作废</td></tr>
+          <tr><td><b>数字输入</b></td><td>—</td><td>分段报号时回 "Go on" 并合并；semantic VAD 用更耐心的 700 ms 档</td></tr>
+          <tr><td><b>Agent</b></td><td><code>commerzbank-ava-transactions</code></td><td><code>commerzbank-ava-phone-transactions</code></td></tr>
+        </tbody>
+      </table>
+
+      <div class="two-col" style="margin-top:28px">
+        <div class="script reveal">
+          <b>电话演示脚本（English，+1 223-***-2579（现场演示专号））</b>
+          <ol>
+            <li>说出请求，例如 <i>"I'd like to raise my daily cash limit to 1,500 euros."</i></li>
+            <li>用户号：<code>5500 123 456</code>，Ava 复述后答 <i>"Yes"</i></li>
+            <li>PIN：<code>24680</code></li>
+            <li>听 Ava 报出两张卡后选择一张，确认交易内容</li>
+            <li>Ava 说已发送短信 TAN，念出 <code>135790</code></li>
+            <li>拿到参考号 <code>CB-YYMM-NNNN</code>，通话结束</li>
+          </ol>
+          <p class="note" style="color:rgba(245,240,230,.65)">演示用户 Erika Mustermann，全部为虚构数据。</p>
+        </div>
+        <div style="display:grid; gap:14px">
+          <div class="callout reveal" style="--c:#626d77"><b>重复的开场白。</b> gpt-realtime-2.1 偶尔在同一次回复里把同一句话分别放进 commentary 和 final_answer，两遍都会被 TTS 读出。电话版在指令中禁止前置 commentary 后消失。</div>
+          <div class="callout reveal" style="--c:#626d77"><b>"tot tot" 杂音。</b> TTS 输入文本是干净的，杂音总出现在以 "…app." 结尾的句子后面。电话流程不再提 App，问题随之消失。</div>
+          <div class="callout reveal" style="--c:#626d77"><b>PIN 说到一半被打断。</b> 用户停顿时 VAD 提前切轮，工具拿到不完整参数。改为 "Go on" 续听 + 合并多段，且不计入错误次数。</div>
+          <div class="callout reveal" style="--c:#315fcb"><b>DTMF 被平台丢弃。</b> Twilio 的 track 是 "inbound"，平台只接受 "inbound_track"。已在 Vienna 修复，键盘版 Agent 保留待复测。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-light deep" id="expressive">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">04 / Expressive voice</span>
+          <h2>让 Harper 更有表现力</h2>
+        </div>
+        <p>客户指定 <code>en-US-Harper:MAI-Voice-2.1-Flash</code>，并希望声音更有感染力。Harper 支持 19 个 style tag：我们在 instructions 里告诉模型可以用哪些 tag、什么时候用，模型把 tag 写在句首，Harper 按对应的风格说出这句话，tag 本身不会被念出来。</p>
+      </div>
+      <p class="takeaway reveal">只留两个 tag，宁可少用，也不能写错。</p>
+      <div class="kpis reveal">
+        <div class="kpi"><span class="small-index">Harper 支持的 style</span><b>19</b><i>作者确认，与官方 voice list 一致</i></div>
+        <div class="kpi"><span class="small-index">最终启用</span><b>2</b><i>customer_call_center、joyful</i></div>
+        <div class="kpi"><span class="small-index">无声回复</span><b>0 / 360</b><i>两个 tag 版本的完整评测（120 题 × 3 次）</i></div>
+      </div>
+
+      <div class="tagsets reveal">
+        <div class="tagset final">
+          <span class="small-index">最终启用 · 2</span>
+          <div class="pills"><span class="on">customer_call_center</span><span class="on">joyful</span></div>
+          <p>价格、费用和条件用 customer_call_center；开户奖励、免费等好消息用 joyful。</p>
+        </div>
+        <div class="tagset">
+          <span class="small-index">试过后移除 · 6</span>
+          <div class="pills"><span>happy</span><span>hopeful</span><span>excited</span><span>educational</span><span>softvoice</span><span>regretful</span></div>
+          <p>happy 常被拼错；其余在收窄到两个时移除，或属于不该加 tag 的场合。</p>
+        </div>
+        <div class="tagset">
+          <span class="small-index">没有采用 · 11</span>
+          <div class="pills"><span>angry</span><span>sad</span><span>shouting</span><span>whispering</span><span>confused</span><span>embarrassed</span><span>audiobook</span><span>narrator</span><span>agent</span><span>determined</span><span>relieved</span></div>
+          <p>负面或夸张的情绪、朗读腔，不适合银行客服。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="reveal">
+          <h3 class="sub">为什么只留这两个</h3>
+          <ol class="decision-list">
+            <li><span class="small-index">01</span><div><h4>跟场景匹配</h4><p>银行客服只需要温和、积极的语气。angry、sad、shouting、whispering 这类负面或夸张的情绪，以及 audiobook、narrator 这类朗读腔都不用。客户担心、出了问题、或者说"这个做不到"时也不加 tag，所以 softvoice、regretful 也去掉了。</p></div></li>
+            <li><span class="small-index">02</span><div><h4>模型要能稳定拼对</h4><p>Harper 遇到不认识的 tag 会返回 HTTP 400，整句都没有声音。模型把 happy 拼成过 <code>[h]</code>、<code>[hapy]</code>、<code>[happ y]</code>，所以最先移除；开放 8 个 tag 时还出现过 <code>[mcustomer_call_center?]</code> 和自己编的 <code>[jovial]</code>。</p></div></li>
+            <li><span class="small-index">03</span><div><h4>越少越不容易出错</h4><p>开放 8 个 tag 时，模型每一轮回复都加 tag，360 次评测中有 1 次无声；只留 2 个并要求"偶尔用"后，只有 31% 的回复带 tag，无声 0 次，回答正确率 93%，没有下降。</p></div></li>
+            <li><span class="small-index">04</span><div><h4>覆盖最常用的两种语气</h4><p>开放 8 个 tag 时，customer_call_center 用了 283 次，远多于其他 tag，正好对应最常见的价格和条件类问题；joyful 留给少数真正的好消息。</p></div></li>
+            <li><span class="small-index">05</span><div><h4>先通过合成检查</h4><p>启用前把每个 tag 用 Harper 合成一遍，再用语音识别回读，确认返回 200、tag 没有被念出来。</p></div></li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <h3 class="sub">instructions 里的规则</h3>
+          <div class="rule-card">
+            <div class="rule-row"><code>[joyful]</code><span>真正的好消息：开户奖励、免费项目</span></div>
+            <div class="rule-row"><code>[customer_call_center]</code><span>友好地回答价格、费用和条件</span></div>
+            <div class="rule-row off"><b>频率</b><span>大多数回复不加；加的话每次最多一个，放在第一句开头</span></div>
+            <div class="rule-row off"><b>不加 tag</b><span>客户担心或出了问题、风险提示、说"做不到"的时候</span></div>
+            <div class="rule-row off"><b>拼写</b><span>逐字照抄，全小写、下划线不变；没把握就不写。写错一个 tag，整句都没有声音</span></div>
+          </div>
+          <p class="example">示例："<i>[joyful]</i> Good news: you get a 50 euro starting credit with the KlassikKonto."</p>
+          <p class="note">另外两道保险：部署脚本拒绝 instructions 里出现这两个以外的方括号词；网页字幕和历史记录会把 tag 过滤掉。</p>
+        </div>
+      </div>
+      <details class="more reveal">
+        <summary>8 个 tag vs 2 个 tag 的评测对比（120 题 × 3 次）</summary>
+        <table class="compare">
+          <thead><tr><th style="width:30%"></th><th>8 个 tag（v6）</th><th>2 个 tag（v7）</th></tr></thead>
+          <tbody>
+            <tr><td><b>带 tag 的回复</b></td><td>456 / 456（每轮都加）</td><td>142 / 456（31%）</td></tr>
+            <tr><td><b>写错或不存在的 tag</b></td><td>2（<code>mcustomer_call_center?</code>、<code>jovial</code>）</td><td>0</td></tr>
+            <tr><td><b>无声回复</b></td><td>1</td><td>0</td></tr>
+            <tr><td><b>回答正确率（gpt-5.4 判分）</b></td><td>91%</td><td>93%</td></tr>
+            <tr><td><b>回答字数 P50</b></td><td>28</td><td>28</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Harper 的 19 个 style：agent、angry、audiobook、confused、customer_call_center、determined、educational、embarrassed、excited、happy、hopeful、joyful、narrator、regretful、relieved、sad、shouting、softvoice、whispering。另外 <code>[neutral]</code> 可用于恢复默认语气。</p>
+      </details>
+    </section>
+
+    <section class="section deep" id="knowledge">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">05 / Knowledge MCP</span>
+          <h2>把官网变成 Knowledge MCP</h2>
+        </div>
+        <p>Ava 的每一个产品事实都来自工具结果。我们先把客户官网整理成带出处的结构化数据，再用一个只读 MCP 提供给 Agent。</p>
+      </div>
+      <p class="takeaway reveal">每一个产品事实，都能追溯到官网原文。</p>
+
+      <ol class="pipeline reveal">
+        <li><b>抓取</b><span>8 个 commerzbank.de 私人客户页面（账户、信用卡、money mate），2026-11-19</span></li>
+        <li><b>结构化</b><span>AI 编码 Agent 读完页面，按产品和主题写成 JSON；每条记录附官网原文引用</span></li>
+        <li><b>校验</b><span>脚本逐条检查引用仍原样出现在当前页面上，能发现编造的引用和过期价格</span></li>
+        <li><b>服务</b><span>FastMCP 只读服务部署在 Azure Container App，Agent 通过 Foundry 连接调用</span></li>
+      </ol>
+
+      <div class="stat-grid reveal">
+        <a class="stat" href="./commerzbank-knowledge.html#products"><b>15</b><span>产品记录</span><i>每条有 id、别名、价格和属性表</i></a>
+        <a class="stat" href="./commerzbank-knowledge.html#topics"><b>20</b><span>主题记录</span><i>开户、换行、挂失、境外费用等流程和条件</i></a>
+        <a class="stat" href="./commerzbank-knowledge.html#faq"><b>54</b><span>FAQ 问答</span><i>从页面问答区块自动解析</i></a>
+        <a class="stat" href="./commerzbank-knowledge.html#phones"><b>3</b><span>服务电话</span><i>附德 / 英"怎么念"的文字版</i></a>
+        <a class="stat" href="./commerzbank-knowledge.html#quotes"><b>96</b><span>原文引用</span><i>挂在产品和主题记录上，用于校验</i></a>
+      </div>
+
+      <h3 class="sub reveal">MCP 提供的 4 个工具</h3>
+      <div class="tool-cards reveal">
+        <div class="tool-card"><span class="small-index">01 / LIST</span><code>list_products(category?)</code><p>按类别列出产品、价格和一句话介绍，用于"你们有哪些卡"</p></div>
+        <div class="tool-card"><span class="small-index">02 / GET</span><code>get_product(product)</code><p>返回一个产品的全部事实和来源；名称有歧义（如 "Premium"）时返回候选，让 Ava 反问</p></div>
+        <div class="tool-card"><span class="small-index">03 / COMPARE</span><code>compare_products(products, aspect?)</code><p>2–4 个产品并排对比，可只比某一方面；缺这项信息时明确返回"无相关信息"，而不是留空让模型去猜</p></div>
+        <div class="tool-card"><span class="small-index">04 / SEARCH</span><code>search_knowledge(query)</code><p>用德语关键词检索主题和 FAQ；没有结果时附"不要编造，请引导到官网"的提示</p></div>
+      </div>
+      <p class="note reveal">检索是词法匹配加英德同义词表，没有向量检索。工具输出 P50 约 1.7k 字符。</p>
+      <details class="more reveal">
+        <summary>两类结构化数据：产品记录 vs 问答型记录</summary>
+        <table class="compare">
+            <thead><tr><th style="width:26%"></th><th>产品记录（按 product id）</th><th>问答型记录（主题 + FAQ）</th></tr></thead>
+            <tbody>
+              <tr><td><b>文件</b></td><td><code>knowledge.json → products</code></td><td><code>knowledge.json → topics</code>，<code>faq.json</code></td></tr>
+              <tr><td><b>条数</b></td><td>15（账户 6、卡 8、money mate 1）</td><td>20 个主题 + 54 条 FAQ</td></tr>
+              <tr><td><b>形态</b></td><td>一行一个产品，属性是固定字段：月费 / 年费、开户奖励、卡、取现、保险、征信……可直接做对比表</td><td>标题 + 关键词 + 回答文本，适合"怎么做 / 什么条件"类问题</td></tr>
+              <tr><td><b>示例</b></td><td><code>klassikkonto</code>：9,90 € / 月；奖励最高 150 €；Visa Debitkarte 含在内</td><td><code>kontowechsel</code>：如何切换到 Commerzbank 的步骤</td></tr>
+            </tbody>
+          </table>
+      </details>
+      <div class="actions reveal">
+        <a class="btn primary" href="./commerzbank-knowledge.html">查看整理好的数据 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="./assets/data/commerzbank/knowledge.json">knowledge.json</a>
+        <a class="btn ghost" href="./assets/data/commerzbank/faq.json">faq.json</a>
+      </div>
+    </section>
+
+    <section class="section band-light deep" id="mcp-vs-fiq">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">06 / Grounding</span>
+          <h2>Knowledge MCP vs Foundry IQ</h2>
+        </div>
+        <p>同一个模型、同一个音色、同一套指令，只换知识来源，用 64 题英文评测集（gpt-5.4 判分）和 144 次脚本用例对比。</p>
+      </div>
+
+      <p class="takeaway reveal">差距在知识整理，不在检索。</p>
+      <div class="kpis reveal">
+        <div class="kpi"><span class="small-index">正确率</span><b>89%</b><i>Foundry IQ 网页原文 73–78%</i></div>
+        <div class="kpi"><span class="small-index">文本首音 P50</span><b>1.9 s</b><i>Foundry IQ 3.3–3.4 s</i></div>
+        <div class="kpi"><span class="small-index">工具输出 P50</span><b>1.7k</b><i>字符；Foundry IQ 4.4–4.7k</i></div>
+      </div>
+
+      <div class="split">
+        <figure class="report-figure reveal"><img src="./assets/media/commerzbank/reports/fiq-accuracy-latency.webp" alt="准确率与延迟对比图" loading="lazy" /><figcaption>英文评测：准确率与首音延迟</figcaption></figure>
+        <div class="reveal">
+          <h3 class="sub">为什么 MCP 更准、更快</h3>
+          <ol class="decision-list">
+            <li><span class="small-index">01</span><div><h4>知识事先整理好</h4><p>价格、条件、流程在构建时就归到对应产品下。官网上同一产品的条件分散在不同段落，奖励金额有时不写是哪个账户；原文检索容易漏步骤或张冠李戴。</p></div></li>
+            <li><span class="small-index">02</span><div><h4>差距在知识，不在检索</h4><p>把 MCP 的结构化记录放进 Foundry IQ 后，正确率从 73–78% 升到 86%、幻觉降到 2%，和 MCP 在置信区间内；混入网页原文反而变差（75%）。</p></div></li>
+            <li><span class="small-index">03</span><div><h4>工具塑造回答</h4><p>按维度对比、歧义时返回候选、缺失时明确返回"无相关信息"、无结果时提示"不要编造"——把指令里的规则变成了模型可直接遵循的数据。</p></div></li>
+            <li><span class="small-index">04</span><div><h4>少一步 LLM 规划</h4><p>FIQ 检索时还要再调一次 LLM（gpt-4.1-mini）把问题拆成检索查询，再做语义检索和重排，工具耗时约 1.7 s；MCP 工具只是关键词打分，约 0.6 s（大部分是网络）。FIQ 返回约 4.5k 字符，模型读完再开口也更慢。合计首音早约 1.4 s。</p></div></li>
+          </ol>
+        </div>
+      </div>
+      <details class="more reveal">
+        <summary>完整对比表（64 题英文评测 + 144 次脚本用例）</summary>
+        <table class="compare">
+            <thead><tr><th></th><th>FIQ · 网页原文</th><th>FIQ · 结构化记录</th><th>Knowledge MCP</th></tr></thead>
+            <tbody>
+              <tr><td><b>正确率</b></td><td>73–78%</td><td>86%</td><td><b>89%</b></td></tr>
+              <tr><td><b>幻觉率</b></td><td>6–12%</td><td><b>2%</b></td><td>6%</td></tr>
+              <tr><td><b>流程类题目</b>（6 题，问"怎么办理"）</td><td>2 / 6</td><td>4 / 6</td><td><b>5 / 6</b></td></tr>
+              <tr><td><b>文本首音 P50</b></td><td>3.3–3.4 s</td><td>3.4 s</td><td><b>1.9 s</b></td></tr>
+              <tr><td><b>工具耗时 P50</b></td><td>1.7 s</td><td>1.7 s</td><td><b>0.63 s</b></td></tr>
+              <tr><td><b>工具输出 P50</b></td><td>4.6–4.7k 字符</td><td>4.4k 字符</td><td><b>1.7k 字符</b></td></tr>
+            </tbody>
+          </table>
+        <p class="note">FIQ 用 low 推理（gpt-4.1-mini 规划查询）、每次取 3 个文档。德语评测（机翻同一题集）三者 81–86%，区间重叠。</p>
+        <p class="note">流程类题目指的是"怎么办理"的问题，例如：在线开户怎么做、要多久；从别的银行换过来怎么操作；在 App 里怎么申请信用卡；预付卡怎么充值；老客户怎么换到 KlassikKonto；分 3 期还款服务怎么用。答案通常分散在页面不同段落，最能体现"事先整理"的价值。</p>
+      </details>
+
+
+      <h3 class="sub reveal" style="margin-top:40px">Knowledge MCP 的缺点</h3>
+      <div class="insights">
+        <div class="insight reveal" style="--c:#c0563a"><span class="num">①</span><h4>关键词检索会误匹配、漏召回</h4><p>没有语义检索，靠手写的英德同义词表。"Black credit card" 因为 "credit card" 匹配到 Classic 卡；"GiroKonto 能否商用"只写在 FAQ 里，关键词没对上就搜不到。MCP 的 4 次幻觉里有 2 次来自这里。</p></div>
+        <div class="insight reveal" style="--c:#c0563a"><span class="num">②</span><h4>适用范围有限</h4><p>页面多、长文为主或更新频繁的网站，整理和维护成本会快速上升，用 Foundry IQ（最好配合结构化整理）可能更合适。</p></div>
+      </div>
+    </section>
+
+    <section class="section deep" id="suggestions">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">07 / Suggestions</span>
+          <h2>推荐问题（Suggestion chips）</h2>
+        </div>
+        <p>每轮回答结束后，画面上出现两个可以点的追问，引导用户把对话继续下去。Voice Agent 目前没有这个功能，我们在 Web 端做了两种实现。</p>
+      </div>
+      <p class="takeaway reveal">每轮给两个可点的追问，让对话自然继续。</p>
+      <div class="kpis reveal">
+        <div class="kpi"><span class="small-index">静态推荐图</span><b>38</b><i>问题节点，德 / 英 / 中三种问法</i></div>
+        <div class="kpi"><span class="small-index">可回答率</span><b>94–96%</b><i>静态 93.8%，LLM 95.7%</i></div>
+        <div class="kpi"><span class="small-index">LLM 推荐耗时 P50</span><b>1.6 s</b><i>推荐问题出现时 Ava 还在说话</i></div>
+      </div>
+
+      <div class="two-col">
+        <div class="approach reveal">
+          <span class="tag-pill">公网版本在用</span>
+          <h3>A · 静态推荐图</h3>
+          <ul class="highlights" style="--c:#626d77">
+            <li>预先写好 <b>38 个问题节点</b>：首页 6 个 → 一级追问 12 个 → 二级追问 20 个，外加旅行卡澄清时的 2 个回答选项</li>
+            <li>每个节点有德 / 英 / 中三种问法、别名、对应的知识记录 id 和下一跳</li>
+            <li>记住本次通话里点过的和用语音问过的问题（别名和简单改写也能匹配），不重复推荐</li>
+            <li>每个节点都用真实的英德对话跑过，回答有官网依据才保留；答不好的 4 个节点已删除</li>
+            <li>Ava 说话时也可以点推荐问题：立即停止播放、截断已播内容，再发送新问题</li>
+          </ul>
+          <div class="actions"><a class="btn primary" href="./commerzbank-suggestions.html">查看推荐图 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="./assets/data/commerzbank/recommendation-graph.json">recommendation-graph.json</a></div>
+        </div>
+        <div class="approach reveal">
+          <span class="tag-pill muted">本地实验</span>
+          <h3>B · 上下文感知的 LLM 推荐</h3>
+          <ul class="highlights" style="--c:#315fcb">
+            <li>每轮回答生成后，把对话上下文和知识索引交给 <b>gpt-4.1-mini</b>，生成两个追问</li>
+            <li>模型只能引用知识库里带编号的原文；服务端检查问题类型（价格、条件、流程……）在引文里有对应内容</li>
+            <li>TAN / 安全码、解冻卡、限额、利率、贷款等类别直接丢弃</li>
+            <li>2.5 s 预算、预热连接池、失败重试一次；不够两个时用静态图补齐</li>
+            <li>P50 1.6 s 生成完成，推荐问题出现时 Ava 都还在说话</li>
+          </ul>
+        </div>
+      </div>
+      <table class="compare reveal" style="margin-top:24px">
+        <thead><tr><th style="width:22%"></th><th>A · 静态推荐图</th><th>B · LLM 推荐</th></tr></thead>
+        <tbody>
+          <tr><td><b>可回答率</b><sup>*</sup></td><td>45 / 48（93.8%），另 3 个判定不确定</td><td>90 / 94（95.7%），3 个不通过、1 个不确定</td></tr>
+          <tr><td><b>贴合上下文</b></td><td>只按图走，话题跳出图后只能回到首页问题</td><td>跟着对话走，澄清问句时给回答选项</td></tr>
+          <tr><td><b>延迟 / 成本</b></td><td>0，无额外调用</td><td>每轮一次 LLM 调用，P50 1.6 s</td></tr>
+          <tr><td><b>状态</b></td><td>公网 Demo 已启用</td><td>仅本地验证，未发布</td></tr>
+        </tbody>
+      </table>
+      <details class="more reveal">
+        <summary>* 可回答率是怎么测的</summary>
+        <p class="note">* 两组数字来自同一次测试：LLM 推荐版跑了 21 条真实对话路径、84 轮。每轮显示 2 个推荐问题，LLM 只生成出 1 个合格问题或超时时，用静态推荐图补齐。测试结束后，把实际出现过的每个推荐问题单独发给 Ava 回答，再由评审脚本判定答案是否有官网依据。分母就是各自实际出现过的推荐问题数，所以不同，也不代表静态图的全部 38 个节点。</p>
+      </details>
+    </section>
+
+    <section class="section band-light deep" id="transactions">
+      <div class="section-head reveal">
+        <div>
+          <span class="chapter-no">08 / Transactions</span>
+          <h2>执行交易：有状态 MCP vs Handoff</h2>
+        </div>
+        <p>同一套业务（核实身份 → 查卡 → 复述 → 用户确认 → pushTAN → 查询状态），我们做了单 Agent + 有状态 MCP 和多节点 Handoff 两种实现。</p>
+      </div>
+      <p class="takeaway reveal">模型只能读状态，只有 App 能把交易变成 COMPLETED。</p>
+      <div class="kpis reveal">
+        <div class="kpi"><span class="small-index">交易 MCP</span><b>8</b><i>个工具，服务端状态机保证顺序</i></div>
+        <div class="kpi"><span class="small-index">业务流程测试</span><b>90 / 90</b><i>单 Agent v10；Handoff v2 89 / 89</i></div>
+        <div class="kpi"><span class="small-index">Handoff 开场首音</span><b>+0.95 s</b><i>多一次推理 + 切换</i></div>
+      </div>
+
+      <h3 class="sub reveal">A · 单 Agent + 有状态的交易 MCP（公网在用）</h3>
+      <div class="gate-flow reveal">
+        <div class="gate-step"><b>verify_identity</b><span>核实成功返回 <code>customer_session</code></span></div>
+        <i>→</i>
+        <div class="gate-step"><b>get_customer_overview</b><span>需要 session，否则 VERIFICATION_REQUIRED</span></div>
+        <i>→</i>
+        <div class="gate-step"><b>prepare_transaction</b><span>返回复述文本，状态 PENDING_CONFIRMATION</span></div>
+        <i>→</i>
+        <div class="gate-step"><b>request_approval</b><span>用户说 yes 后才可调用，发送 pushTAN</span></div>
+        <i>→</i>
+        <div class="gate-step accent"><b>App 批准</b><span>一次性 token，只有 App 能把交易变成 COMPLETED</span></div>
+        <i>→</i>
+        <div class="gate-step"><b>get_transaction_status</b><span>只有 COMPLETED 才报完成和参考号</span></div>
+      </div>
+      <div class="enforce reveal">
+          <h4 class="sub-sm">身份核实是怎么强制的</h4>
+          <ul class="highlights" style="--c:#626d77">
+            <li><b>Session 由服务端签发</b>：<code>CS-</code> + 32 位随机十六进制，内存保存 30 分钟，只记显示名和证件号后 4 位</li>
+            <li><b>每个账户工具都检查 session</b>：缺失或无效时返回 <code>VERIFICATION_REQUIRED</code> 和下一步提示，而不是参数校验失败</li>
+            <li><b>交易绑定 session</b>：用别的 session 查交易返回 <code>NOT_FOUND</code></li>
+            <li><b>顺序由状态机保证</b>：<code>request_approval</code> 只接受 PENDING_CONFIRMATION 的交易</li>
+            <li><b>完成权不在模型手里</b>：COMPLETED 只能由 App 带一次性 token（120 s，恒时比较）调用批准接口产生，模型只能读状态</li>
+          </ul>
+          <p class="note">电话版用另一条 MCP 路由：用户号 + PIN 核实、按两位一组复述、口述短信 TAN，网页路由的工具定义保持不变。</p>
+      </div>
+      <details class="more reveal">
+        <summary>8 个交易工具</summary>
+        <table class="compare">
+          <thead><tr><th style="width:38%">Tool</th><th>作用</th></tr></thead>
+          <tbody>
+            <tr><td><code>verify_identity</code></td><td>姓名、生日、证件国家和号码；成功后发 session</td></tr>
+            <tr><td><code>get_customer_overview</code></td><td>账户、余额、卡、定投；带意图时自动选卡或弹出选卡卡片</td></tr>
+            <tr><td><code>get_account_offers</code></td><td>三种账户和开户奖励，弹出账户选择卡片</td></tr>
+            <tr><td><code>get_card_offers</code></td><td>四种信用卡，不可申请的置灰并说明原因</td></tr>
+            <tr><td><code>prepare_transaction</code></td><td>校验参数并返回复述：改额度、锁卡 / 解锁、定投、开户、办卡</td></tr>
+            <tr><td><code>request_approval</code></td><td>发送 pushTAN；重复调用返回同一请求，不会重复下单</td></tr>
+            <tr><td><code>get_transaction_status</code></td><td>查询状态和参考号</td></tr>
+            <tr><td><code>cancel_transaction</code></td><td>用户改主意时取消未完成的交易</td></tr>
+          </tbody>
+        </table>
+      </details>
+
+      <h3 class="sub reveal" style="margin-top:48px">B · Handoff 多节点（用 voice-agent-making skill 构建，对照实验）</h3>
+      <div class="two-col">
+        <table class="compare reveal">
+          <thead><tr><th style="width:22%">节点</th><th>完成什么</th><th style="width:30%">可用工具</th></tr></thead>
+          <tbody>
+            <tr><td><code>$entrypoint</code></td><td>只做路由：个人业务 → verify，其他 → advisor</td><td>无（tool_choice: required）</td></tr>
+            <tr><td><code>advisor</code></td><td>回答产品问题；用户提出个人业务时交给 verify</td><td>知识 MCP ×4</td></tr>
+            <tr><td><code>verify</code></td><td>核实身份；卡丢了先给挂失热线再核实</td><td>verify_identity + 知识 ×4</td></tr>
+            <tr><td><code>banking</code></td><td>查卡、复述、pushTAN、查询状态；途中的产品问题就地回答</td><td>知识 ×4 + 交易工具</td></tr>
+            <tr><td><code>end</code></td><td>道别并挂断</td><td>end_conversation</td></tr>
+          </tbody>
+        </table>
+        <figure class="report-figure reveal"><img src="./assets/media/commerzbank/reports/handoff-opening-latency.webp" alt="开场轮延迟分段" loading="lazy" /><figcaption>开场轮延迟分段：Handoff 多了一次只发出 handoff 调用的推理和切换</figcaption></figure>
+      </div>
+
+      <table class="compare reveal" style="margin-top:24px">
+        <thead><tr><th style="width:28%"></th><th>单 Agent（v10，公网在用）</th><th>Handoff v2</th></tr></thead>
+        <tbody>
+          <tr><td><b>业务流程测试</b>（LLM 模拟用户，9 个场景 × 10 次）<sup>*</sup></td><td>90 / 90</td><td>89 / 89</td></tr>
+          <tr><td><b>问答质量评测</b>（英文，120 题 × 3 次）<sup>†‡</sup></td><td>326 / 360（91%）</td><td>330 / 360（92%）</td></tr>
+          <tr><td><b>开场轮首音 P50</b><sup>‡</sup></td><td><b>1370 ms</b></td><td>2311 ms（+0.95 s）</td></tr>
+          <tr><td><b>文本首音 P50</b><sup>‡</sup></td><td><b>2096 ms</b></td><td>2742 ms</td></tr>
+          <tr><td><b>缓存命中</b><sup>‡</sup></td><td>91.7%</td><td>88.1%</td></tr>
+          <tr><td><b>英文通话漂到德语</b><sup>‡</sup></td><td>0 / 10</td><td>1 / 10</td></tr>
+        </tbody>
+      </table>
+      <div class="two-col" style="margin-top:24px">
+        <div class="callout reveal" style="--c:#626d77"><b>结论：保留单 Agent。</b> 业务规则约 1.4k token、工具固定、没有大分支，按 skill 自己的标准应保持扁平；Handoff 质量持平，却让开场慢约 0.95 s（多一次推理约 0.75 s + 切换约 0.25 s）。</div>
+        <div class="callout reveal" style="--c:#315fcb"><b>什么时候值得 Handoff。</b> 提示接近 16k token、有大块互斥分支、工具必须在前一阶段物理隐藏且后端无法保证顺序，或需要按阶段归因。<code>transfer_message</code> 能填补开场静音，但实质回答反而更晚。</div>
+      </div>
+      <details class="more reveal">
+        <summary>* † ‡ 测试是怎么做的</summary>
+        <p class="note">* 用 LLM（gpt-4.1）扮演客户，按每个场景给定的目标和身份信息自由对话，Agent 追问什么就答什么，不再照固定台词念；三个 Agent 用相同的随机种子，文字模式。9 个场景：产品问答、英文提额全流程、德文开户全流程、money mate 定投、未核实身份就要求办业务、拒绝 pushTAN、办理中途插问产品问题、道别、卡被偷。App 里的批准和拒绝走真实交易 MCP。只看结果：交易类型和参数、最终状态（COMPLETED / REJECTED）、关键话术、核实身份前不调用账户工具、pushTAN 最多发一次；同意确认、风险提示等由 gpt-5.4 判定。Handoff 的分母是 89，因为有 1 通模拟用户没有遵守自己的脚本，按规则剔除（那一通 Agent 也全部通过）。差异不显著（Fisher p = 0.50）。</p>
+        <p class="note">早先用 <code>voice-agent-making</code> skill 自带的固定台词脚本测过一次（9 × 5 次），单 Agent v9 42 / 45、Handoff 44 / 45。单 Agent 的 3 次失败都在「拒绝 pushTAN」：Ava 问用哪张卡，而脚本的下一句是 "Yes, block it."，答不上。换成 LLM 模拟用户后这个场景是 10 / 10，所以那 3 次失败是脚本造成的。</p>
+        <p class="note">† 我们自建的 Commerzbank 评测工具，用英文提问：产品事实、对比、错误前提、超出范围、安全、上下文追问、投资、开户、办业务等 120 道题，其中 3 道是真实语音输入；另随机抽取官网事实，现场对照 commerzbank.de 核对。每题跑 3 次，由 gpt-5.4 对照工具结果和官网判定回答是否准确、有无编造。</p>
+        <p class="note">‡ 这几项是在 v9 上测的。v10 只比 v9 多了申请信用卡的工具和规则，这些指标没有重测。</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="./index.html" data-back>← 返回全部 Demo</a>
+    <span>独立概念演示，非 Commerzbank 官方应用；身份、账户与交易均为虚构。</span>
+  </footer>
+  <script src="./assets/site.js?v=20261228-skydive1" defer></script>
+</body>
+</html>

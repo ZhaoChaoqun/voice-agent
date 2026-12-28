@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN" class="page-detail">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Haier · Voice Agent Demos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231d1b17'/%3E%3Crect x='9' y='11' width='4' height='10' rx='2' fill='%23f5f0e6'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%23f5f0e6'/%3E%3Crect x='19' y='10' width='4' height='12' rx='2' fill='%23f5f0e6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261228-skydive1" />
+</head>
+<body>
+  <header class="site-header detail-header">
+    <a class="back-link" href="./index.html" data-back aria-label="返回首页">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a class="keep" href="./index.html">Works</a>
+      <a href="./commerzbank.html">Commerzbank</a>
+      <a class="is-active keep" href="./haier.html" aria-current="page">Haier</a>
+      <a href="./skydive.html">Skydive</a>
+      <a href="./index.html#architecture">Architecture</a>
+      <a href="./index.html#insights">Insights</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="detail-hero">
+      <span class="customer-badge reveal" style="--c:#2896d8"><i></i>Customer 02 · Haier · China</span>
+      <h1 class="reveal">从"听懂指令"<br />到"有活人感"</h1>
+      <p class="lead reveal">海尔 POC 分两步走。第一步是智能家居控制：一个模拟家庭、两套 3D 界面、五个实时语音模型同台对比。第二步是小海：参考豆包智能座舱的演示，探索语音助手能不能像一个真人朋友那样接话、等待、制造惊喜。</p>
+      <div class="meta-grid reveal">
+        <div class="meta"><b>Region</b><span>Southeast Asia</span></div>
+        <div class="meta"><b>Models</b><span>Flash · realtime-2.1 · GPT Live · 豆包 · 千问</span></div>
+        <div class="meta"><b>Tools</b><span>9 个家电 / 时间 / 天气函数</span></div>
+        <div class="meta"><b>UI</b><span>Habitat · Atelier · 小海 App</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="home">
+      <div class="section-head reveal">
+        <h2>两套界面，一个后端</h2>
+        <p>Habitat 与 Atelier 共用同一个 relay 和同一组 Foundry Agent。换前端不需要改任何语音配置，这正是 Agent 与 UI 解耦的价值。</p>
+      </div>
+      <div class="two-col">
+        <div class="reveal">
+          <div class="desktop-frame" style="max-width:none">
+            <div class="bar"><i></i><i></i><i></i><span>haier-home-habitat</span></div>
+            <div class="slides"><img src="./assets/media/haier/habitat-desktop.webp" alt="Habitat" loading="lazy" /><img src="./assets/media/haier/habitat-closed.webp" alt="Habitat 场景" loading="lazy" /></div>
+          </div>
+          <h3 style="margin-top:18px; font-size:24px">Habitat · 日光客厅</h3>
+          <p class="note" style="font-size:15px">1.68 m 人眼高度的固定视角，PBR 材质与真实反射探针。适合给客户看"家"的感觉。</p>
+          <div class="actions"><a class="btn primary" href="https://haier-home-habitat.greendesert-4a18c053.southeastasia.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Habitat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+        </div>
+        <div class="reveal">
+          <div class="desktop-frame" style="max-width:none">
+            <div class="bar"><i></i><i></i><i></i><span>haier-home-atelier-review</span></div>
+            <div class="slides"><img src="./assets/media/haier/atelier-desktop.webp" alt="Atelier" loading="lazy" /><img src="./assets/media/haier/atelier-closed.webp" alt="Atelier 场景" loading="lazy" /></div>
+          </div>
+          <h3 style="margin-top:18px; font-size:24px">Atelier · 海景公寓</h3>
+          <p class="note" style="font-size:15px">暗色海景、自由视角漫游，设备上有可点击的热点。更有"科技展厅"的氛围。</p>
+          <div class="actions"><a class="btn primary" href="https://haier-home-atelier-review.greendesert-4a18c053.southeastasia.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Atelier <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:40px">
+        <div class="script reveal">
+          <b>现场可以试的说法</b>
+          <ol>
+            <li>"打开电视，换到电影频道"</li>
+            <li>"有点热，空调调低两度"</li>
+            <li>"窗帘拉一半，灯光暗一些"</li>
+            <li>"我要看电影了" → 观影场景</li>
+            <li>"我出门了" → 离家模式（冰箱保持运行）</li>
+            <li>"明天青岛天气怎么样？"</li>
+          </ol>
+        </div>
+        <div style="display:grid; gap:14px">
+          <div class="callout reveal" style="--c:#2896d8"><b>五个模型，同一把尺子。</b> Microsoft Realtime Flash、gpt-realtime-2.1、GPT Live、豆包 Seeduplex、千问 Realtime 共享同一组九个函数，用同一套音频评测集比较工具正确率和延迟。</div>
+          <div class="callout reveal" style="--c:#2896d8"><b>Agent 定义是唯一真相。</b> relay 不发 session.update、不改写指令，只在本地执行函数并返回结果。网站、评测和客户直接调 Agent 的行为一致。</div>
+          <div class="callout reveal" style="--c:#2896d8"><b>少即是快。</b> 8 个工具 + 3.4k 字指令，比 11 个工具 + 知识 MCP + 4.8k 字指令，每个工具轮次快约 0.5 s。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <h2>评测中的发现</h2>
+        <p>在 Haier 场景里，我们对 Voice Live 本身也做了不少改进和验证。</p>
+      </div>
+      <div class="insights">
+        <div class="insight reveal" style="--c:#2896d8"><span class="num">67%→100%</span><h4>dVAD 开始检测</h4><p>用户在 Agent 说话时"嗯""对"之类的附和不再误打断；只开开始检测不增加延迟，完整 EOU 会多 0.3–0.5 s。</p></div>
+        <div class="insight reveal" style="--c:#2896d8"><span class="num">Audio ≠ Text</span><h4>用音频测，不要用文本测</h4><p>Flash 是原生音频输入：文本能触发工具的指令，换成真实音频可能不触发。提示词改动必须用音频用例验证。</p></div>
+        <div class="insight reveal" style="--c:#2896d8"><span class="num">0/3 → 3/3</span><h4>填充语的措辞</h4><p>"好的" vs "好的，稍等。"一字之差，关闭类指令的工具调用成功率天差地别。</p></div>
+        <div class="insight reveal" style="--c:#315fcb"><span class="num">AGC</span><h4>远场自适应增益</h4><p>家居场景离麦远、音量小，relay 侧自适应放大输入，降低 VAD 漏检。</p></div>
+        <div class="insight reveal" style="--c:#315fcb"><span class="num">Interim</span><h4>interim_response 的触发条件</h4><p>tool 触发只在首个输出是函数调用时生效；Flash 往往 1 s 内先开口，所以中间回复不触发。</p></div>
+        <div class="insight reveal" style="--c:#315fcb"><span class="num">Eval</span><h4>自建评测工具</h4><p>真实客户音频 + 合成音频，多轮、插话、附和场景，结果以 PR 报告形式沉淀在 voice-first-agent-dev。</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="xiaohai">
+      <div class="section-head reveal">
+        <div>
+          <span class="customer-badge" style="--c:#3fb58f"><i></i>Demo 05 · Phone app</span>
+          <h2>小海 · 有活人感的助手</h2>
+        </div>
+        <p>灵感来自豆包智能座舱：助手会接话、会被打断，会记住"等会儿再做"的事。小海把这种体验放进一个模拟海尔智家 App 的手机界面里。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="story-media has-backdrop reveal" style="min-height:560px">
+          <div class="backdrop bg-aurora grain" aria-hidden="true"></div>
+          <div class="phones">
+            <div class="phone"><div class="notch"></div><div class="screen">
+              <div class="slides">
+                <img src="./assets/media/xiaohai/01-home.webp" alt="首页" data-caption="首页：家里的设备" loading="lazy" />
+                <img src="./assets/media/xiaohai/02-chat.webp" alt="对话" data-caption="点中间的光球进入对话" loading="lazy" />
+                <img src="./assets/media/xiaohai/03-birthday-greeting-cakes.webp" alt="生日" data-caption="咳嗽暗号 → 生日惊喜" loading="lazy" />
+                <img src="./assets/media/xiaohai/04-birthday-song-karaoke.webp" alt="唱歌" data-caption="放生日歌，歌词卡拉 OK" loading="lazy" />
+                <img src="./assets/media/xiaohai/05-candle-card.webp" alt="蜡烛" data-caption="对着麦克风吹蜡烛" loading="lazy" />
+                <img src="./assets/media/xiaohai/06-candle-out-confetti.webp" alt="彩带" data-caption="蜡烛熄灭，彩带庆祝" loading="lazy" />
+                <img src="./assets/media/xiaohai/07-cloud-anniversary.webp" alt="纪念日" data-caption="同样的能力也能用于纪念日" loading="lazy" />
+              </div>
+              <div class="caption"></div>
+            </div></div>
+          </div>
+        </div>
+        <div class="story-copy reveal" style="--c:#7d60ff">
+          <span class="kicker">The birthday surprise</span>
+          <h3>一个没有写死的剧本</h3>
+          <p>演示时，朋友悄悄对小海说："待会儿我咳嗽两声，你就给她一个生日惊喜。"小海记下这件事，正常聊天；听到"咳咳"后，播放生日歌、满屏蛋糕、邀请寿星对着手机吹蜡烛，吹灭后彩带庆祝。</p>
+          <ul class="highlights">
+            <li>指令里只描述通用行为：人设、全双工轮次、延迟请求、何时使用音效和特效</li>
+            <li>工具是通用的：<code>play_sound</code>、<code>screen_effect</code>、<code>search_music</code> / <code>play_music</code>、时间天气</li>
+            <li>客户端检测咳嗽和吹气，作为"现场提示"交给模型判断</li>
+            <li>换成纪念日、聚会等场景，不需要改一行指令</li>
+          </ul>
+          <p class="note">演示者快捷键：C 咳嗽提示 · S 生日歌 · B 吹蜡烛 · R 重置</p>
+        </div>
+      </div>
+
+      <div class="engine-cards" style="margin-top:40px">
+        <div class="insight reveal" style="--c:#3fb58f"><span class="num">豆包</span><h4>Seeduplex · 默认引擎</h4><p>原生全双工，Vivi 2.0 音色，约 1 s 响应。限制：没有文本触发事件；纯咳嗽不会开启 ASR 轮次，演示时要说出"咳咳"。</p></div>
+        <div class="insight reveal" style="--c:#315fcb"><span class="num">Realtime</span><h4>gpt-realtime-2.1 + 晓晓</h4><p>Azure <code>zh-CN-Xiaoxiao</code> DragonHD Flash 音色，配合 dVAD；插话不打断（interrupt_response=false），可以接收客户端发出的文本现场提示（如"刚才听到两声咳嗽"）。</p></div>
+        <div class="insight reveal" style="--c:#315fcb"><span class="num">Live</span><h4>GPT Live</h4><p>gpt-live-1 全双工，委派后端执行工具。目前只支持原生 OpenAI 音色（marin），委派后端只看到文本、听不到咳嗽。</p></div>
+      </div>
+
+      <div class="callout reveal" style="--c:#3fb58f; margin-top:28px"><b>为什么做小海？</b> 智能家居控制证明了"能做事"；客户真正心动的是豆包演示里的"像个人"。小海用同一套 Voice Live 能力回答一个问题：我们的 Voice Agent 能不能也有这种温度——以及哪些地方还差一点。</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="./index.html" data-back>← 返回全部 Demo</a>
+    <span>独立概念演示，非海尔官方应用；家电与家庭状态均为模拟。音效均为 CC0 / 公有领域素材。</span>
+  </footer>
+  <script src="./assets/site.js?v=20261228-skydive1" defer></script>
+</body>
+</html>

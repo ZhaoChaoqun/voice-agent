@@ -1,0 +1,665 @@
+{
+  "version": 1,
+  "agent_name": "commerzbank-ava-knowledge",
+  "agent_version": "8",
+  "knowledge_sha256": "b66ab2fa341a61ad8e9d2c47c769d61c148f3844b9fb9c9963e39f0443954aed",
+  "nodes": [
+    {
+      "id": "home-0",
+      "question": {
+        "de": "Meine Karte ist verloren gegangen oder wurde gestohlen. Über welche offiziellen Wege kann ich sie sperren lassen?",
+        "en": "If my card is lost or stolen, which official channels should I use to block it?",
+        "zh": "如果银行卡丢失或被盗，我应该通过哪些官方渠道挂失？"
+      },
+      "aliases": [
+        "Meine Karte ist verloren gegangen oder wurde gestohlen. Über welche offiziellen Wege kann ich sie sperren lassen?",
+        "If my card is lost or stolen, which official channels should I use to block it?",
+        "如果银行卡丢失或被盗，我应该通过哪些官方渠道挂失？",
+        "卡丢了或被盗怎么办？",
+        "Card lost or stolen – what now?",
+        "Karte verloren oder gestohlen – was tun?"
+      ],
+      "knowledge_id": "karte_sperren",
+      "next": [
+        "follow-0-0",
+        "follow-0-1"
+      ]
+    },
+    {
+      "id": "follow-0-0",
+      "question": {
+        "de": "Kann ich die Karte in der App sperren?",
+        "en": "Can I block my card in the app?",
+        "zh": "可以在 App 里挂失银行卡吗？"
+      },
+      "aliases": [
+        "Kann ich die Karte in der App sperren?",
+        "Can I block my card in the app?",
+        "可以在 App 里挂失银行卡吗？"
+      ],
+      "knowledge_id": "karte_sperren",
+      "next": [
+        "next-0-0-0",
+        "next-0-0-1"
+      ]
+    },
+    {
+      "id": "next-0-0-0",
+      "question": {
+        "de": "Welche Nummer wähle ich zum Sperren?",
+        "en": "Which number should I call to block my card?",
+        "zh": "挂失需要拨打哪个电话号码？"
+      },
+      "aliases": [
+        "Welche Nummer wähle ich zum Sperren?",
+        "Which number should I call to block my card?",
+        "挂失需要拨打哪个电话号码？"
+      ],
+      "knowledge_id": "karte_sperren",
+      "next": []
+    },
+    {
+      "id": "next-0-0-1",
+      "question": {
+        "de": "Ist die Sperrhotline rund um die Uhr erreichbar?",
+        "en": "Is the blocking hotline available around the clock?",
+        "zh": "挂失热线全天都可以联系吗？"
+      },
+      "aliases": [
+        "Ist die Sperrhotline rund um die Uhr erreichbar?",
+        "Is the blocking hotline available around the clock?",
+        "挂失热线全天都可以联系吗？"
+      ],
+      "knowledge_id": "karte_sperren",
+      "next": []
+    },
+    {
+      "id": "follow-0-1",
+      "question": {
+        "de": "Gibt es eine Sicherheitsgarantie im Online Banking?",
+        "en": "Is there a security guarantee for online banking?",
+        "zh": "网上银行有安全保障吗？"
+      },
+      "aliases": [
+        "Gibt es eine Sicherheitsgarantie im Online Banking?",
+        "Is there a security guarantee for online banking?",
+        "网上银行有安全保障吗？"
+      ],
+      "knowledge_id": "sicherheitsgarantie",
+      "next": [
+        "next-0-1-0",
+        "next-0-1-1"
+      ]
+    },
+    {
+      "id": "next-0-1-0",
+      "question": {
+        "de": "Welche Voraussetzungen gelten für die Sicherheitsgarantie?",
+        "en": "What conditions apply to the security guarantee?",
+        "zh": "安全保障需要满足哪些条件？"
+      },
+      "aliases": [
+        "Welche Voraussetzungen gelten für die Sicherheitsgarantie?",
+        "What conditions apply to the security guarantee?",
+        "安全保障需要满足哪些条件？"
+      ],
+      "knowledge_id": "sicherheitsgarantie",
+      "next": []
+    },
+    {
+      "id": "next-0-1-1",
+      "question": {
+        "de": "Über welchen offiziellen Weg erreiche ich die Bank?",
+        "en": "Which official channel should I use to contact the bank?",
+        "zh": "我应该通过哪个官方渠道联系银行？"
+      },
+      "aliases": [
+        "Über welchen offiziellen Weg erreiche ich die Bank?",
+        "Which official channel should I use to contact the bank?",
+        "我应该通过哪个官方渠道联系银行？"
+      ],
+      "knowledge_id": "kontakt",
+      "next": []
+    },
+    {
+      "id": "home-1",
+      "question": {
+        "de": "Wie eröffne ich online ein Girokonto bei der Commerzbank und wie lange dauert das?",
+        "en": "How do I open a Commerzbank account online, and how long does it take?",
+        "zh": "怎么在线开立 Commerzbank 活期账户，从申请到可以使用一般需要多久？"
+      },
+      "aliases": [
+        "Wie eröffne ich online ein Girokonto bei der Commerzbank und wie lange dauert das?",
+        "How do I open a Commerzbank account online, and how long does it take?",
+        "怎么在线开立 Commerzbank 活期账户，从申请到可以使用一般需要多久？",
+        "怎么在线开户，要多久？",
+        "How do I open an account online?",
+        "Wie eröffne ich online ein Girokonto?"
+      ],
+      "knowledge_id": "kontoeroeffnung",
+      "next": [
+        "follow-1-0",
+        "follow-1-1"
+      ]
+    },
+    {
+      "id": "follow-1-0",
+      "question": {
+        "de": "Was brauche ich für die Eröffnung?",
+        "en": "What do I need to open the account?",
+        "zh": "开户需要准备哪些材料？"
+      },
+      "aliases": [
+        "Was brauche ich für die Eröffnung?",
+        "What do I need to open the account?",
+        "开户需要准备哪些材料？"
+      ],
+      "knowledge_id": "voraussetzungen_girokonto",
+      "next": [
+        "next-1-0-0"
+      ]
+    },
+    {
+      "id": "next-1-0-0",
+      "question": {
+        "de": "Wie bestätige ich online meine Identität?",
+        "en": "How do I verify my identity online?",
+        "zh": "怎样在线确认身份？"
+      },
+      "aliases": [
+        "Wie bestätige ich online meine Identität?",
+        "How do I verify my identity online?",
+        "怎样在线确认身份？"
+      ],
+      "knowledge_id": "kontoeroeffnung",
+      "next": []
+    },
+    {
+      "id": "follow-1-1",
+      "question": {
+        "de": "Gibt es eine Prämie?",
+        "en": "Is there an account-opening bonus?",
+        "zh": "开户有奖励吗？"
+      },
+      "aliases": [
+        "Gibt es eine Prämie?",
+        "Is there an account-opening bonus?",
+        "开户有奖励吗？"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": [
+        "next-1-1-0",
+        "next-1-1-1"
+      ]
+    },
+    {
+      "id": "next-1-1-0",
+      "question": {
+        "de": "Welche Bedingungen gelten genau?",
+        "en": "What exact conditions apply?",
+        "zh": "具体需要满足哪些条件？"
+      },
+      "aliases": [
+        "Welche Bedingungen gelten genau?",
+        "What exact conditions apply?",
+        "具体需要满足哪些条件？"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": []
+    },
+    {
+      "id": "next-1-1-1",
+      "question": {
+        "de": "Welche Empfehlungsprämie gibt es beim GiroKonto?",
+        "en": "What referral bonus does GiroKonto offer?",
+        "zh": "推荐朋友开 GiroKonto 有什么奖励？"
+      },
+      "aliases": [
+        "Welche Empfehlungsprämie gibt es beim GiroKonto?",
+        "What referral bonus does GiroKonto offer?",
+        "推荐朋友开 GiroKonto 有什么奖励？"
+      ],
+      "knowledge_id": "girokonto",
+      "next": []
+    },
+    {
+      "id": "home-2",
+      "question": {
+        "de": "Gibt es eine Prämie bei der Kontoeröffnung und welche Bedingungen gelten dafür?",
+        "en": "Is there a Commerzbank account-opening bonus, and what conditions apply?",
+        "zh": "Commerzbank 开户有奖励吗，需要满足哪些条件？"
+      },
+      "aliases": [
+        "Gibt es eine Prämie bei der Kontoeröffnung und welche Bedingungen gelten dafür?",
+        "Is there a Commerzbank account-opening bonus, and what conditions apply?",
+        "Commerzbank 开户有奖励吗，需要满足哪些条件？",
+        "开户有奖励吗？",
+        "Is there a bonus for opening an account?",
+        "Gibt es eine Prämie zur Kontoeröffnung?"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": [
+        "follow-2-0",
+        "follow-2-1"
+      ]
+    },
+    {
+      "id": "follow-2-0",
+      "question": {
+        "de": "Welche Bedingungen gelten genau?",
+        "en": "What exact conditions apply?",
+        "zh": "具体需要满足哪些条件？"
+      },
+      "aliases": [
+        "Welche Bedingungen gelten genau?",
+        "What exact conditions apply?",
+        "具体需要满足哪些条件？"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": [
+        "next-2-0-1"
+      ]
+    },
+    {
+      "id": "next-2-0-1",
+      "question": {
+        "de": "Welche Werbeeinwilligung ist erforderlich?",
+        "en": "What marketing consent is required?",
+        "zh": "需要同意哪些营销联系？"
+      },
+      "aliases": [
+        "Welche Werbeeinwilligung ist erforderlich?",
+        "What marketing consent is required?",
+        "需要同意哪些营销联系？"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": []
+    },
+    {
+      "id": "follow-2-1",
+      "question": {
+        "de": "Welche Empfehlungsprämie gibt es beim GiroKonto?",
+        "en": "What referral bonus does GiroKonto offer?",
+        "zh": "推荐朋友开 GiroKonto 有什么奖励？"
+      },
+      "aliases": [
+        "Welche Empfehlungsprämie gibt es beim GiroKonto?",
+        "What referral bonus does GiroKonto offer?",
+        "推荐朋友开 GiroKonto 有什么奖励？"
+      ],
+      "knowledge_id": "girokonto",
+      "next": [
+        "next-2-1-0",
+        "next-2-1-1"
+      ]
+    },
+    {
+      "id": "next-2-1-0",
+      "question": {
+        "de": "Für wie viele Empfehlungen gibt es eine Prämie?",
+        "en": "How many referrals qualify for a bonus?",
+        "zh": "最多几次推荐可以获得奖励？"
+      },
+      "aliases": [
+        "Für wie viele Empfehlungen gibt es eine Prämie?",
+        "How many referrals qualify for a bonus?",
+        "最多几次推荐可以获得奖励？"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": []
+    },
+    {
+      "id": "next-2-1-1",
+      "question": {
+        "de": "Für welche Konten gibt es eine Eröffnungsprämie?",
+        "en": "Which accounts qualify for an opening bonus?",
+        "zh": "开户奖励适用于哪些账户？"
+      },
+      "aliases": [
+        "Für welche Konten gibt es eine Eröffnungsprämie?",
+        "Which accounts qualify for an opening bonus?",
+        "开户奖励适用于哪些账户？"
+      ],
+      "knowledge_id": "startguthaben",
+      "next": []
+    },
+    {
+      "id": "home-3",
+      "question": {
+        "de": "Ich bin Student. Gibt es bei der Commerzbank ein kostenloses Konto für mich und welche Bedingungen gelten?",
+        "en": "I'm a student. Does Commerzbank offer a free account for me, and what conditions apply?",
+        "zh": "我是学生，Commerzbank 有适合我的免费账户吗，有哪些条件？"
+      },
+      "aliases": [
+        "Ich bin Student. Gibt es bei der Commerzbank ein kostenloses Konto für mich und welche Bedingungen gelten?",
+        "I'm a student. Does Commerzbank offer a free account for me, and what conditions apply?",
+        "我是学生，Commerzbank 有适合我的免费账户吗，有哪些条件？",
+        "我是学生，有免费账户吗？",
+        "I'm a student – is there a free account?",
+        "Gibt es ein kostenloses Konto für Studierende?"
+      ],
+      "knowledge_id": "startkonto",
+      "next": [
+        "follow-3-0",
+        "follow-3-1"
+      ]
+    },
+    {
+      "id": "follow-3-0",
+      "question": {
+        "de": "Was passiert ab 28?",
+        "en": "What happens when I turn 28?",
+        "zh": "满 28 岁后，账户会有什么变化？"
+      },
+      "aliases": [
+        "Was passiert ab 28?",
+        "What happens when I turn 28?",
+        "满 28 岁后，账户会有什么变化？"
+      ],
+      "knowledge_id": "startkonto",
+      "next": [
+        "next-3-0-0",
+        "next-3-0-1"
+      ]
+    },
+    {
+      "id": "next-3-0-0",
+      "question": {
+        "de": "Wie unterscheiden sich GiroKonto und KlassikKonto?",
+        "en": "How do GiroKonto and KlassikKonto differ?",
+        "zh": "GiroKonto 和 KlassikKonto 有什么区别？"
+      },
+      "aliases": [
+        "Wie unterscheiden sich GiroKonto und KlassikKonto?",
+        "How do GiroKonto and KlassikKonto differ?",
+        "GiroKonto 和 KlassikKonto 有什么区别？"
+      ],
+      "knowledge_id": "girokonto_vergleich",
+      "next": []
+    },
+    {
+      "id": "next-3-0-1",
+      "question": {
+        "de": "Was kostet das KlassikKonto?",
+        "en": "What does KlassikKonto cost?",
+        "zh": "KlassikKonto 的费用是多少？"
+      },
+      "aliases": [
+        "Was kostet das KlassikKonto?",
+        "What does KlassikKonto cost?",
+        "KlassikKonto 的费用是多少？"
+      ],
+      "knowledge_id": "klassikkonto",
+      "next": []
+    },
+    {
+      "id": "follow-3-1",
+      "question": {
+        "de": "Gibt es eine Kreditkarte für junge Leute?",
+        "en": "Is there a credit card for young people?",
+        "zh": "有适合年轻人的信用卡吗？"
+      },
+      "aliases": [
+        "Gibt es eine Kreditkarte für junge Leute?",
+        "Is there a credit card for young people?",
+        "有适合年轻人的信用卡吗？"
+      ],
+      "knowledge_id": "young_visa",
+      "next": [
+        "next-3-1-0"
+      ]
+    },
+    {
+      "id": "next-3-1-0",
+      "question": {
+        "de": "Welche Voraussetzungen gelten für Kreditkarten für junge Leute?",
+        "en": "What are the card eligibility conditions for young people?",
+        "zh": "年轻人的信用卡有哪些条件？"
+      },
+      "aliases": [
+        "Welche Voraussetzungen gelten für Kreditkarten für junge Leute?",
+        "What are the card eligibility conditions for young people?",
+        "年轻人的信用卡有哪些条件？"
+      ],
+      "knowledge_id": "young_visa",
+      "next": []
+    },
+    {
+      "id": "home-4",
+      "question": {
+        "de": "Welche Kreditkarte passt zu mir, wenn ich viel reise?",
+        "en": "Which credit card suits me if I travel a lot?",
+        "zh": "我经常出国旅行，哪张信用卡比较适合我？"
+      },
+      "aliases": [
+        "Welche Kreditkarte passt zu mir, wenn ich viel reise?",
+        "Which credit card suits me if I travel a lot?",
+        "我经常出国旅行，哪张信用卡比较适合我？",
+        "经常出国旅行，适合哪张信用卡？",
+        "Which credit card suits frequent travel?",
+        "Welche Kreditkarte passt für viele Reisen?"
+      ],
+      "knowledge_id": "kreditkarten_vergleich",
+      "answer_options": [
+        {
+          "id": "travel-insurance-priority",
+          "answer": {
+            "de": "Reiseversicherungen sind mir am wichtigsten.",
+            "en": "Travel insurance matters most.",
+            "zh": "我最看重旅行保险。"
+          }
+        },
+        {
+          "id": "travel-low-cost-priority",
+          "answer": {
+            "de": "Niedrige Kosten im Ausland sind mir am wichtigsten.",
+            "en": "Low costs abroad matter most.",
+            "zh": "我最看重境外使用费用低。"
+          }
+        }
+      ],
+      "next": [
+        "follow-4-0",
+        "follow-4-1"
+      ]
+    },
+    {
+      "id": "follow-4-0",
+      "question": {
+        "de": "Bietet die PremiumKreditkarte kostenlose Abhebungen im Ausland?",
+        "en": "Does PremiumKreditkarte include free overseas withdrawals?",
+        "zh": "PremiumKreditkarte 包含免费境外取现吗？"
+      },
+      "aliases": [
+        "Bietet die PremiumKreditkarte kostenlose Abhebungen im Ausland?",
+        "Does PremiumKreditkarte include free overseas withdrawals?",
+        "PremiumKreditkarte 包含免费境外取现吗？"
+      ],
+      "knowledge_id": "premiumkreditkarte",
+      "next": [
+        "next-4-0-0"
+      ]
+    },
+    {
+      "id": "next-4-0-0",
+      "question": {
+        "de": "Welche Gebühren fallen beim Bezahlen im Ausland an?",
+        "en": "What are the overseas card-payment fees?",
+        "zh": "境外刷卡支付要收费吗？"
+      },
+      "aliases": [
+        "Welche Gebühren fallen beim Bezahlen im Ausland an?",
+        "What are the overseas card-payment fees?",
+        "境外刷卡支付要收费吗？"
+      ],
+      "knowledge_id": "kreditkarte_kosten_ausland",
+      "next": []
+    },
+    {
+      "id": "follow-4-1",
+      "question": {
+        "de": "Habe ich Zugang zu Flughafen-Lounges?",
+        "en": "Do I get access to airport lounges?",
+        "zh": "可以使用机场贵宾休息室吗？"
+      },
+      "aliases": [
+        "Habe ich Zugang zu Flughafen-Lounges?",
+        "Do I get access to airport lounges?",
+        "可以使用机场贵宾休息室吗？"
+      ],
+      "knowledge_id": "priority_pass",
+      "next": [
+        "next-4-1-0",
+        "next-4-1-1"
+      ]
+    },
+    {
+      "id": "next-4-1-0",
+      "question": {
+        "de": "Welche Karte bietet Lounge-Zugang?",
+        "en": "Which card includes lounge access?",
+        "zh": "哪张卡包含休息室权益？"
+      },
+      "aliases": [
+        "Welche Karte bietet Lounge-Zugang?",
+        "Which card includes lounge access?",
+        "哪张卡包含休息室权益？"
+      ],
+      "knowledge_id": "priority_pass",
+      "next": []
+    },
+    {
+      "id": "next-4-1-1",
+      "question": {
+        "de": "Welche Karte enthält Reiseversicherungen?",
+        "en": "Which card includes travel insurance?",
+        "zh": "哪张卡包含旅行保险？"
+      },
+      "aliases": [
+        "Welche Karte enthält Reiseversicherungen?",
+        "Which card includes travel insurance?",
+        "哪张卡包含旅行保险？"
+      ],
+      "knowledge_id": "goldkreditkarte",
+      "next": []
+    },
+    {
+      "id": "home-5",
+      "question": {
+        "de": "Wie einfach ist der Wechsel von meiner alten Bank zur Commerzbank und welche Unterstützung gibt es dabei?",
+        "en": "How easy is it to switch from my old bank to Commerzbank, and what switching support is available?",
+        "zh": "如果想从原来的银行转到 Commerzbank，流程是否简单，有哪些转户协助？"
+      },
+      "aliases": [
+        "Wie einfach ist der Wechsel von meiner alten Bank zur Commerzbank und welche Unterstützung gibt es dabei?",
+        "How easy is it to switch from my old bank to Commerzbank, and what switching support is available?",
+        "如果想从原来的银行转到 Commerzbank，流程是否简单，有哪些转户协助？",
+        "从别的银行换过来麻烦吗？",
+        "How easy is it to switch banks?",
+        "Wie einfach ist der Bankwechsel?"
+      ],
+      "knowledge_id": "kontowechsel",
+      "next": [
+        "follow-5-0",
+        "follow-5-1"
+      ]
+    },
+    {
+      "id": "follow-5-0",
+      "question": {
+        "de": "Wie lange dauert der Wechsel?",
+        "en": "How long does switching take?",
+        "zh": "转户一般需要多久？"
+      },
+      "aliases": [
+        "Wie lange dauert der Wechsel?",
+        "How long does switching take?",
+        "转户一般需要多久？"
+      ],
+      "knowledge_id": "kontowechsel",
+      "next": [
+        "next-5-0-0",
+        "next-5-0-1"
+      ]
+    },
+    {
+      "id": "next-5-0-0",
+      "question": {
+        "de": "Ist der Kontowechselservice kostenlos?",
+        "en": "Is the switching service free?",
+        "zh": "转户服务收费吗？"
+      },
+      "aliases": [
+        "Ist der Kontowechselservice kostenlos?",
+        "Is the switching service free?",
+        "转户服务收费吗？"
+      ],
+      "knowledge_id": "kontowechsel",
+      "next": []
+    },
+    {
+      "id": "next-5-0-1",
+      "question": {
+        "de": "Welche Zahlungspartner werden informiert?",
+        "en": "Which payment partners are notified?",
+        "zh": "会通知哪些付款联系人？"
+      },
+      "aliases": [
+        "Welche Zahlungspartner werden informiert?",
+        "Which payment partners are notified?",
+        "会通知哪些付款联系人？"
+      ],
+      "knowledge_id": "kontowechsel",
+      "next": []
+    },
+    {
+      "id": "follow-5-1",
+      "question": {
+        "de": "Wie unterscheiden sich GiroKonto und KlassikKonto?",
+        "en": "How do GiroKonto and KlassikKonto differ?",
+        "zh": "GiroKonto 和 KlassikKonto 有什么区别？"
+      },
+      "aliases": [
+        "Wie unterscheiden sich GiroKonto und KlassikKonto?",
+        "How do GiroKonto and KlassikKonto differ?",
+        "GiroKonto 和 KlassikKonto 有什么区别？"
+      ],
+      "knowledge_id": "girokonto_vergleich",
+      "next": [
+        "next-5-1-0",
+        "next-5-1-1"
+      ]
+    },
+    {
+      "id": "next-5-1-0",
+      "question": {
+        "de": "Was kostet das GiroKonto?",
+        "en": "What does GiroKonto cost?",
+        "zh": "GiroKonto 的费用是多少？"
+      },
+      "aliases": [
+        "Was kostet das GiroKonto?",
+        "What does GiroKonto cost?",
+        "GiroKonto 的费用是多少？"
+      ],
+      "knowledge_id": "girokonto",
+      "next": []
+    },
+    {
+      "id": "next-5-1-1",
+      "question": {
+        "de": "Enthält das KlassikKonto Filialservice?",
+        "en": "Does KlassikKonto include branch service?",
+        "zh": "KlassikKonto 包含网点服务吗？"
+      },
+      "aliases": [
+        "Enthält das KlassikKonto Filialservice?",
+        "Does KlassikKonto include branch service?",
+        "KlassikKonto 包含网点服务吗？"
+      ],
+      "knowledge_id": "klassikkonto",
+      "next": []
+    }
+  ],
+  "release_scope": "confirmed_static_chain_with_travel_answers"
+}
