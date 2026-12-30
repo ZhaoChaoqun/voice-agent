@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>背景预览 · Voice Agent Demos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css?v=20261211-expressive2" />
+  <style>
+    /* Original CSS-only backdrops for recordings. Each stage has a fixed backdrop layer and a
+       foreground device; hover scales only the device. */
+    .bg-page { padding: 48px var(--edge) 80px; }
+    .bg-page h1 { font-size: clamp(32px, 4vw, 52px); font-weight: 700; color: var(--ink); }
+    .bg-page > p { margin-top: 10px; color: var(--ink-soft); max-width: 760px; }
+    .bg-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 36px; }
+    .bg-card h3 { font-size: 20px; font-weight: 600; color: var(--ink); margin: 14px 0 4px; }
+    .bg-card p { font-size: 14px; color: var(--ink-soft); }
+    .stage { position: relative; aspect-ratio: 16 / 10; border-radius: 18px; overflow: hidden; display: grid; place-items: center; isolation: isolate; }
+    .stage .backdrop { position: absolute; inset: 0; z-index: -1; }
+    .stage .phone { height: 80%; width: auto; --zoom: 1.08; }
+    .stage .duo { display: flex; gap: 28px; height: 80%; align-items: flex-start; justify-content: center; }
+    .stage .duo .phone { height: 100%; }
+
+    @media (max-width: 860px) { .bg-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header detail-header">
+    <a class="back-link" href="./index.html" aria-label="返回首页">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back
+    </a>
+  </header>
+  <main class="bg-page" style="padding-top:110px">
+    <h1>录屏背景预览（纯 CSS）</h1>
+    <p>四种原创背景，全部用 CSS 渐变绘制，没有使用外部图片。录屏放在背景之上，鼠标移到手机上时只有手机放大，背景不动。</p>
+    <div class="bg-grid">
+      <div class="bg-card">
+        <div class="stage"><div class="backdrop bg-waves grain"></div>
+          <div class="duo">
+            <div class="phone"><div class="screen"><img src="./assets/media/commerzbank/cb-home.webp" alt="" /></div></div>
+            <div class="phone"><div class="screen"><video data-autoplay muted loop playsinline preload="none" poster="./assets/media/commerzbank/cb-change-limit-poster.webp"><source src="./assets/media/commerzbank/cb-change-limit.mp4" type="video/mp4" /></video></div></div>
+          </div>
+        </div>
+        <h3>A · Ocean waves</h3><p>浅蓝到深蓝的海浪层次，带白色浪尖高光，最接近参考站的氛围。</p>
+      </div>
+      <div class="bg-card">
+        <div class="stage"><div class="backdrop bg-aurora grain"></div>
+          <div class="phone"><div class="screen"><img src="./assets/media/xiaohai/02-chat.webp" alt="" /></div></div>
+        </div>
+        <h3>B · Aurora</h3><p>紫、蓝、薄荷绿的柔和光晕，不偏向任何一个客户的品牌色。</p>
+      </div>
+      <div class="bg-card">
+        <div class="stage"><div class="backdrop bg-paperglow grain"></div>
+          <div class="phone"><div class="screen"><img src="./assets/media/commerzbank/cb-pushtan.webp" alt="" /></div></div>
+        </div>
+        <h3>C · Paper glow</h3><p>沿用网站的米白底色，加一点蓝色和金色光晕，和整站最协调。</p>
+      </div>
+      <div class="bg-card">
+        <div class="stage"><div class="backdrop bg-night grain"></div>
+          <div class="phone"><div class="screen"><img src="./assets/media/commerzbank/cb-card-offers.webp" alt="" /></div></div>
+        </div>
+        <h3>D · Night</h3><p>深海军蓝加青色光带，适合衬托白色界面，对比最强。</p>
+      </div>
+    </div>
+  </main>
+  <script src="./assets/site.js?v=20261211-expressive2" defer></script>
+</body>
+</html>

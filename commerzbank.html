@@ -38,6 +38,8 @@
         <div class="meta"><b>Channels</b><span>Mobile web · Twilio phone</span></div>
       </div>
       <div class="actions reveal">
+        <a class="btn primary" href="https://ai.azure.com/nextgen/r/Z9kjLa-XRgKB9VuNhsJGIA,voice-live-tip,,voice-live-tip-resource,voice-live-tip/build/agents/commerzbank-ava-transactions/build" target="_blank" rel="noopener">Foundry · Web Agent <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="btn primary" href="https://ai.azure.com/nextgen/r/Z9kjLa-XRgKB9VuNhsJGIA,voice-live-tip,,voice-live-tip-resource,voice-live-tip/build/agents/commerzbank-ava-phone-transactions/build" target="_blank" rel="noopener">Foundry · Phone Agent <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         <a class="btn ghost" href="https://commerzbank-ava-cq-7250.proudstone-c607aedc.westus2.azurecontainerapps.io/" target="_blank" rel="noopener">打开 Web Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </div>
       <nav class="toc reveal" aria-label="本页目录">
@@ -139,7 +141,7 @@
 
       <div class="two-col" style="margin-top:28px">
         <div class="script reveal">
-          <b>电话演示脚本（English，+1 223-***-2579（现场演示专号））</b>
+          <b>电话演示脚本（English，+1 223-347-2579）</b>
           <ol>
             <li>说出请求，例如 <i>"I'd like to raise my daily cash limit to 1,500 euros."</i></li>
             <li>用户号：<code>5500 123 456</code>，Ava 复述后答 <i>"Yes"</i></li>
@@ -328,6 +330,7 @@
         <p class="note">FIQ 用 low 推理（gpt-4.1-mini 规划查询）、每次取 3 个文档。德语评测（机翻同一题集）三者 81–86%，区间重叠。</p>
         <p class="note">流程类题目指的是"怎么办理"的问题，例如：在线开户怎么做、要多久；从别的银行换过来怎么操作；在 App 里怎么申请信用卡；预付卡怎么充值；老客户怎么换到 KlassikKonto；分 3 期还款服务怎么用。答案通常分散在页面不同段落，最能体现"事先整理"的价值。</p>
       </details>
+      <div class="actions reveal"><a class="btn ghost" href="https://dev.azure.com/speedme/TextToSpeech/_git/voice-first-agent-dev/pullrequest/47621" target="_blank" rel="noopener">完整报告（PR !47621）<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
 
 
       <h3 class="sub reveal" style="margin-top:40px">Knowledge MCP 的缺点</h3>
@@ -486,6 +489,7 @@
         <p class="note">† 我们自建的 Commerzbank 评测工具，用英文提问：产品事实、对比、错误前提、超出范围、安全、上下文追问、投资、开户、办业务等 120 道题，其中 3 道是真实语音输入；另随机抽取官网事实，现场对照 commerzbank.de 核对。每题跑 3 次，由 gpt-5.4 对照工具结果和官网判定回答是否准确、有无编造。</p>
         <p class="note">‡ 这几项是在 v9 上测的。v10 只比 v9 多了申请信用卡的工具和规则，这些指标没有重测。</p>
       </details>
+      <div class="actions reveal"><a class="btn ghost" href="https://dev.azure.com/speedme/TextToSpeech/_git/voice-first-agent-dev?path=/docs/voice-agent-flat-vs-handoff-report-20261123.md&amp;version=GBzhaochaoqun/flat-vs-handoff-report" target="_blank" rel="noopener">完整报告（Flat vs Handoff）<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </section>
   </main>
 
